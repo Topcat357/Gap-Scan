@@ -1,0 +1,4 @@
+symbol,name,description,close,premarket_close,premarket_change,premarket_volume,premarket_high,premarket_low,float_shares_outstanding,relative_volume_10d_calc,average_volume_30d_calc,market_cap_basic,sector,earnings_release_next_date
+NYSE:RKT,RKT,"Rocket Companies, Inc.",15.07,15.99,6.10484406104844,1584466,16.19,15.84,1875077905.8600001,1.830541602736801,37561131.1,42767101712.00001,Finance,1803556800
+NASDAQ:GTLB,GTLB,GitLab Inc.,47.57,59.9,25.91969728820685,312426,61.76,59.25,144723626.5,3.407643114600106,2909784.8333333335,7925161949.000001,Technology Services,1804507200
+AMEX:UMAC,UMAC,"Unusual Machines, Inc.",10.98,11.7994,7.462659380692166,130501,11.81,11.25,47853087.5589,0.8619915410015758,2958119.9,569990497,Electronic Technology,1806580800

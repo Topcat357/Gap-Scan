@@ -1,1463 +1,193 @@
 {
-  "date": "2026-12-01",
-  "run_at": "2026-12-01 08:34",
+  "date": "2026-12-02",
+  "run_at": "2026-12-02 08:34",
   "profile": "standard",
   "data": "live (logged-in session)",
-  "enrich": "enriched 25/25 daily, 25/25 intraday, with news for top 5; 53s",
-  "total_matches": 27,
+  "enrich": "enriched 2/3 daily, 3/3 intraday, with news for top 3; 27s",
+  "total_matches": 3,
   "rows": [
     {
-      "name": "IREN",
-      "description": "IREN Limited",
-      "close": 14.89,
-      "premarket_close": 15.52,
-      "premarket_change": 4.231027535258556,
-      "premarket_volume": 3936076,
-      "premarket_high": 15.94,
-      "premarket_low": 15,
-      "float_shares_outstanding": 372322695.612,
-      "relative_volume_10d_calc": 1.2420558536497794,
-      "average_volume_30d_calc": 77354674.6,
-      "market_cap_basic": 6318681278,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1802865600,
-      "symbol": "NASDAQ:IREN",
+      "name": "RKT",
+      "description": "Rocket Companies, Inc.",
+      "close": 15.07,
+      "premarket_close": 15.99,
+      "premarket_change": 6.10484406104844,
+      "premarket_volume": 1584466,
+      "premarket_high": 16.19,
+      "premarket_low": 15.84,
+      "float_shares_outstanding": 1875077905.8600001,
+      "relative_volume_10d_calc": 1.830541602736801,
+      "average_volume_30d_calc": 37561131.1,
+      "market_cap_basic": 42767101712.00001,
+      "sector": "Finance",
+      "earnings_release_next_date": 1803556800,
+      "symbol": "NYSE:RKT",
       "enrich": {
         "daily": {
-          "as_of": "2026-11-30",
-          "close": 14.89,
-          "prior_day_high": 15.65,
-          "prior_day_low": 13.53,
-          "ema20": 17.74,
-          "ema50": 25.24,
-          "sma200": 41.0,
-          "rsi14": 37.5,
-          "atr14": 2.42,
-          "atr_pct": 16.3,
-          "perf_1m_pct": -43.3,
-          "perf_3m_pct": -59.9,
-          "high_52w": 70.71,
-          "pct_below_52w_high": 78.9,
-          "high_20d": 24.67,
-          "low_20d": 11.34,
-          "resistance_above": [
-            28.88,
-            43.91,
-            49.29
-          ],
+          "as_of": "2026-12-01",
+          "close": 15.07,
+          "prior_day_high": 15.12,
+          "prior_day_low": 14.32,
+          "ema20": 14.02,
+          "ema50": 13.4,
+          "sma200": 14.04,
+          "rsi14": 62.6,
+          "atr14": 0.65,
+          "atr_pct": 4.3,
+          "perf_1m_pct": 17.7,
+          "perf_3m_pct": 15.7,
+          "high_52w": 24.36,
+          "pct_below_52w_high": 38.1,
+          "high_20d": 15.4,
+          "low_20d": 13.12,
+          "resistance_above": [],
           "support_below": [
-            11.34
+            13.12,
+            11.35,
+            11.25
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 15.94,
-          "premarket_low": 14.83,
-          "premarket_last": 15.5,
+          "date": "2026-12-02",
+          "premarket_high": 16.19,
+          "premarket_low": 15.79,
+          "premarket_last": 16.01,
           "bars_5m": 0
         },
         "news": {
           "hours": 48,
-          "count": 0,
-          "tone": "none",
+          "count": 1,
+          "tone": "neutral",
           "positive": 0,
           "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "CBRS",
-      "description": "Cerebras Systems Inc.",
-      "close": 99.56,
-      "premarket_close": 117.65,
-      "premarket_change": 18.169947770188834,
-      "premarket_volume": 2045075,
-      "premarket_high": 124,
-      "premarket_low": 99.01,
-      "float_shares_outstanding": 141062648.75226,
-      "relative_volume_10d_calc": 0.7137547125842164,
-      "average_volume_30d_calc": 12444781.633333333,
-      "market_cap_basic": 22827898332,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1803556800,
-      "symbol": "NASDAQ:CBRS",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 99.56,
-          "prior_day_high": 100.94,
-          "prior_day_low": 94.69,
-          "ema20": 99.73,
-          "ema50": 124.87,
-          "sma200": null,
-          "rsi14": 46.7,
-          "atr14": 11.05,
-          "atr_pct": 11.1,
-          "perf_1m_pct": -13.5,
-          "perf_3m_pct": -46.0,
-          "high_52w": 386.34,
-          "pct_below_52w_high": 74.2,
-          "high_20d": 120.44,
-          "low_20d": 77.84,
-          "resistance_above": [
-            120.44,
-            213.21,
-            222.5
-          ],
-          "support_below": [
-            77.84
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 124.0,
-          "premarket_low": 98.88,
-          "premarket_last": 117.56,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 3,
-          "tone": "positive",
-          "positive": 3,
-          "negative": 0,
-          "neutral": 0,
+          "neutral": 1,
           "top": [
             {
-              "published_utc": "2026-12-01T10:00:00Z",
-              "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
-              "publisher": "GlobeNewswire Inc.",
-              "sentiment": "positive",
-              "reason": "The multiyear collaboration with NVIDIA, a 2027 roadmap, cloud availability, and customer deployments signal growth opportunities. The article also cites record revenue and raised outlook in a related",
-              "url": "https://www.globenewswire.com/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
-            },
-            {
-              "published_utc": "2026-11-30T14:33:00Z",
-              "title": "Cerebras vs. AMD: Which AI Chip Stock Has the Edge Right Now?",
-              "publisher": "Zacks Investment Research",
-              "sentiment": "positive",
-              "reason": "Strong growth trajectory with expected 3x revenue growth in 2027, substantial $26.1B contracted RPO, expanding hyperscaler customer base (AWS, Microsoft, Oracle), accelerating cloud revenues, and impr",
-              "url": "https://www.zacks.com/stock/news/3037401/cerebras-vs-amd-which-ai-chip-stock-has-the-edge-right-now?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3037401"
-            },
-            {
-              "published_utc": "2026-11-29T19:51:21Z",
-              "title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+              "published_utc": "2026-12-02T01:47:41Z",
+              "title": "Rocket Companies Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do?",
               "publisher": "The Motley Fool",
-              "sentiment": "positive",
-              "reason": "Strong 79.9% revenue growth, record Q3 revenue of $210.8M with 55% YoY growth, validated customer base including OpenAI/Microsoft/Oracle, proprietary hardware creates competitive moat, recommended as ",
-              "url": "https://www.fool.com/coverage/better-buy/2026/11/29/cerebras-systems-vs-soundhound-ai-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001"
+              "sentiment": "neutral",
+              "reason": "Business is growing after major acquisitions and Q3 revenue nearly doubled to $3.28 billion with a $709 million profit, but guided Q4 adjusted revenue lower and results depend heavily on mortgage rate",
+              "url": "https://www.fool.com/investing/2026/12/01/rocket-companies-joins-the-s-and-p-500-on-dec-4-should-you-buy-before-index-funds-do/?source=iedfolrf0000001"
             }
           ]
         }
       }
     },
     {
-      "name": "INFQ",
-      "description": "Infleqtion, Inc.",
-      "close": 7.28,
-      "premarket_close": 8.2516,
-      "premarket_change": 13.346153846153841,
-      "premarket_volume": 1553590,
-      "premarket_high": 8.6283,
-      "premarket_low": 7.3158,
-      "float_shares_outstanding": 189679560.4593,
-      "relative_volume_10d_calc": 1.4157232319773507,
-      "average_volume_30d_calc": 6599845.933333334,
-      "market_cap_basic": 1647077720,
-      "sector": "Electronic Technology",
-      "earnings_release_next_date": 1807704000,
-      "symbol": "NYSE:INFQ",
+      "name": "GTLB",
+      "description": "GitLab Inc.",
+      "close": 47.57,
+      "premarket_close": 59.9,
+      "premarket_change": 25.91969728820685,
+      "premarket_volume": 312426,
+      "premarket_high": 61.76,
+      "premarket_low": 59.25,
+      "float_shares_outstanding": 144723626.5,
+      "relative_volume_10d_calc": 3.407643114600106,
+      "average_volume_30d_calc": 2909784.8333333335,
+      "market_cap_basic": 7925161949.000001,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1804507200,
+      "symbol": "NASDAQ:GTLB",
       "enrich": {
         "daily": {
-          "as_of": "2026-11-30",
-          "close": 7.28,
-          "prior_day_high": 7.5,
-          "prior_day_low": 7.08,
-          "ema20": 7.81,
-          "ema50": 9.26,
-          "sma200": null,
-          "rsi14": 42.0,
-          "atr14": 0.74,
-          "atr_pct": 10.2,
-          "perf_1m_pct": -22.8,
-          "perf_3m_pct": -44.3,
-          "high_52w": 21.28,
-          "pct_below_52w_high": 65.8,
-          "high_20d": 9.83,
-          "low_20d": 5.77,
-          "resistance_above": [
-            9.34,
-            9.83,
-            14.47
-          ],
+          "as_of": "2026-12-01",
+          "close": 47.57,
+          "prior_day_high": 47.83,
+          "prior_day_low": 45.6,
+          "ema20": 47.08,
+          "ema50": 47.97,
+          "sma200": 35.44,
+          "rsi14": 49.4,
+          "atr14": 2.43,
+          "atr_pct": 5.1,
+          "perf_1m_pct": -12.1,
+          "perf_3m_pct": 5.5,
+          "high_52w": 58.01,
+          "pct_below_52w_high": 18.0,
+          "high_20d": 53.58,
+          "low_20d": 41.94,
+          "resistance_above": [],
           "support_below": [
-            7.01,
-            5.77
+            50.3,
+            46.01,
+            44.74
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 8.63,
-          "premarket_low": 7.28,
-          "premarket_last": 8.25,
+          "date": "2026-12-02",
+          "premarket_high": 62.66,
+          "premarket_low": 59.25,
+          "premarket_last": 59.89,
           "bars_5m": 0
         },
         "news": {
           "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
+          "count": 2,
+          "tone": "positive",
+          "positive": 2,
           "negative": 0,
           "neutral": 0,
-          "top": []
+          "top": [
+            {
+              "published_utc": "2026-12-02T00:23:14Z",
+              "title": "GitLab Stock Has Been on Fire. The Company Just Threw Gas on the Flames.",
+              "publisher": "The Motley Fool",
+              "sentiment": "positive",
+              "reason": "GitLab beat revenue and EPS consensus estimates, reported record gross bookings, accelerating ARR growth, strong new customer acquisition, rising net revenue retention, and raised Q4 guidance. Managem",
+              "url": "https://www.fool.com/investing/2026/12/01/gitlab-stock-has-been-on-fire-the-company-just-threw-gas-on-the-flames/?source=iedfolrf0000001"
+            },
+            {
+              "published_utc": "2026-12-01T21:25:03Z",
+              "title": "GitLab Inc. (GTLB) Q3 Earnings and Revenues Beat Estimates",
+              "publisher": "Zacks Investment Research",
+              "sentiment": "positive",
+              "reason": "GitLab beat EPS consensus ($0.24 vs. $0.20) and revenue estimates by 4.09%, has beaten estimates four straight quarters, and shares are up 23.2% YTD, outperforming the S&P 500. However, the Zacks Rank",
+              "url": "https://www.zacks.com/stock/news/3038248/gitlab-inc-gtlb-q3-earnings-and-revenues-beat-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3038248"
+            }
+          ]
         }
       }
     },
     {
-      "name": "BMNR",
-      "description": "BitMine Immersion Technologies, Inc.",
-      "close": 13.46,
-      "premarket_close": 14.3331,
-      "premarket_change": 6.486627043090632,
-      "premarket_volume": 931852,
-      "premarket_high": 14.57,
-      "premarket_low": 14.1,
-      "float_shares_outstanding": 623278701.8828,
-      "relative_volume_10d_calc": 1.0003350521739904,
-      "average_volume_30d_calc": 32543512.066666666,
-      "market_cap_basic": 8432030333.000001,
-      "sector": "Finance",
-      "earnings_release_next_date": 1801656000,
-      "symbol": "NYSE:BMNR",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 13.46,
-          "prior_day_high": 13.95,
-          "prior_day_low": 13.38,
-          "ema20": 16.42,
-          "ema50": 19.25,
-          "sma200": 20.12,
-          "rsi14": 32.0,
-          "atr14": 1.44,
-          "atr_pct": 10.7,
-          "perf_1m_pct": -37.9,
-          "perf_3m_pct": -46.8,
-          "high_52w": 42.08,
-          "pct_below_52w_high": 68.0,
-          "high_20d": 22.38,
-          "low_20d": 11.73,
-          "resistance_above": [
-            19.47,
-            22.38,
-            24.54
-          ],
-          "support_below": [
-            11.73
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 14.57,
-          "premarket_low": 14.02,
-          "premarket_last": 14.35,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "MSTR",
-      "description": "Strategy Inc",
-      "close": 79.55,
-      "premarket_close": 85.48,
-      "premarket_change": 7.454431175361417,
-      "premarket_volume": 862084,
-      "premarket_high": 87.87,
-      "premarket_low": 84.62,
-      "float_shares_outstanding": 401610563.64,
-      "relative_volume_10d_calc": 2.083654263965905,
-      "average_volume_30d_calc": 20808445.7,
-      "market_cap_basic": 33598290266.000008,
-      "sector": "Finance",
-      "earnings_release_next_date": 1802260800,
-      "symbol": "NASDAQ:MSTR",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 79.55,
-          "prior_day_high": 82.18,
-          "prior_day_low": 77.26,
-          "ema20": 101.41,
-          "ema50": 118.74,
-          "sma200": 130.5,
-          "rsi14": 27.8,
-          "atr14": 8.52,
-          "atr_pct": 10.7,
-          "perf_1m_pct": -43.8,
-          "perf_3m_pct": -40.2,
-          "high_52w": 198.4,
-          "pct_below_52w_high": 59.9,
-          "high_20d": 146.07,
-          "low_20d": 70.37,
-          "resistance_above": [
-            146.07,
-            155.69,
-            170.17
-          ],
-          "support_below": [
-            70.37
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 87.87,
-          "premarket_low": 83.56,
-          "premarket_last": 85.33,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "MARA",
-      "description": "MARA Holdings, Inc.",
-      "close": 5.77,
-      "premarket_close": 6.06,
-      "premarket_change": 5.025996533795495,
-      "premarket_volume": 846203,
-      "premarket_high": 6.15,
-      "premarket_low": 5.93,
-      "float_shares_outstanding": 379202290.54399997,
-      "relative_volume_10d_calc": 0.9766323585156061,
-      "average_volume_30d_calc": 38708888.333333336,
-      "market_cap_basic": 2235334936.0000005,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1804075200,
-      "symbol": "NASDAQ:MARA",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 5.77,
-          "prior_day_high": 6.02,
-          "prior_day_low": 5.58,
-          "ema20": 6.38,
-          "ema50": 7.8,
-          "sma200": 10.5,
-          "rsi14": 39.4,
-          "atr14": 0.68,
-          "atr_pct": 11.7,
-          "perf_1m_pct": -19.5,
-          "perf_3m_pct": -46.4,
-          "high_52w": 16.43,
-          "pct_below_52w_high": 64.9,
-          "high_20d": 7.95,
-          "low_20d": 4.92,
-          "resistance_above": [
-            6.97,
-            7.46,
-            7.95
-          ],
-          "support_below": [
-            5.69,
-            4.92
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 6.15,
-          "premarket_low": 5.89,
-          "premarket_last": 6.06,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "CIFR",
-      "description": "Cipher Digital Inc.",
-      "close": 6.32,
-      "premarket_close": 6.64,
-      "premarket_change": 5.063291139240497,
-      "premarket_volume": 746335,
-      "premarket_high": 6.78,
-      "premarket_low": 6.33,
-      "float_shares_outstanding": 378808506.44,
-      "relative_volume_10d_calc": 1.0334355088230653,
-      "average_volume_30d_calc": 51575578.96666667,
-      "market_cap_basic": 2884227588.0000005,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1803988800,
-      "symbol": "NASDAQ:CIFR",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 6.32,
-          "prior_day_high": 6.47,
-          "prior_day_low": 5.7,
-          "ema20": 6.77,
-          "ema50": 9.54,
-          "sma200": 16.72,
-          "rsi14": 41.8,
-          "atr14": 0.94,
-          "atr_pct": 14.8,
-          "perf_1m_pct": -22.0,
-          "perf_3m_pct": -59.2,
-          "high_52w": 30.14,
-          "pct_below_52w_high": 79.0,
-          "high_20d": 8.15,
-          "low_20d": 4.89,
-          "resistance_above": [
-            7.22,
-            7.42,
-            8.9
-          ],
-          "support_below": [
-            5.07,
-            4.89
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 6.78,
-          "premarket_low": 6.32,
-          "premarket_last": 6.64,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "HOOD",
-      "description": "Robinhood Markets, Inc.",
-      "close": 69.31,
-      "premarket_close": 74.05,
-      "premarket_change": 6.838839994228819,
-      "premarket_volume": 648309,
-      "premarket_high": 75.214,
-      "premarket_low": 72.6,
-      "float_shares_outstanding": 763627130.6999999,
-      "relative_volume_10d_calc": 0.8860536591272047,
-      "average_volume_30d_calc": 19572465.733333334,
-      "market_cap_basic": 62413045359.00001,
-      "sector": "Finance",
-      "earnings_release_next_date": 1802779200,
-      "symbol": "NASDAQ:HOOD",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 69.31,
-          "prior_day_high": 69.5,
-          "prior_day_low": 67.2,
-          "ema20": 75.17,
-          "ema50": 86.99,
-          "sma200": 90.63,
-          "rsi14": 36.7,
-          "atr14": 4.96,
-          "atr_pct": 7.2,
-          "perf_1m_pct": -24.3,
-          "perf_3m_pct": -33.9,
-          "high_52w": 139.75,
-          "pct_below_52w_high": 50.4,
-          "high_20d": 88.79,
-          "low_20d": 61.26,
-          "resistance_above": [
-            86.15,
-            88.79,
-            111.99
-          ],
-          "support_below": [
-            61.26
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 75.15,
-          "premarket_low": 71.8,
-          "premarket_last": 74.05,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "KEEL",
-      "description": "Keel Infrastructure Corp.",
-      "close": 1.52,
-      "premarket_close": 1.6101,
-      "premarket_change": 5.927631578947373,
-      "premarket_volume": 567119,
-      "premarket_high": 1.63,
-      "premarket_low": 1.52,
-      "float_shares_outstanding": 615221438.2749001,
-      "relative_volume_10d_calc": 2.010886155162247,
-      "average_volume_30d_calc": 27448595.866666667,
-      "market_cap_basic": 939183440,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1805889600,
-      "symbol": "NASDAQ:KEEL",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 1.52,
-          "prior_day_high": 1.56,
-          "prior_day_low": 1.4,
-          "ema20": 1.77,
-          "ema50": 2.33,
-          "sma200": 3.38,
-          "rsi14": 38.2,
-          "atr14": 0.21,
-          "atr_pct": 14.0,
-          "perf_1m_pct": -34.2,
-          "perf_3m_pct": -51.7,
-          "high_52w": 7.37,
-          "pct_below_52w_high": 79.4,
-          "high_20d": 2.22,
-          "low_20d": 1.3,
-          "resistance_above": [
-            1.92,
-            2.16,
-            2.43
-          ],
-          "support_below": [
-            1.61,
-            1.3
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 1.63,
-          "premarket_low": 1.52,
-          "premarket_last": 1.61,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "RCAT",
-      "description": "Red Cat Holdings, Inc.",
-      "close": 2.32,
-      "premarket_close": 2.4405,
-      "premarket_change": 5.193965517241391,
-      "premarket_volume": 399834,
-      "premarket_high": 2.5,
-      "premarket_low": 2.37,
-      "float_shares_outstanding": 139764611.707,
-      "relative_volume_10d_calc": 1.2042461017447332,
-      "average_volume_30d_calc": 8459927,
-      "market_cap_basic": 354860125,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1805889600,
-      "symbol": "NASDAQ:RCAT",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 2.32,
-          "prior_day_high": 2.36,
-          "prior_day_low": 1.86,
-          "ema20": 2.96,
-          "ema50": 4.47,
-          "sma200": 9.41,
-          "rsi14": 34.7,
-          "atr14": 0.39,
-          "atr_pct": 16.7,
-          "perf_1m_pct": -54.1,
-          "perf_3m_pct": -73.0,
-          "high_52w": 18.78,
-          "pct_below_52w_high": 87.6,
-          "high_20d": 4.8,
-          "low_20d": 1.56,
-          "resistance_above": [
-            4.53,
-            5.13,
-            5.25
-          ],
-          "support_below": [
-            1.56
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 2.5,
-          "premarket_low": 2.33,
-          "premarket_last": 2.44,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "CLSK",
-      "description": "CleanSpark, Inc.",
-      "close": 5.1,
-      "premarket_close": 5.35,
-      "premarket_change": 4.901960784313726,
-      "premarket_volume": 391175,
-      "premarket_high": 5.44,
-      "premarket_low": 5.22,
-      "float_shares_outstanding": 248791999.69,
-      "relative_volume_10d_calc": 1.5628374136044834,
-      "average_volume_30d_calc": 20106483.666666668,
-      "market_cap_basic": 1328599624.0000002,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1802347200,
-      "symbol": "NASDAQ:CLSK",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 5.1,
-          "prior_day_high": 5.35,
-          "prior_day_low": 4.99,
-          "ema20": 6.26,
-          "ema50": 8.22,
-          "sma200": 11.8,
-          "rsi14": 33.1,
-          "atr14": 0.74,
-          "atr_pct": 14.6,
-          "perf_1m_pct": -37.8,
-          "perf_3m_pct": -56.1,
-          "high_52w": 19.17,
-          "pct_below_52w_high": 73.4,
-          "high_20d": 8.17,
-          "low_20d": 4.43,
-          "resistance_above": [
-            6.55,
-            7.35,
-            8.6
-          ],
-          "support_below": [
-            4.43
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 5.44,
-          "premarket_low": 5.16,
-          "premarket_last": 5.37,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "ASST",
-      "description": "Strive, Inc.",
-      "close": 14.87,
-      "premarket_close": 16.14,
-      "premarket_change": 8.540685944855424,
-      "premarket_volume": 354858,
-      "premarket_high": 16.46,
-      "premarket_low": 16,
-      "float_shares_outstanding": 115659176.847,
-      "relative_volume_10d_calc": 1.0299744966650866,
-      "average_volume_30d_calc": 7585091.566666666,
-      "market_cap_basic": 1893687336,
-      "sector": "Finance",
-      "earnings_release_next_date": 1805976000,
-      "symbol": "NASDAQ:ASST",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 14.87,
-          "prior_day_high": 15.74,
-          "prior_day_low": 14.66,
-          "ema20": 18.6,
-          "ema50": 21.38,
-          "sma200": 16.89,
-          "rsi14": 33.1,
-          "atr14": 2.03,
-          "atr_pct": 13.7,
-          "perf_1m_pct": -40.3,
-          "perf_3m_pct": -38.6,
-          "high_52w": 32.08,
-          "pct_below_52w_high": 53.6,
-          "high_20d": 23.79,
-          "low_20d": 12.71,
-          "resistance_above": [
-            23.41,
-            23.79,
-            29.6
-          ],
-          "support_below": [
-            12.71
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 16.46,
-          "premarket_low": 15.7,
-          "premarket_last": 16.19,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "TE",
-      "description": "T1 Energy Inc.",
-      "close": 1.3,
-      "premarket_close": 1.36,
-      "premarket_change": 4.615384615384619,
-      "premarket_volume": 352869,
-      "premarket_high": 1.4,
-      "premarket_low": 1.29,
-      "float_shares_outstanding": 255165406.496,
-      "relative_volume_10d_calc": 0.9206534976072303,
-      "average_volume_30d_calc": 24123462.533333335,
-      "market_cap_basic": 390781977.00000006,
-      "sector": "Producer Manufacturing",
-      "earnings_release_next_date": 1804161600,
-      "symbol": "NYSE:TE",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 1.3,
-          "prior_day_high": 1.38,
-          "prior_day_low": 1.26,
-          "ema20": 1.7,
-          "ema50": 2.57,
-          "sma200": 5.45,
-          "rsi14": 33.2,
-          "atr14": 0.27,
-          "atr_pct": 20.4,
-          "perf_1m_pct": -54.5,
-          "perf_3m_pct": -70.8,
-          "high_52w": 12.49,
-          "pct_below_52w_high": 89.6,
-          "high_20d": 3.38,
-          "low_20d": 0.97,
-          "resistance_above": [
-            2.91,
-            3.38,
-            4.05
-          ],
-          "support_below": [
-            0.97
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 1.4,
-          "premarket_low": 1.29,
-          "premarket_last": 1.36,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "AXTI",
-      "description": "AXT Inc",
-      "close": 37.96,
-      "premarket_close": 39.77,
-      "premarket_change": 4.7681770284510065,
-      "premarket_volume": 315264,
-      "premarket_high": 40.38,
-      "premarket_low": 37.7224,
-      "float_shares_outstanding": 62987888.103199996,
-      "relative_volume_10d_calc": 1.0463414060302958,
-      "average_volume_30d_calc": 11716127.8,
-      "market_cap_basic": 2494820387.0000005,
+      "name": "UMAC",
+      "description": "Unusual Machines, Inc.",
+      "close": 10.98,
+      "premarket_close": 11.7994,
+      "premarket_change": 7.462659380692166,
+      "premarket_volume": 130501,
+      "premarket_high": 11.81,
+      "premarket_low": 11.25,
+      "float_shares_outstanding": 47853087.5589,
+      "relative_volume_10d_calc": 0.8619915410015758,
+      "average_volume_30d_calc": 2958119.9,
+      "market_cap_basic": 569990497,
       "sector": "Electronic Technology",
-      "earnings_release_next_date": 1802952000,
-      "symbol": "NASDAQ:AXTI",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 37.96,
-          "prior_day_high": 40.41,
-          "prior_day_low": 37.71,
-          "ema20": 40.6,
-          "ema50": 50.7,
-          "sma200": 66.71,
-          "rsi14": 44.3,
-          "atr14": 6.15,
-          "atr_pct": 16.2,
-          "perf_1m_pct": -37.6,
-          "perf_3m_pct": -37.4,
-          "high_52w": 143.16,
-          "pct_below_52w_high": 73.5,
-          "high_20d": 56.89,
-          "low_20d": 27.61,
-          "resistance_above": [
-            40.34,
-            49.04,
-            61.2
-          ],
-          "support_below": [
-            36.56,
-            27.61
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 40.38,
-          "premarket_low": 37.6,
-          "premarket_last": 39.77,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "AAOI",
-      "description": "Applied Optoelectronics, Inc.",
-      "close": 42.08,
-      "premarket_close": 43.98,
-      "premarket_change": 4.515209125475282,
-      "premarket_volume": 309417,
-      "premarket_high": 44.21,
-      "premarket_low": 42.29,
-      "float_shares_outstanding": 86091742.7271,
-      "relative_volume_10d_calc": 0.8557858868097503,
-      "average_volume_30d_calc": 13802381.266666668,
-      "market_cap_basic": 3819632766.0000005,
-      "sector": "Electronic Technology",
-      "earnings_release_next_date": 1803556800,
-      "symbol": "NASDAQ:AAOI",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 42.08,
-          "prior_day_high": 44.8,
-          "prior_day_low": 41.13,
-          "ema20": 48.95,
-          "ema50": 68.82,
-          "sma200": 114.76,
-          "rsi14": 37.9,
-          "atr14": 6.56,
-          "atr_pct": 15.6,
-          "perf_1m_pct": -46.9,
-          "perf_3m_pct": -60.9,
-          "high_52w": 233.67,
-          "pct_below_52w_high": 82.0,
-          "high_20d": 71.57,
-          "low_20d": 32.6,
-          "resistance_above": [
-            57.94,
-            83.31,
-            110.74
-          ],
-          "support_below": [
-            32.6
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 44.21,
-          "premarket_low": 41.73,
-          "premarket_last": 43.98,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "CRCL",
-      "description": "Circle Internet Group, Inc.",
-      "close": 48.35,
-      "premarket_close": 51.5,
-      "premarket_change": 6.514994829369179,
-      "premarket_volume": 294310,
-      "premarket_high": 52.25,
-      "premarket_low": 50.63,
-      "float_shares_outstanding": 194632334.7206,
-      "relative_volume_10d_calc": 1.2581812718199576,
-      "average_volume_30d_calc": 10078012.833333334,
-      "market_cap_basic": 12404342485,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1804075200,
-      "symbol": "NYSE:CRCL",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 48.35,
-          "prior_day_high": 50.26,
-          "prior_day_low": 47.22,
-          "ema20": 58.66,
-          "ema50": 69.27,
-          "sma200": 85.54,
-          "rsi14": 28.5,
-          "atr14": 4.77,
-          "atr_pct": 9.9,
-          "perf_1m_pct": -39.6,
-          "perf_3m_pct": -49.4,
-          "high_52w": 140.0,
-          "pct_below_52w_high": 65.5,
-          "high_20d": 77.59,
-          "low_20d": 43.11,
-          "resistance_above": [
-            77.59,
-            87.6,
-            88.4
-          ],
-          "support_below": [
-            43.11
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 52.25,
-          "premarket_low": 50.05,
-          "premarket_last": 51.46,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "PURR",
-      "description": "Hyperliquid Strategies Inc",
-      "close": 7.74,
-      "premarket_close": 8.33,
-      "premarket_change": 7.622739018087852,
-      "premarket_volume": 276784,
-      "premarket_high": 8.48,
-      "premarket_low": 8.06,
-      "float_shares_outstanding": 251762154.3478,
-      "relative_volume_10d_calc": 0.448021691992573,
-      "average_volume_30d_calc": 15173048.5,
-      "market_cap_basic": 2144047492.0000002,
-      "sector": "Finance",
-      "earnings_release_next_date": 1802865600,
-      "symbol": "NASDAQ:PURR",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 7.74,
-          "prior_day_high": 7.97,
-          "prior_day_low": 7.57,
-          "ema20": 8.48,
-          "ema50": 9.32,
-          "sma200": 8.08,
-          "rsi14": 41.3,
-          "atr14": 0.83,
-          "atr_pct": 10.7,
-          "perf_1m_pct": -37.0,
-          "perf_3m_pct": -36.8,
-          "high_52w": 14.76,
-          "pct_below_52w_high": 47.6,
-          "high_20d": 10.98,
-          "low_20d": 6.9,
-          "resistance_above": [
-            9.0,
-            9.85,
-            12.33
-          ],
-          "support_below": [
-            7.99,
-            6.9
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 8.48,
-          "premarket_low": 8.13,
-          "premarket_last": 8.33,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "HUT",
-      "description": "Hut 8 Corp.",
-      "close": 56.35,
-      "premarket_close": 60.8,
-      "premarket_change": 7.897071872227144,
-      "premarket_volume": 265272,
-      "premarket_high": 62.5,
-      "premarket_low": 56.25,
-      "float_shares_outstanding": 109471414.97399999,
-      "relative_volume_10d_calc": 0.9834461242730026,
-      "average_volume_30d_calc": 6340123.933333334,
-      "market_cap_basic": 6764115865,
-      "sector": "Technology Services",
       "earnings_release_next_date": 1806580800,
-      "symbol": "NASDAQ:HUT",
+      "symbol": "AMEX:UMAC",
       "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 56.35,
-          "prior_day_high": 57.42,
-          "prior_day_low": 52.46,
-          "ema20": 56.0,
-          "ema50": 66.39,
-          "sma200": 82.27,
-          "rsi14": 47.8,
-          "atr14": 6.89,
-          "atr_pct": 12.2,
-          "perf_1m_pct": -15.2,
-          "perf_3m_pct": -28.3,
-          "high_52w": 140.8,
-          "pct_below_52w_high": 60.0,
-          "high_20d": 64.58,
-          "low_20d": 42.19,
-          "resistance_above": [
-            61.83,
-            63.06,
-            70.0
-          ],
-          "support_below": [
-            58.75,
-            50.88,
-            42.19
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
+        "daily": null,
         "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 62.5,
-          "premarket_low": 56.81,
-          "premarket_last": 60.8,
+          "date": "2026-12-02",
+          "premarket_high": 11.8,
+          "premarket_low": 11.25,
+          "premarket_last": 11.8,
           "bars_5m": 0
         },
-        "news": null
-      }
-    },
-    {
-      "name": "FLNC",
-      "description": "Fluence Energy, Inc.",
-      "close": 5.27,
-      "premarket_close": 5.495,
-      "premarket_change": 4.26944971537003,
-      "premarket_volume": 230636,
-      "premarket_high": 5.54,
-      "premarket_low": 5.29,
-      "float_shares_outstanding": 110806122.6433,
-      "relative_volume_10d_calc": 0.9718996778617873,
-      "average_volume_30d_calc": 8980785.766666668,
-      "market_cap_basic": 973519092,
-      "sector": "Producer Manufacturing",
-      "earnings_release_next_date": 1802347200,
-      "symbol": "NASDAQ:FLNC",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 5.27,
-          "prior_day_high": 5.3,
-          "prior_day_low": 4.93,
-          "ema20": 4.84,
-          "ema50": 6.3,
-          "sma200": 13.4,
-          "rsi14": 51.9,
-          "atr14": 0.54,
-          "atr_pct": 10.2,
-          "perf_1m_pct": -13.5,
-          "perf_3m_pct": -51.2,
-          "high_52w": 33.51,
-          "pct_below_52w_high": 84.3,
-          "high_20d": 6.56,
-          "low_20d": 3.41,
-          "resistance_above": [
-            6.26,
-            6.56,
-            8.06
-          ],
-          "support_below": [
-            5.32,
-            3.41
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 5.54,
-          "premarket_low": 5.22,
-          "premarket_last": 5.5,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "BTDR",
-      "description": "Bitdeer Technologies Group",
-      "close": 3.55,
-      "premarket_close": 3.76,
-      "premarket_change": 5.915492957746478,
-      "premarket_volume": 225477,
-      "premarket_high": 3.9,
-      "premarket_low": 3.6,
-      "float_shares_outstanding": 158753845.755,
-      "relative_volume_10d_calc": 0.8528092497408946,
-      "average_volume_30d_calc": 14545671.5,
-      "market_cap_basic": 980491574,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1808308800,
-      "symbol": "NASDAQ:BTDR",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 3.55,
-          "prior_day_high": 3.62,
-          "prior_day_low": 3.06,
-          "ema20": 4.71,
-          "ema50": 6.88,
-          "sma200": 10.85,
-          "rsi14": 35.5,
-          "atr14": 0.74,
-          "atr_pct": 20.8,
-          "perf_1m_pct": -53.2,
-          "perf_3m_pct": -67.3,
-          "high_52w": 20.72,
-          "pct_below_52w_high": 82.9,
-          "high_20d": 7.25,
-          "low_20d": 2.61,
-          "resistance_above": [
-            7.25,
-            7.93,
-            11.82
-          ],
-          "support_below": [
-            2.61
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 3.9,
-          "premarket_low": 3.59,
-          "premarket_last": 3.77,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "TEM",
-      "description": "Tempus AI, Inc.",
-      "close": 59.87,
-      "premarket_close": 62.37,
-      "premarket_change": 4.175714047102055,
-      "premarket_volume": 196576,
-      "premarket_high": 63.47,
-      "premarket_low": 61.38,
-      "float_shares_outstanding": 109412944.45425,
-      "relative_volume_10d_calc": 1.402154728943541,
-      "average_volume_30d_calc": 6226487.866666666,
-      "market_cap_basic": 10920385878.999998,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1803988800,
-      "symbol": "NASDAQ:TEM",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 59.87,
-          "prior_day_high": 60.0,
-          "prior_day_low": 56.54,
-          "ema20": 64.23,
-          "ema50": 67.12,
-          "sma200": 57.63,
-          "rsi14": 42.7,
-          "atr14": 6.01,
-          "atr_pct": 10.0,
-          "perf_1m_pct": -23.1,
-          "perf_3m_pct": -5.0,
-          "high_52w": 89.09,
-          "pct_below_52w_high": 32.8,
-          "high_20d": 85.75,
-          "low_20d": 50.09,
-          "resistance_above": [
-            72.81,
-            81.83,
-            84.47
-          ],
-          "support_below": [
-            61.51,
-            57.72,
-            50.09
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 63.47,
-          "premarket_low": 60.74,
-          "premarket_last": 62.37,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "SBET",
-      "description": "Sharplink, Inc.",
-      "close": 4.63,
-      "premarket_close": 5,
-      "premarket_change": 7.9913606911447115,
-      "premarket_volume": 147960,
-      "premarket_high": 5.07,
-      "premarket_low": 4.84,
-      "float_shares_outstanding": 202904879.722,
-      "relative_volume_10d_calc": 1.1145559084116359,
-      "average_volume_30d_calc": 9766826.8,
-      "market_cap_basic": 1006312962,
-      "sector": "Commercial Services",
-      "earnings_release_next_date": 1806926400,
-      "symbol": "NASDAQ:SBET",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 4.63,
-          "prior_day_high": 4.73,
-          "prior_day_low": 4.51,
-          "ema20": 5.5,
-          "ema50": 6.55,
-          "sma200": 6.92,
-          "rsi14": 30.7,
-          "atr14": 0.44,
-          "atr_pct": 9.4,
-          "perf_1m_pct": -36.0,
-          "perf_3m_pct": -46.3,
-          "high_52w": 12.29,
-          "pct_below_52w_high": 62.3,
-          "high_20d": 7.29,
-          "low_20d": 4.24,
-          "resistance_above": [
-            5.25,
-            7.29,
-            8.53
-          ],
-          "support_below": [
-            4.24
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 5.07,
-          "premarket_low": 4.81,
-          "premarket_last": 5.0,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "FCEL",
-      "description": "FuelCell Energy, Inc.",
-      "close": 8.36,
-      "premarket_close": 8.9899,
-      "premarket_change": 7.5346889952153235,
-      "premarket_volume": 136810,
-      "premarket_high": 9.06,
-      "premarket_low": 8.35,
-      "float_shares_outstanding": 73747755.22500001,
-      "relative_volume_10d_calc": 1.1382317098837107,
-      "average_volume_30d_calc": 5561875.966666667,
-      "market_cap_basic": 668417027,
-      "sector": "Electronic Technology",
-      "earnings_release_next_date": 1797508800,
-      "symbol": "NASDAQ:FCEL",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 8.36,
-          "prior_day_high": 8.45,
-          "prior_day_low": 7.99,
-          "ema20": 9.13,
-          "ema50": 11.88,
-          "sma200": 15.02,
-          "rsi14": 41.5,
-          "atr14": 1.05,
-          "atr_pct": 12.6,
-          "perf_1m_pct": -31.4,
-          "perf_3m_pct": -51.5,
-          "high_52w": 37.88,
-          "pct_below_52w_high": 77.9,
-          "high_20d": 11.68,
-          "low_20d": 6.41,
-          "resistance_above": [
-            11.15,
-            11.68,
-            12.57
-          ],
-          "support_below": [
-            8.18,
-            6.41
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 9.06,
-          "premarket_low": 8.43,
-          "premarket_last": 8.99,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "AEHR",
-      "description": "Aehr Test Systems",
-      "close": 46.35,
-      "premarket_close": 50.9201,
-      "premarket_change": 9.859978425026961,
-      "premarket_volume": 131782,
-      "premarket_high": 52.9798,
-      "premarket_low": 46.37,
-      "float_shares_outstanding": 31197398.0868,
-      "relative_volume_10d_calc": 1.0456258202294983,
-      "average_volume_30d_calc": 2781591.966666667,
-      "market_cap_basic": 1520038390,
-      "sector": "Electronic Technology",
-      "earnings_release_next_date": 1799928000,
-      "symbol": "NASDAQ:AEHR",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 46.35,
-          "prior_day_high": 47.36,
-          "prior_day_low": 44.61,
-          "ema20": 51.7,
-          "ema50": 64.03,
-          "sma200": 76.87,
-          "rsi14": 42.2,
-          "atr14": 6.96,
-          "atr_pct": 15.0,
-          "perf_1m_pct": -24.3,
-          "perf_3m_pct": -41.5,
-          "high_52w": 147.4,
-          "pct_below_52w_high": 68.6,
-          "high_20d": 68.36,
-          "low_20d": 36.47,
-          "resistance_above": [
-            54.09,
-            65.34,
-            66.21
-          ],
-          "support_below": [
-            47.01,
-            36.47
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 52.98,
-          "premarket_low": 46.05,
-          "premarket_last": 50.69,
-          "bars_5m": 0
-        },
-        "news": null
-      }
-    },
-    {
-      "name": "GLXY",
-      "description": "Galaxy Digital Inc.",
-      "close": 11.89,
-      "premarket_close": 12.75,
-      "premarket_change": 7.232968881412948,
-      "premarket_volume": 131059,
-      "premarket_high": 13,
-      "premarket_low": 12.17,
-      "float_shares_outstanding": 186007563.04000002,
-      "relative_volume_10d_calc": 1.0485937279756912,
-      "average_volume_30d_calc": 9625136.033333333,
-      "market_cap_basic": 4586412186,
-      "sector": "Finance",
-      "earnings_release_next_date": 1802174400,
-      "symbol": "NASDAQ:GLXY",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-11-30",
-          "close": 11.89,
-          "prior_day_high": 12.49,
-          "prior_day_low": 11.52,
-          "ema20": 13.51,
-          "ema50": 16.49,
-          "sma200": 22.89,
-          "rsi14": 39.1,
-          "atr14": 1.58,
-          "atr_pct": 13.3,
-          "perf_1m_pct": -34.4,
-          "perf_3m_pct": -51.7,
-          "high_52w": 36.1,
-          "pct_below_52w_high": 67.1,
-          "high_20d": 16.85,
-          "low_20d": 10.45,
-          "resistance_above": [
-            14.26,
-            16.35,
-            19.5
-          ],
-          "support_below": [
-            11.78,
-            10.45
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-01",
-          "premarket_high": 13.0,
-          "premarket_low": 12.17,
-          "premarket_last": 12.75,
-          "bars_5m": 0
-        },
-        "news": null
+        "news": {
+          "hours": 48,
+          "count": 0,
+          "tone": "none",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "top": []
+        }
       }
     }
   ]
