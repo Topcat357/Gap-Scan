@@ -1,77 +1,87 @@
-# Trending after the open - 2026-12-02 10:35 ET
-Data: live (logged-in session). 15 matches, top 15 by relative_volume_intraday|5.
+# Trending after the open - 2026-12-03 10:35 ET
+Data: live (logged-in session). 17 matches, top 17 by relative_volume_intraday|5.
 
-**LFTO** (NASDAQ:LFTO) - Liftoff Mobile, Inc.
-- $26.35 | day 9.9% | from open 7.4% | VWAP $25.97
-- Intraday RVOL 10.2 | RSI 68 | Float 31.1M | Mkt cap 4.5B
-- Sector: Technology Services | Next earnings: 2027-03-03
+**ADTN** (NASDAQ:ADTN) - ADTRAN Holdings, Inc.
+- $5.69 | day 10.7% | from open 5.9% | VWAP $5.57
+- Intraday RVOL 7.0 | RSI 59 | Float 74.8M | Mkt cap 463.7M
+- Sector: Electronic Technology | Next earnings: 2027-03-03
 
-**NWL** (NASDAQ:NWL) - Newell Brands Inc.
-- $6.87 | day 17.2% | from open 6.5% | VWAP $6.70
-- Intraday RVOL 8.1 | RSI 69 | Float 419.8M | Mkt cap 2.9B
-- Sector: Producer Manufacturing | Next earnings: 2027-02-05
+**QUBT** (NASDAQ:QUBT) - Quantum Computing Inc.
+- $6.29 | day 13.2% | from open 8.7% | VWAP $6.07
+- Intraday RVOL 6.7 | RSI 57 | Float 201.2M | Mkt cap 1.4B
+- Sector: Technology Services | Next earnings: 2027-03-31
 
-**NCNO** (NASDAQ:NCNO) - nCino, Inc.
-- $21.34 | day 5.7% | from open 4.2% | VWAP $21.24
-- Intraday RVOL 4.0 | RSI 48 | Float 97.8M | Mkt cap 2.3B
-- Sector: Technology Services | Next earnings: 2027-03-30
+**RSI** (NYSE:RSI) - Rush Street Interactive, Inc.
+- $13.18 | day 20.3% | from open 11.0% | VWAP $12.82
+- Intraday RVOL 6.0 | RSI 52 | Float 111.5M | Mkt cap 3.0B
+- Sector: Consumer Services | Next earnings: 2027-03-03
 
-**METC** (NASDAQ:METC) - Ramaco Resources, Inc.
-- $7.25 | day 14.8% | from open 10.6% | VWAP $7.01
-- Intraday RVOL 2.9 | RSI 57 | Float 42.4M | Mkt cap 421.6M
-- Sector: Energy Minerals | Next earnings: 2027-03-11
+**IONQ** (NYSE:IONQ) - IonQ, Inc.
+- $33.82 | day 17.5% | from open 9.5% | VWAP $32.70
+- Intraday RVOL 4.0 | RSI 61 | Float 425.9M | Mkt cap 14.6B
+- Sector: Electronic Technology | Next earnings: 2027-03-03
 
-**FRPT** (NASDAQ:FRPT) - Freshpet, Inc.
-- $66.95 | day 5.2% | from open 4.0% | VWAP $66.09
-- Intraday RVOL 2.5 | RSI 54 | Float 47.1M | Mkt cap 3.2B
-- Sector: Consumer Non-Durables | Next earnings: 2027-03-01
+**QBTS** (NASDAQ:QBTS) - D-Wave Quantum Inc.
+- $10.79 | day 15.0% | from open 8.6% | VWAP $10.50
+- Intraday RVOL 4.0 | RSI 57 | Float 366.6M | Mkt cap 4.1B
+- Sector: Electronic Technology | Next earnings: 2027-04-09
 
-**CDNA** (NASDAQ:CDNA) - CareDx, Inc.
-- $84.92 | day 7.4% | from open 9.2% | VWAP $82.95
-- Intraday RVOL 2.5 | RSI 63 | Float 47.8M | Mkt cap 4.5B
-- Sector: Health Technology | Next earnings: 2027-03-03
+**RGTI** (NASDAQ:RGTI) - Rigetti Computing, Inc.
+- $11.85 | day 14.3% | from open 8.6% | VWAP $11.52
+- Intraday RVOL 3.8 | RSI 60 | Float 335.8M | Mkt cap 4.1B
+- Sector: Electronic Technology | Next earnings: 2027-03-10
 
-**FCEL** (NASDAQ:FCEL) - FuelCell Energy, Inc.
-- $10.62 | day 2.4% | from open 5.5% | VWAP $10.39
-- Intraday RVOL 2.4 | RSI 53 | Float 73.7M | Mkt cap 848.7M
-- Sector: Electronic Technology | Next earnings: 2026-12-17
+**BBNX** (NASDAQ:BBNX) - Beta Bionics, Inc.
+- $16.42 | day 4.5% | from open 5.9% | VWAP $16.11
+- Intraday RVOL 3.5 | RSI 51 | Float 46.8M | Mkt cap 892.7M
+- Sector: Health Technology | Next earnings: 2027-03-30
 
-**MWH** (NASDAQ:MWH) - SOLV Energy, Inc.
-- $30.20 | day 7.1% | from open 7.7% | VWAP $29.58
-- Intraday RVOL 2.4 | RSI 64 | Float 48.3M | Mkt cap 6.1B
-- Sector: Industrial Services | Next earnings: 2027-03-25
+**ASST** (NASDAQ:ASST) - Strive, Inc.
+- $13.20 | day -9.9% | from open 3.5% | VWAP $12.99
+- Intraday RVOL 3.4 | RSI 31 | Float 116.0M | Mkt cap 1.7B
+- Sector: Finance | Next earnings: 2027-03-25
 
-**CLMT** (NASDAQ:CLMT) - Calumet, Inc
-- $31.39 | day 7.9% | from open 6.7% | VWAP $30.93
-- Intraday RVOL 2.3 | RSI 36 | Float 69.2M | Mkt cap 2.8B
-- Sector: Energy Minerals | Next earnings: 2027-02-26
+**INFQ** (NYSE:INFQ) - Infleqtion, Inc.
+- $10.50 | day 14.4% | from open 8.6% | VWAP $10.24
+- Intraday RVOL 3.1 | RSI 64 | Float 189.7M | Mkt cap 2.4B
+- Sector: Electronic Technology | Next earnings: 2027-04-14
 
-**RNG** (NYSE:RNG) - RingCentral, Inc.
-- $72.30 | day 2.7% | from open 4.5% | VWAP $71.19
-- Intraday RVOL 2.2 | RSI 48 | Float 73.5M | Mkt cap 6.1B
-- Sector: Technology Services | Next earnings: 2027-02-23
+**TENB** (NASDAQ:TENB) - Tenable Holdings, Inc.
+- $53.48 | day 7.2% | from open 4.6% | VWAP $52.82
+- Intraday RVOL 3.0 | RSI 69 | Float 102.9M | Mkt cap 5.6B
+- Sector: Technology Services | Next earnings: 2027-02-09
 
-**GO** (NASDAQ:GO) - Grocery Outlet Holding Corp.
-- $10.81 | day 3.2% | from open 3.8% | VWAP $10.69
-- Intraday RVOL 2.2 | RSI 37 | Float 90.5M | Mkt cap 1.1B
-- Sector: Retail Trade | Next earnings: 2027-03-02
+**EROC** (NYSE:EROC) - ERock, Inc.
+- $8.31 | day 12.9% | from open 6.8% | VWAP $8.03
+- Intraday RVOL 2.5 | RSI 55 | Float 28.8M | Mkt cap 1.8B
+- Sector: Producer Manufacturing | Next earnings: 2027-03-03
 
-**SHC** (NASDAQ:SHC) - Sotera Health Company
-- $17.09 | day 6.4% | from open 4.1% | VWAP $16.95
-- Intraday RVOL 2.2 | RSI 55 | Float 279.6M | Mkt cap 4.9B
-- Sector: Health Technology | Next earnings: 2027-03-02
+**CSIQ** (NASDAQ:CSIQ) - Canadian Solar Inc.
+- $5.08 | day -7.6% | from open 3.2% | VWAP $4.95
+- Intraday RVOL 2.3 | RSI 28 | Float 47.6M | Mkt cap 344.6M
+- Sector: Electronic Technology | Next earnings: 2027-03-18
 
-**NVCR** (NASDAQ:NVCR) - NovoCure Limited
-- $11.45 | day 4.3% | from open 4.0% | VWAP $11.44
-- Intraday RVOL 2.1 | RSI 42 | Float 105.1M | Mkt cap 1.3B
-- Sector: Health Technology | Next earnings: 2027-02-25
+**VIRT** (NYSE:VIRT) - Virtu Financial, Inc.
+- $59.15 | day 3.7% | from open 4.7% | VWAP $58.00
+- Intraday RVOL 2.1 | RSI 55 | Float 84.6M | Mkt cap 9.2B
+- Sector: Finance | Next earnings: 2027-01-28
 
-**CERT** (NASDAQ:CERT) - Certara, Inc.
-- $11.52 | day 4.8% | from open 4.3% | VWAP $11.35
-- Intraday RVOL 2.1 | RSI 59 | Float 97.1M | Mkt cap 1.8B
-- Sector: Technology Services | Next earnings: 2027-03-04
+**JMKE** (NYSE:JMKE) - Jersey Mike's Subs Inc.
+- $19.77 | day 3.7% | from open 4.8% | VWAP $19.48
+- Intraday RVOL 2.1 | RSI 60 | Float 190.3M | Mkt cap 6.3B
+- Sector: Consumer Services | Next earnings: 2027-03-03
 
-**UMAC** (AMEX:UMAC) - Unusual Machines, Inc.
-- $12.65 | day 15.2% | from open 5.0% | VWAP $12.36
-- Intraday RVOL 2.1 | RSI 51 | Float 47.9M | Mkt cap 656.7M
-- Sector: Electronic Technology | Next earnings: 2027-04-01
+**KR** (NYSE:KR) - Kroger Company (The)
+- $68.50 | day 2.3% | from open 4.9% | VWAP $67.30
+- Intraday RVOL 2.1 | RSI 53 | Float 588.7M | Mkt cap 40.5B
+- Sector: Retail Trade | Next earnings: 2027-03-04
+
+**HOOD** (NASDAQ:HOOD) - Robinhood Markets, Inc.
+- $73.73 | day -2.2% | from open 4.5% | VWAP $72.37
+- Intraday RVOL 2.0 | RSI 44 | Float 763.6M | Mkt cap 66.4B
+- Sector: Finance | Next earnings: 2027-02-16
+
+**GFS** (NASDAQ:GFS) - GlobalFoundries Inc.
+- $41.60 | day 4.5% | from open 3.3% | VWAP $41.16
+- Intraday RVOL 2.0 | RSI 53 | Float 148.5M | Mkt cap 22.8B
+- Sector: Electronic Technology | Next earnings: 2027-02-16
