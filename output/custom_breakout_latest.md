@@ -1,66 +1,78 @@
-# Breaking out now - 2026-12-02 08:37 ET
-Checked 228 candidates on daily bars; 16 passed. Settings: vol_mult=1.5, lookback=20, min_avg_vol=1000000, price_min=5, price_max=100, mcap_min=1000000000
+# Breaking out now - 2026-12-03 08:37 ET
+Checked 147 candidates on daily bars; 19 passed. Settings: vol_mult=1.5, lookback=20, min_avg_vol=1000000, price_min=5, price_max=100, mcap_min=1000000000
 
-**VSTS** (NYSE:VSTS) - Vestis Corporation | $15.78 | Consumer Non-Durables | Mkt cap 2.1B
-- New 20-day high $15.87 vs prior $15.19 (closed above); close in top 7% of day's range | Volume 3.1x 20-day avg
-- RSI 66 | Next earnings: 2027-02-10
+**GTLB** (NASDAQ:GTLB) - GitLab Inc. | $53.71 | Technology Services | Mkt cap 8.9B
+- New 20-day high $58.51 vs prior $53.58 (closed above); close in top 52% of day's range | Volume 6.83x 20-day avg
+- RSI 67 | Next earnings: 2027-03-08
 
-**SMMT** (NASDAQ:SMMT) - Summit Therapeutics Inc. | $23.48 | Health Technology | Mkt cap 18.8B
-- New 20-day high $23.81 vs prior $20.60 (closed above); close in top 8% of day's range | Volume 2.53x 20-day avg
-- RSI 74 | Next earnings: 2027-03-18
+**LFTO** (NASDAQ:LFTO) - Liftoff Mobile, Inc. | $26.21 | Technology Services | Mkt cap 4.4B
+- New 20-day high $27.10 vs prior $26.88 (did NOT close above); close in top 34% of day's range | Volume 5.15x 20-day avg
+- RSI 68 | Next earnings: 2027-03-03
 
-**AMPL** (NASDAQ:AMPL) - Amplitude, Inc. | $19.41 | Technology Services | Mkt cap 2.5B
-- New 20-day high $19.47 vs prior $18.85 (closed above); close in top 3% of day's range | Volume 2.21x 20-day avg
-- RSI 70 | Next earnings: 2027-02-24
+**NWL** (NASDAQ:NWL) - Newell Brands Inc. | $6.90 | Producer Manufacturing | Mkt cap 2.9B
+- New 20-day high $7.17 vs prior $6.14 (closed above); close in top 33% of day's range | Volume 4.26x 20-day avg
+- RSI 69 | Next earnings: 2027-02-05
 
-**NEO** (NASDAQ:NEO) - NeoGenomics, Inc. | $17.23 | Health Services | Mkt cap 2.2B
-- New 20-day high $18.29 vs prior $17.67 (did NOT close above); close in top 64% of day's range | Volume 2.16x 20-day avg
-- RSI 59 | Next earnings: 2027-02-23
+**RKT** (NYSE:RKT) - Rocket Companies, Inc. | $15.58 | Finance | Mkt cap 44.2B
+- New 20-day high $16.03 vs prior $15.40 (closed above); close in top 94% of day's range | Volume 3.17x 20-day avg
+- RSI 66 | Next earnings: 2027-02-25
 
-**TRVI** (NASDAQ:TRVI) - Trevi Therapeutics, Inc. | $15.13 | Health Technology | Mkt cap 2.2B
-- New 20-day high $15.79 vs prior $15.66 (did NOT close above); close in top 65% of day's range | Volume 2.01x 20-day avg
-- RSI 59 | Next earnings: 2027-03-23
+**BOX** (NYSE:BOX) - Box, Inc. | $49.54 | Technology Services | Mkt cap 6.8B
+- New 20-day high $50.81 vs prior $47.58 (closed above); close in top 32% of day's range | Volume 2.99x 20-day avg
+- RSI 73 | Next earnings: 2027-03-09
 
-**HLF** (NYSE:HLF) - Herbalife Ltd. | $18.30 | Consumer Non-Durables | Mkt cap 1.9B
-- New 20-day high $18.59 vs prior $17.87 (closed above); close in top 24% of day's range | Volume 1.99x 20-day avg
-- RSI 76 | Next earnings: 2027-02-17
+**VSTS** (NYSE:VSTS) - Vestis Corporation | $16.32 | Consumer Non-Durables | Mkt cap 2.2B
+- New 20-day high $16.67 vs prior $15.87 (closed above); close in top 56% of day's range | Volume 2.94x 20-day avg
+- RSI 70 | Next earnings: 2027-02-10
 
-**TECH** (NASDAQ:TECH) - Bio-Techne Corp | $72.99 | Health Technology | Mkt cap 11.5B
-- New 20-day high $73.00 vs prior $72.94 (closed above); close in top 6% of day's range | Volume 1.9x 20-day avg
-- RSI 63 | Next earnings: 2027-02-02
+**KNTK** (NYSE:KNTK) - Kinetik Holdings Inc. | $59.89 | Industrial Services | Mkt cap 9.8B
+- New 20-day high $60.90 vs prior $60.36 (did NOT close above); close in top 52% of day's range | Volume 2.57x 20-day avg
+- RSI 63 | Next earnings: 2027-03-03
 
-**BEPC** (NYSE:BEPC) - Brookfield Renewable Corporation | $33.98 | Utilities | Mkt cap 5.1B
-- New 20-day high $34.11 vs prior $33.21 (closed above); close in top 8% of day's range | Volume 1.83x 20-day avg
-- RSI 70 | Next earnings: 2027-01-29
+**SMMT** (NASDAQ:SMMT) - Summit Therapeutics Inc. | $27.69 | Health Technology | Mkt cap 22.1B
+- New 20-day high $27.85 vs prior $23.81 (closed above); close in top 4% of day's range | Volume 2.35x 20-day avg
+- RSI 79 | Next earnings: 2027-03-18
 
-**CELH** (NASDAQ:CELH) - Celsius Holdings, Inc. | $32.61 | Consumer Non-Durables | Mkt cap 8.2B
-- New 20-day high $34.46 vs prior $33.69 (did NOT close above); close in top 93% of day's range | Volume 1.78x 20-day avg
-- RSI 60 | Next earnings: 2027-03-04
+**PTRN** (NASDAQ:PTRN) - Pattern Group Inc. - Series A | $23.75 | Commercial Services | Mkt cap 4.2B
+- New 20-day high $24.32 vs prior $22.19 (closed above); close in top 16% of day's range | Volume 2.29x 20-day avg
+- RSI 71 | Next earnings: 2027-03-11
 
-**SWIM** (NASDAQ:SWIM) - Latham Group, Inc. | $8.68 | Producer Manufacturing | Mkt cap 1.0B
-- New 20-day high $8.81 vs prior $8.65 (closed above); close in top 27% of day's range | Volume 1.74x 20-day avg
-- RSI 70 | Next earnings: 2027-03-09
+**IRWD** (NASDAQ:IRWD) - Ironwood Pharmaceuticals, Inc. | $6.15 | Health Technology | Mkt cap 1.0B
+- New 20-day high $6.44 vs prior $5.47 (closed above); close in top 35% of day's range | Volume 2.25x 20-day avg
+- RSI 87 | Next earnings: 2027-02-18
 
-**MLTX** (NASDAQ:MLTX) - MoonLake Immunotherapeutics | $14.23 | Health Technology | Mkt cap 1.2B
-- New 20-day high $14.85 vs prior $14.46 (did NOT close above); close in top 51% of day's range | Volume 1.7x 20-day avg
-- RSI 66 | Next earnings: 2027-03-04
+**MWH** (NASDAQ:MWH) - SOLV Energy, Inc. | $31.59 | Industrial Services | Mkt cap 6.4B
+- New 20-day high $31.92 vs prior $28.92 (closed above); close in top 8% of day's range | Volume 2.22x 20-day avg
+- RSI 67 | Next earnings: 2027-03-25
 
-**DPC** (NYSE:DPC) - DPC Holdings PLC | $36.46 | Producer Manufacturing | Mkt cap 5.4B
-- New 20-day high $37.12 vs prior $36.75 (did NOT close above); close in top 52% of day's range | Volume 1.68x 20-day avg
-- RSI 58 | Next earnings: 2027-02-25
+**VIRT** (NYSE:VIRT) - Virtu Financial, Inc. | $57.03 | Finance | Mkt cap 8.9B
+- New 20-day high $62.64 vs prior $61.78 (did NOT close above); close in top 94% of day's range | Volume 2.18x 20-day avg
+- RSI 50 | Next earnings: 2027-01-28
 
-**CHYM** (NASDAQ:CHYM) - Chime Financial, Inc. | $34.33 | Technology Services | Mkt cap 13.0B
-- New 20-day high $34.95 vs prior $34.63 (did NOT close above); close in top 57% of day's range | Volume 1.65x 20-day avg
-- RSI 65 | Next earnings: 2027-03-03
+**PCG** (NYSE:PCG) - Pacific Gas & Electric Co. | $14.64 | Utilities | Mkt cap 32.2B
+- New 20-day high $14.74 vs prior $14.51 (closed above); close in top 29% of day's range | Volume 1.86x 20-day avg
+- RSI 70 | Next earnings: 2027-02-25
 
-**KVYO** (NYSE:KVYO) - Klaviyo, Inc. Series A | $24.55 | Technology Services | Mkt cap 6.9B
-- New 20-day high $25.24 vs prior $24.61 (did NOT close above); close in top 47% of day's range | Volume 1.6x 20-day avg
-- RSI 71 | Next earnings: 2027-03-02
+**STOK** (NASDAQ:STOK) - Stoke Therapeutics, Inc. | $38.10 | Health Technology | Mkt cap 2.5B
+- New 20-day high $39.08 vs prior $38.40 (did NOT close above); close in top 59% of day's range | Volume 1.69x 20-day avg
+- RSI 84 | Next earnings: 2027-03-16
 
-**XNCR** (NASDAQ:XNCR) - Xencor, Inc. | $41.16 | Health Technology | Mkt cap 3.1B
-- New 20-day high $41.76 vs prior $40.60 (closed above); close in top 30% of day's range | Volume 1.56x 20-day avg
-- RSI 72 | Next earnings: 2027-02-24
+**NEO** (NASDAQ:NEO) - NeoGenomics, Inc. | $18.14 | Health Services | Mkt cap 2.3B
+- New 20-day high $18.39 vs prior $18.29 (did NOT close above); close in top 17% of day's range | Volume 1.67x 20-day avg
+- RSI 64 | Next earnings: 2027-02-23
 
-**GDYN** (NASDAQ:GDYN) - Grid Dynamics Holdings, Inc. | $14.08 | Technology Services | Mkt cap 1.1B
-- New 20-day high $14.58 vs prior $14.56 (did NOT close above); close in top 88% of day's range | Volume 1.53x 20-day avg
-- RSI 65 | Next earnings: 2027-02-25
+**SG** (NYSE:SG) - Sweetgreen, Inc. | $14.39 | Consumer Services | Mkt cap 1.7B
+- New 20-day high $14.49 vs prior $13.89 (closed above); close in top 8% of day's range | Volume 1.66x 20-day avg
+- RSI 70 | Next earnings: 2027-03-04
+
+**ELVN** (NASDAQ:ELVN) - Enliven Therapeutics, Inc. | $54.00 | Health Technology | Mkt cap 4.0B
+- New 20-day high $54.43 vs prior $52.57 (closed above); close in top 9% of day's range | Volume 1.58x 20-day avg
+- RSI 64 | Next earnings: 2027-03-18
+
+**PINS** (NYSE:PINS) - Pinterest, Inc. | $21.42 | Technology Services | Mkt cap 12.3B
+- New 20-day high $22.13 vs prior $21.60 (did NOT close above); close in top 96% of day's range | Volume 1.56x 20-day avg
+- RSI 62 | Next earnings: 2027-02-11
+
+**REPL** (NASDAQ:REPL) - Replimune Group, Inc. | $25.58 | Health Technology | Mkt cap 2.4B
+- New 20-day high $26.30 vs prior $25.48 (closed above); close in top 69% of day's range | Volume 1.55x 20-day avg
+- RSI 74 | Next earnings: 2027-02-02
