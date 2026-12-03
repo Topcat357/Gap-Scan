@@ -1,182 +1,59 @@
 {
-  "date": "2026-12-02",
-  "run_at": "2026-12-02 08:34",
+  "date": "2026-12-03",
+  "run_at": "2026-12-03 08:34",
   "profile": "standard",
   "data": "live (logged-in session)",
-  "enrich": "enriched 2/3 daily, 3/3 intraday, with news for top 3; 27s",
-  "total_matches": 3,
+  "enrich": "enriched 17/17 daily, 17/17 intraday, with news for top 5; 53s",
+  "total_matches": 17,
   "rows": [
     {
-      "name": "RKT",
-      "description": "Rocket Companies, Inc.",
-      "close": 15.07,
-      "premarket_close": 15.99,
-      "premarket_change": 6.10484406104844,
-      "premarket_volume": 1584466,
-      "premarket_high": 16.19,
-      "premarket_low": 15.84,
-      "float_shares_outstanding": 1875077905.8600001,
-      "relative_volume_10d_calc": 1.830541602736801,
-      "average_volume_30d_calc": 37561131.1,
-      "market_cap_basic": 42767101712.00001,
-      "sector": "Finance",
-      "earnings_release_next_date": 1803556800,
-      "symbol": "NYSE:RKT",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-01",
-          "close": 15.07,
-          "prior_day_high": 15.12,
-          "prior_day_low": 14.32,
-          "ema20": 14.02,
-          "ema50": 13.4,
-          "sma200": 14.04,
-          "rsi14": 62.6,
-          "atr14": 0.65,
-          "atr_pct": 4.3,
-          "perf_1m_pct": 17.7,
-          "perf_3m_pct": 15.7,
-          "high_52w": 24.36,
-          "pct_below_52w_high": 38.1,
-          "high_20d": 15.4,
-          "low_20d": 13.12,
-          "resistance_above": [],
-          "support_below": [
-            13.12,
-            11.35,
-            11.25
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-02",
-          "premarket_high": 16.19,
-          "premarket_low": 15.79,
-          "premarket_last": 16.01,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 1,
-          "tone": "neutral",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1,
-          "top": [
-            {
-              "published_utc": "2026-12-02T01:47:41Z",
-              "title": "Rocket Companies Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do?",
-              "publisher": "The Motley Fool",
-              "sentiment": "neutral",
-              "reason": "Business is growing after major acquisitions and Q3 revenue nearly doubled to $3.28 billion with a $709 million profit, but guided Q4 adjusted revenue lower and results depend heavily on mortgage rate",
-              "url": "https://www.fool.com/investing/2026/12/01/rocket-companies-joins-the-s-and-p-500-on-dec-4-should-you-buy-before-index-funds-do/?source=iedfolrf0000001"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "name": "GTLB",
-      "description": "GitLab Inc.",
-      "close": 47.57,
-      "premarket_close": 59.9,
-      "premarket_change": 25.91969728820685,
-      "premarket_volume": 312426,
-      "premarket_high": 61.76,
-      "premarket_low": 59.25,
-      "float_shares_outstanding": 144723626.5,
-      "relative_volume_10d_calc": 3.407643114600106,
-      "average_volume_30d_calc": 2909784.8333333335,
-      "market_cap_basic": 7925161949.000001,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1804507200,
-      "symbol": "NASDAQ:GTLB",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-01",
-          "close": 47.57,
-          "prior_day_high": 47.83,
-          "prior_day_low": 45.6,
-          "ema20": 47.08,
-          "ema50": 47.97,
-          "sma200": 35.44,
-          "rsi14": 49.4,
-          "atr14": 2.43,
-          "atr_pct": 5.1,
-          "perf_1m_pct": -12.1,
-          "perf_3m_pct": 5.5,
-          "high_52w": 58.01,
-          "pct_below_52w_high": 18.0,
-          "high_20d": 53.58,
-          "low_20d": 41.94,
-          "resistance_above": [],
-          "support_below": [
-            50.3,
-            46.01,
-            44.74
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-02",
-          "premarket_high": 62.66,
-          "premarket_low": 59.25,
-          "premarket_last": 59.89,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 2,
-          "tone": "positive",
-          "positive": 2,
-          "negative": 0,
-          "neutral": 0,
-          "top": [
-            {
-              "published_utc": "2026-12-02T00:23:14Z",
-              "title": "GitLab Stock Has Been on Fire. The Company Just Threw Gas on the Flames.",
-              "publisher": "The Motley Fool",
-              "sentiment": "positive",
-              "reason": "GitLab beat revenue and EPS consensus estimates, reported record gross bookings, accelerating ARR growth, strong new customer acquisition, rising net revenue retention, and raised Q4 guidance. Managem",
-              "url": "https://www.fool.com/investing/2026/12/01/gitlab-stock-has-been-on-fire-the-company-just-threw-gas-on-the-flames/?source=iedfolrf0000001"
-            },
-            {
-              "published_utc": "2026-12-01T21:25:03Z",
-              "title": "GitLab Inc. (GTLB) Q3 Earnings and Revenues Beat Estimates",
-              "publisher": "Zacks Investment Research",
-              "sentiment": "positive",
-              "reason": "GitLab beat EPS consensus ($0.24 vs. $0.20) and revenue estimates by 4.09%, has beaten estimates four straight quarters, and shares are up 23.2% YTD, outperforming the S&P 500. However, the Zacks Rank",
-              "url": "https://www.zacks.com/stock/news/3038248/gitlab-inc-gtlb-q3-earnings-and-revenues-beat-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3038248"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "name": "UMAC",
-      "description": "Unusual Machines, Inc.",
-      "close": 10.98,
-      "premarket_close": 11.7994,
-      "premarket_change": 7.462659380692166,
-      "premarket_volume": 130501,
-      "premarket_high": 11.81,
-      "premarket_low": 11.25,
-      "float_shares_outstanding": 47853087.5589,
-      "relative_volume_10d_calc": 0.8619915410015758,
-      "average_volume_30d_calc": 2958119.9,
-      "market_cap_basic": 569990497,
+      "name": "LAES",
+      "description": "SEALSQ Corp",
+      "close": 3.01,
+      "premarket_close": 4.13,
+      "premarket_change": 37.2093023255814,
+      "premarket_volume": 43463843,
+      "premarket_high": 4.53,
+      "premarket_low": 3.32,
+      "float_shares_outstanding": 215910090.2818,
+      "relative_volume_10d_calc": 3.9114810568663643,
+      "average_volume_30d_calc": 13557838.4,
+      "market_cap_basic": 695098608,
       "sector": "Electronic Technology",
-      "earnings_release_next_date": 1806580800,
-      "symbol": "AMEX:UMAC",
+      "earnings_release_next_date": 1805976000,
+      "symbol": "NASDAQ:LAES",
       "enrich": {
-        "daily": null,
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 3.01,
+          "prior_day_high": 3.06,
+          "prior_day_low": 2.0,
+          "ema20": 1.56,
+          "ema50": 1.71,
+          "sma200": 2.62,
+          "rsi14": 79.9,
+          "atr14": 0.28,
+          "atr_pct": 9.3,
+          "perf_1m_pct": 121.3,
+          "perf_3m_pct": 27.5,
+          "high_52w": 5.48,
+          "pct_below_52w_high": 45.1,
+          "high_20d": 3.06,
+          "low_20d": 0.88,
+          "resistance_above": [],
+          "support_below": [
+            2.24,
+            2.15,
+            1.5
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
         "intraday": {
-          "date": "2026-12-02",
-          "premarket_high": 11.8,
-          "premarket_low": 11.25,
-          "premarket_last": 11.8,
+          "date": "2026-12-03",
+          "premarket_high": 4.53,
+          "premarket_low": 3.34,
+          "premarket_last": 4.13,
           "bars_5m": 0
         },
         "news": {
@@ -188,6 +65,992 @@
           "neutral": 0,
           "top": []
         }
+      }
+    },
+    {
+      "name": "IONQ",
+      "description": "IonQ, Inc.",
+      "close": 28.79,
+      "premarket_close": 31.06,
+      "premarket_change": 7.884682181312955,
+      "premarket_volume": 4793289,
+      "premarket_high": 32.2,
+      "premarket_low": 30.17,
+      "float_shares_outstanding": 425939728.108,
+      "relative_volume_10d_calc": 0.8531050534576048,
+      "average_volume_30d_calc": 22275595.466666665,
+      "market_cap_basic": 12450599988.000002,
+      "sector": "Electronic Technology",
+      "earnings_release_next_date": 1804075200,
+      "symbol": "NYSE:IONQ",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 28.79,
+          "prior_day_high": 29.26,
+          "prior_day_low": 26.92,
+          "ema20": 27.26,
+          "ema50": 31.33,
+          "sma200": 40.61,
+          "rsi14": 51.2,
+          "atr14": 2.62,
+          "atr_pct": 9.1,
+          "perf_1m_pct": 2.2,
+          "perf_3m_pct": -23.5,
+          "high_52w": 73.65,
+          "pct_below_52w_high": 60.9,
+          "high_20d": 36.35,
+          "low_20d": 20.28,
+          "resistance_above": [
+            33.31,
+            36.35,
+            45.4
+          ],
+          "support_below": [
+            30.03,
+            24.92,
+            20.28
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 32.2,
+          "premarket_low": 29.18,
+          "premarket_last": 31.05,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 2,
+          "tone": "neutral",
+          "positive": 1,
+          "negative": 1,
+          "neutral": 0,
+          "top": [
+            {
+              "published_utc": "2026-12-01T16:12:00Z",
+              "title": "RGTI Advances Quantum Road Map With Strong Technology Progress",
+              "publisher": "Zacks Investment Research",
+              "sentiment": "positive",
+              "reason": "A multi-year strategic partnership with SDT expands its Asia-Pacific footprint, with deployment of its Superion 256 system and SiV quantum memory module planned for a hybrid quantum-classical data cen",
+              "url": "https://www.zacks.com/stock/news/3038172/rgti-advances-quantum-road-map-with-strong-technology-progress?cid=CS-ZC-FT-analyst_blog|quick_take-3038172"
+            },
+            {
+              "published_utc": "2026-12-01T15:50:02Z",
+              "title": "Why I'm Not Going All In on IonQ After a Record Quarter",
+              "publisher": "The Motley Fool",
+              "sentiment": "negative",
+              "reason": "Despite record revenue and a large cash balance, the operating loss of $433 million, heavy reliance on a one-time warrant gain for net income, nearly half of revenue coming from an acquisition, share ",
+              "url": "https://www.fool.com/investing/2026/12/01/why-i-m-not-going-all-in-on-ionq-after-a-record-quarter/?source=iedfolrf0000001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "QBTS",
+      "description": "D-Wave Quantum Inc.",
+      "close": 9.38,
+      "premarket_close": 10.15,
+      "premarket_change": 8.208955223880592,
+      "premarket_volume": 4047781,
+      "premarket_high": 10.6,
+      "premarket_low": 9.65,
+      "float_shares_outstanding": 366646980.21,
+      "relative_volume_10d_calc": 1.136956991419844,
+      "average_volume_30d_calc": 16471643.233333332,
+      "market_cap_basic": 3564990963,
+      "sector": "Electronic Technology",
+      "earnings_release_next_date": 1807272000,
+      "symbol": "NASDAQ:QBTS",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 9.38,
+          "prior_day_high": 9.48,
+          "prior_day_low": 8.47,
+          "ema20": 8.88,
+          "ema50": 11.29,
+          "sma200": 17.77,
+          "rsi14": 49.5,
+          "atr14": 0.91,
+          "atr_pct": 9.7,
+          "perf_1m_pct": -7.0,
+          "perf_3m_pct": -43.1,
+          "high_52w": 32.39,
+          "pct_below_52w_high": 71.0,
+          "high_20d": 11.79,
+          "low_20d": 6.07,
+          "resistance_above": [
+            11.79,
+            12.28,
+            18.93
+          ],
+          "support_below": [
+            8.48,
+            6.07
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 10.6,
+          "premarket_low": 9.46,
+          "premarket_last": 10.14,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 5,
+          "tone": "negative",
+          "positive": 1,
+          "negative": 3,
+          "neutral": 1,
+          "top": [
+            {
+              "published_utc": "2026-12-03T06:22:00Z",
+              "title": "\u05e8\u05d5\u05d6\u05df, \u05d9\u05d5\u05e2\u05e5 \u05de\u05e9\u05e4\u05d8\u05d9 \u05d0\u05de\u05d9\u05df \u05dc\u05de\u05e9\u05e7\u05d9\u05e2\u05d9\u05dd, \u05de\u05e2\u05d5\u05d3\u05d3 \u05d0\u05ea \u05de\u05e9\u05e7\u05d9\u05e2\u05d9 Yiren Digital Ltd \u05d7\u05dc\u05d4\u05d1\u05d8\u05d9\u05d7 \u05d9\u05d9\u05e6\u05d5\u05d2 \u05de\u05e9\u05e4\u05d8\u05d9 \u05dc\u05e4\u05e0\u05d9 \u05d4\u05de\u05d5\u05e2\u05d3 \u05d4\u05d0\u05d7\u05e8\u05d5\u05df \u05d4\u05d7\u05e9\u05d5\u05d1 \u05d1\u05de\u05e1\u05d2\u05e8\u05ea \u05ea\u05d1\u05d9\u05e2\u05d4 \u05d9\u05d9\u05e6\u05d5\u05d2\u05d9\u05ea \u05d1\u05e0\u05d9\u05d9\u05e8\u05d5\u05ea \u05d4\u05e2\u05e8\u05da \u05e9\u05d4\u05d5\u05d2\u05e9\u05d4 \u05dc\u05e8\u05d0\u05e9\u05d5\u05e0\u05d4 \u05e2\u05dc \u05d9\u05d3\u05d9 \u05d4\u05de\u05e9\u05e8\u05d3 \u2013 YRD",
+              "publisher": "GlobeNewswire Inc.",
+              "sentiment": "neutral",
+              "reason": "The excerpt only reports a securities class action lead-plaintiff deadline. It gives no details on the allegations or their merit, so the sentiment is neutral.",
+              "url": "https://www.globenewswire.com/news-release/2026/12/03/3414450/673/he/%D7%A8%D7%95%D7%96%D7%9F-%D7%99%D7%95%D7%A2%D7%A5-%D7%9E%D7%A9%D7%A4%D7%98%D7%99-%D7%90%D7%9E%D7%99%D7%9F-%D7%9C%D7%9E%D7%A9%D7%A7%D7%99%D7%A2%D7%99%D7%9D-%D7%9E%D7%A2%D7%95%D7%93%D7%93-%D7%90%D7%AA-%D7%9E%D7%A9%D7%A7%D7%99%D7%A2%D7%99-yiren-digital-ltd-%D7%97%D7%9C%D7%94%D7%91%D7%98%D7%99%D7%97-%D7%99%D7%99%D7%A6%D7%95%D7%92-%D7%9E%D7%A9%D7%A4%D7%98%D7%99-%D7%9C%D7%A4%D7%A0%D7%99-%D7%94%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%94%D7%97%D7%A9%D7%95%D7%91-%D7%91%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%AA%D7%91%D7%99%D7%A2%D7%94-%D7%99%D7%99%D7%A6%D7%95%D7%92%D7%99%D7%AA-%D7%91%D7%A0%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%A2%D7%A8%D7%9A-%D7%A9%D7%94%D7%95%D7%92%D7%A9%D7%94-%D7%9C%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94-%D7%A2%D7%9C-%D7%99%D7%93%D7%99-%D7%94%D7%9E%D7%A9%D7%A8%D7%93-yrd.html"
+            },
+            {
+              "published_utc": "2026-12-03T04:01:00Z",
+              "title": "\u05de\u05d5\u05e2\u05d3 \u05d0\u05d7\u05e8\u05d5\u05df \u05d1\u05e0\u05d5\u05d2\u05e2 \u05dc- D-WAVE: \u05e8\u05d5\u05d6\u05df, \u05d9\u05d5\u05e2\u05e5 \u05de\u05e9\u05e4\u05d8\u05d9 \u05d0\u05de\u05d9\u05df \u05dc\u05de\u05e9\u05e7\u05d9\u05e2\u05d9\u05dd, \u05de\u05e2\u05d5\u05d3\u05d3 \u05d0\u05ea \u05de\u05e9\u05e7\u05d9\u05e2\u05d9 D-Wave Quantum Inc. \u05dc\u05d4\u05d1\u05d8\u05d9\u05d7 \u05d9\u05d9\u05e6\u05d5\u05d2 \u05de\u05e9\u05e4\u05d8\u05d9 \u05dc\u05e4\u05e0\u05d9 \u05d4\u05de\u05d5\u05e2\u05d3 \u05d4\u05d0\u05d7\u05e8\u05d5\u05df \u05d4\u05d7\u05e9\u05d5\u05d1 \u05d1\u05ea\u05d1\u05d9\u05e2\u05d4 \u05d9\u05d9\u05e6\u05d5\u05d2\u05d9\u05ea \u05d1\u05e0\u05d9\u05d9\u05e8\u05d5\u05ea \u05e2\u05e8\u05da - QBTS",
+              "publisher": "GlobeNewswire Inc.",
+              "sentiment": "negative",
+              "reason": "\u05d4\u05de\u05d0\u05de\u05e8 \u05de\u05ea\u05d0\u05e8 \u05ea\u05d1\u05d9\u05e2\u05d4 \u05d9\u05d9\u05e6\u05d5\u05d2\u05d9\u05ea \u05e9\u05d8\u05d5\u05e2\u05e0\u05ea \u05db\u05d9 \u05d4\u05d7\u05d1\u05e8\u05d4 \u05de\u05e1\u05e8\u05d4 \u05d4\u05e6\u05d4\u05e8\u05d5\u05ea \u05de\u05d8\u05e2\u05d5\u05ea \u05d5\u05d4\u05e1\u05ea\u05d9\u05e8\u05d4 \u05d9\u05e8\u05d9\u05d3\u05d4 \u05d1\u05d4\u05d6\u05de\u05e0\u05d5\u05ea, \u05d4\u05e1\u05ea\u05de\u05db\u05d5\u05ea \u05e2\u05dc \u05d7\u05d5\u05d6\u05d9\u05dd \u05d9\u05e9\u05e0\u05d9\u05dd \u05d1\u05dc\u05d1\u05d3 \u05d5\u05d3\u05d7\u05d9\u05d9\u05ea \u05d0\u05e1\u05e4\u05e7\u05d4 \u05d5\u05dc\u05db\u05df \u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05e6\u05e4\u05d5\u05d9\u05d5\u05ea \u05e0\u05d3\u05d7\u05d5. \u05d4\u05d8\u05e2\u05e0\u05d5\u05ea \u05de\u05e6\u05d1\u05d9\u05e2\u05d5\u05ea \u05e2\u05dc \u05d1\u05e2\u05d9\u05d5\u05ea \u05e2\u05e1\u05e7\u05d9\u05d5\u05ea \u05d5\u05e4\u05d2\u05d9\u05e2\u05d4 \u05d1\u05d0\u05de\u05d5\u05df \u05d4\u05de\u05e9\u05e7\u05d9\u05e2\u05d9\u05dd",
+              "url": "https://www.globenewswire.com/news-release/2026/12/03/3414433/673/he/%D7%9E%D7%95%D7%A2%D7%93-%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%91%D7%A0%D7%95%D7%92%D7%A2-%D7%9C-d-wave-%D7%A8%D7%95%D7%96%D7%9F-%D7%99%D7%95%D7%A2%D7%A5-%D7%9E%D7%A9%D7%A4%D7%98%D7%99-%D7%90%D7%9E%D7%99%D7%9F-%D7%9C%D7%9E%D7%A9%D7%A7%D7%99%D7%A2%D7%99%D7%9D-%D7%9E%D7%A2%D7%95%D7%93%D7%93-%D7%90%D7%AA-%D7%9E%D7%A9%D7%A7%D7%99%D7%A2%D7%99-d-wave-quantum-inc-%D7%9C%D7%94%D7%91%D7%98%D7%99%D7%97-%D7%99%D7%99%D7%A6%D7%95%D7%92-%D7%9E%D7%A9%D7%A4%D7%98%D7%99-%D7%9C%D7%A4%D7%A0%D7%99-%D7%94%D7%9E%D7%95%D7%A2%D7%93-%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%94%D7%97%D7%A9%D7%95%D7%91-%D7%91%D7%AA%D7%91%D7%99%D7%A2%D7%94-%D7%99%D7%99%D7%A6%D7%95%D7%92%D7%99%D7%AA-%D7%91%D7%A0%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%A2%D7%A8%D7%9A-qbts.html"
+            },
+            {
+              "published_utc": "2026-12-02T19:23:00Z",
+              "title": "D-WAVE DEADLINE: ROSEN, TRUSTED INVESTOR COUNSEL, Encourages D-Wave Quantum Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action \u2013 QBTS",
+              "publisher": "GlobeNewswire Inc.",
+              "sentiment": "negative",
+              "reason": "The article reports a securities class action alleging misleading statements, declining 2025 bookings, reliance on two pre-Class Period contracts for record 2026 bookings, a weak system-sales pipeline",
+              "url": "https://www.globenewswire.com/news-release/2026/12/02/3414294/673/en/d-wave-deadline-rosen-trusted-investor-counsel-encourages-d-wave-quantum-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-qbts.html"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "RGTI",
+      "description": "Rigetti Computing, Inc.",
+      "close": 10.36,
+      "premarket_close": 11.1181,
+      "premarket_change": 7.317567567567575,
+      "premarket_volume": 3663936,
+      "premarket_high": 11.48,
+      "premarket_low": 10.67,
+      "float_shares_outstanding": 335755262.93399996,
+      "relative_volume_10d_calc": 0.9606773135202781,
+      "average_volume_30d_calc": 17235405.666666668,
+      "market_cap_basic": 3551231970,
+      "sector": "Electronic Technology",
+      "earnings_release_next_date": 1804680000,
+      "symbol": "NASDAQ:RGTI",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 10.36,
+          "prior_day_high": 10.49,
+          "prior_day_low": 9.51,
+          "ema20": 9.59,
+          "ema50": 11.41,
+          "sma200": 16.07,
+          "rsi14": 52.0,
+          "atr14": 0.97,
+          "atr_pct": 9.4,
+          "perf_1m_pct": -2.9,
+          "perf_3m_pct": -30.3,
+          "high_52w": 30.2,
+          "pct_below_52w_high": 65.7,
+          "high_20d": 13.23,
+          "low_20d": 6.87,
+          "resistance_above": [
+            12.59,
+            13.23,
+            17.66
+          ],
+          "support_below": [
+            9.19,
+            6.87
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 11.47,
+          "premarket_low": 10.42,
+          "premarket_last": 11.08,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 1,
+          "tone": "neutral",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1,
+          "top": [
+            {
+              "published_utc": "2026-12-01T16:12:00Z",
+              "title": "RGTI Advances Quantum Road Map With Strong Technology Progress",
+              "publisher": "Zacks Investment Research",
+              "sentiment": "neutral",
+              "reason": "Technical progress and up to $100 million in federal funding support long-term scaling, but revenue declined year over year, operating expenses rose, quantum computing remains largely in R&D, shares a",
+              "url": "https://www.zacks.com/stock/news/3038172/rgti-advances-quantum-road-map-with-strong-technology-progress?cid=CS-ZC-FT-analyst_blog|quick_take-3038172"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "QUBT",
+      "description": "Quantum Computing Inc.",
+      "close": 5.55,
+      "premarket_close": 5.8157,
+      "premarket_change": 4.787387387387384,
+      "premarket_volume": 2019209,
+      "premarket_high": 5.95,
+      "premarket_low": 5.74,
+      "float_shares_outstanding": 201176125.728,
+      "relative_volume_10d_calc": 0.9815943703937603,
+      "average_volume_30d_calc": 7379825.566666666,
+      "market_cap_basic": 1259471326.0000002,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1806494400,
+      "symbol": "NASDAQ:QUBT",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 5.55,
+          "prior_day_high": 5.68,
+          "prior_day_low": 5.15,
+          "ema20": 5.42,
+          "ema50": 6.3,
+          "sma200": 8.24,
+          "rsi14": 48.6,
+          "atr14": 0.47,
+          "atr_pct": 8.5,
+          "perf_1m_pct": -12.3,
+          "perf_3m_pct": -29.2,
+          "high_52w": 14.45,
+          "pct_below_52w_high": 61.6,
+          "high_20d": 6.99,
+          "low_20d": 3.98,
+          "resistance_above": [
+            6.86,
+            6.94,
+            6.99
+          ],
+          "support_below": [
+            5.39,
+            3.98
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 5.95,
+          "premarket_low": 5.56,
+          "premarket_last": 5.82,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 1,
+          "tone": "positive",
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "top": [
+            {
+              "published_utc": "2026-12-01T16:12:00Z",
+              "title": "RGTI Advances Quantum Road Map With Strong Technology Progress",
+              "publisher": "Zacks Investment Research",
+              "sentiment": "positive",
+              "reason": "A framework agreement with Hamad Bin Khalifa University expands its international presence, provides academic and research collaboration, and gives broader cloud access to its Dirac-3 system.",
+              "url": "https://www.zacks.com/stock/news/3038172/rgti-advances-quantum-road-map-with-strong-technology-progress?cid=CS-ZC-FT-analyst_blog|quick_take-3038172"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "INFQ",
+      "description": "Infleqtion, Inc.",
+      "close": 9.18,
+      "premarket_close": 9.5685,
+      "premarket_change": 4.232026143790855,
+      "premarket_volume": 1857018,
+      "premarket_high": 9.82,
+      "premarket_low": 9.4,
+      "float_shares_outstanding": 189679560.4593,
+      "relative_volume_10d_calc": 1.3055297777205919,
+      "average_volume_30d_calc": 7031073.166666667,
+      "market_cap_basic": 2076946914.0000002,
+      "sector": "Electronic Technology",
+      "earnings_release_next_date": 1807704000,
+      "symbol": "NYSE:INFQ",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 9.18,
+          "prior_day_high": 9.2,
+          "prior_day_low": 7.86,
+          "ema20": 7.96,
+          "ema50": 9.21,
+          "sma200": 11.81,
+          "rsi14": 56.8,
+          "atr14": 0.81,
+          "atr_pct": 8.9,
+          "perf_1m_pct": 12.6,
+          "perf_3m_pct": -27.4,
+          "high_52w": 21.28,
+          "pct_below_52w_high": 56.9,
+          "high_20d": 9.83,
+          "low_20d": 5.77,
+          "resistance_above": [
+            9.83,
+            15.06
+          ],
+          "support_below": [
+            8.45,
+            8.38,
+            7.01
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 9.82,
+          "premarket_low": 9.25,
+          "premarket_last": 9.63,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "XNDU",
+      "description": "Xanadu Quantum Technologies Limited",
+      "close": 2.78,
+      "premarket_close": 2.92,
+      "premarket_change": 5.035971223021588,
+      "premarket_volume": 1243406,
+      "premarket_high": 3.06,
+      "premarket_low": 2.8,
+      "float_shares_outstanding": 11026882.404000001,
+      "relative_volume_10d_calc": 1.296387214926793,
+      "average_volume_30d_calc": 5536440.066666666,
+      "market_cap_basic": 876642079.9999999,
+      "sector": "Electronic Technology",
+      "earnings_release_next_date": 1807790400,
+      "symbol": "NASDAQ:XNDU",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 2.78,
+          "prior_day_high": 2.82,
+          "prior_day_low": 2.48,
+          "ema20": 2.41,
+          "ema50": 3.67,
+          "sma200": null,
+          "rsi14": 53.6,
+          "atr14": 0.29,
+          "atr_pct": 10.3,
+          "perf_1m_pct": 6.9,
+          "perf_3m_pct": -72.0,
+          "high_52w": 42.44,
+          "pct_below_52w_high": 93.4,
+          "high_20d": 2.96,
+          "low_20d": 1.69,
+          "resistance_above": [
+            2.96,
+            3.25,
+            5.32
+          ],
+          "support_below": [
+            2.5,
+            2.34,
+            1.69
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 3.31,
+          "premarket_low": 2.76,
+          "premarket_last": 2.92,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "HL",
+      "description": "Hecla Mining Company",
+      "close": 12.57,
+      "premarket_close": 13.09,
+      "premarket_change": 4.136833731105804,
+      "premarket_volume": 464709,
+      "premarket_high": 13.18,
+      "premarket_low": 12.57,
+      "float_shares_outstanding": 666216029.994,
+      "relative_volume_10d_calc": 1.1135591778186085,
+      "average_volume_30d_calc": 31429564.033333335,
+      "market_cap_basic": 8444240239.000002,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1802865600,
+      "symbol": "NYSE:HL",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 12.57,
+          "prior_day_high": 12.88,
+          "prior_day_low": 12.43,
+          "ema20": 12.64,
+          "ema50": 14.22,
+          "sma200": 17.29,
+          "rsi14": 46.0,
+          "atr14": 0.78,
+          "atr_pct": 6.2,
+          "perf_1m_pct": -7.2,
+          "perf_3m_pct": -39.5,
+          "high_52w": 34.17,
+          "pct_below_52w_high": 63.2,
+          "high_20d": 15.72,
+          "low_20d": 10.24,
+          "resistance_above": [
+            14.93,
+            15.72,
+            17.38
+          ],
+          "support_below": [
+            10.24
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 13.18,
+          "premarket_low": 12.57,
+          "premarket_last": 13.09,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "QNT",
+      "description": "Quantinuum Inc.",
+      "close": 43.99,
+      "premarket_close": 48.4182,
+      "premarket_change": 10.06637872243691,
+      "premarket_volume": 430405,
+      "premarket_high": 50,
+      "premarket_low": 45.97,
+      "float_shares_outstanding": 41629232.015712,
+      "relative_volume_10d_calc": 1.298444132413034,
+      "average_volume_30d_calc": 2572600.933333333,
+      "market_cap_basic": 11693248684,
+      "sector": "Electronic Technology",
+      "earnings_release_next_date": 1802952000,
+      "symbol": "NASDAQ:QNT",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 43.99,
+          "prior_day_high": 44.85,
+          "prior_day_low": 38.32,
+          "ema20": 35.46,
+          "ema50": 38.86,
+          "sma200": null,
+          "rsi14": 63.3,
+          "atr14": 3.77,
+          "atr_pct": 8.6,
+          "perf_1m_pct": 42.1,
+          "perf_3m_pct": -8.4,
+          "high_52w": 86.79,
+          "pct_below_52w_high": 49.3,
+          "high_20d": 44.85,
+          "low_20d": 27.11,
+          "resistance_above": [
+            55.72,
+            56.9
+          ],
+          "support_below": [
+            47.21,
+            33.02,
+            28.31
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 50.0,
+          "premarket_low": 44.55,
+          "premarket_last": 48.4,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "S",
+      "description": "SentinelOne, Inc.",
+      "close": 25.63,
+      "premarket_close": 26.8753,
+      "premarket_change": 4.85875926648459,
+      "premarket_volume": 392851,
+      "premarket_high": 27.97,
+      "premarket_low": 26.67,
+      "float_shares_outstanding": 325009785.04,
+      "relative_volume_10d_calc": 1.211663686886661,
+      "average_volume_30d_calc": 10613982.766666668,
+      "market_cap_basic": 8920498994,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1796331600,
+      "symbol": "NYSE:S",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 25.63,
+          "prior_day_high": 25.87,
+          "prior_day_low": 24.69,
+          "ema20": 24.14,
+          "ema50": 23.45,
+          "sma200": 18.69,
+          "rsi14": 58.8,
+          "atr14": 1.41,
+          "atr_pct": 5.5,
+          "perf_1m_pct": 10.7,
+          "perf_3m_pct": 30.2,
+          "high_52w": 26.6,
+          "pct_below_52w_high": 3.6,
+          "high_20d": 26.6,
+          "low_20d": 20.53,
+          "resistance_above": [],
+          "support_below": [
+            22.52,
+            21.79,
+            21.31
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 27.97,
+          "premarket_low": 25.87,
+          "premarket_last": 26.88,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "NTSK",
+      "description": "Netskope, Inc.",
+      "close": 28.32,
+      "premarket_close": 31.817,
+      "premarket_change": 12.348163841807908,
+      "premarket_volume": 350711,
+      "premarket_high": 33.8,
+      "premarket_low": 31.75,
+      "float_shares_outstanding": 250121195.54413998,
+      "relative_volume_10d_calc": 1.7546760179419767,
+      "average_volume_30d_calc": 6861619.5,
+      "market_cap_basic": 11571204207,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1804766400,
+      "symbol": "NASDAQ:NTSK",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 28.32,
+          "prior_day_high": 28.72,
+          "prior_day_low": 26.72,
+          "ema20": 25.0,
+          "ema50": 22.3,
+          "sma200": 14.29,
+          "rsi14": 66.6,
+          "atr14": 1.93,
+          "atr_pct": 6.8,
+          "perf_1m_pct": 28.7,
+          "perf_3m_pct": 106.0,
+          "high_52w": 29.3,
+          "pct_below_52w_high": 3.3,
+          "high_20d": 29.3,
+          "low_20d": 20.15,
+          "resistance_above": [],
+          "support_below": [
+            20.73,
+            20.15,
+            18.41
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 33.8,
+          "premarket_low": 31.75,
+          "premarket_last": 31.8,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "SGHC",
+      "description": "Super Group (SGHC) Limited",
+      "close": 10.53,
+      "premarket_close": 11.1,
+      "premarket_change": 5.4131054131054155,
+      "premarket_volume": 322557,
+      "premarket_high": 11.32,
+      "premarket_low": 10.51,
+      "float_shares_outstanding": 163062045.919,
+      "relative_volume_10d_calc": 0.8886858296732418,
+      "average_volume_30d_calc": 3206826.3666666667,
+      "market_cap_basic": 5350257580,
+      "sector": "Consumer Services",
+      "earnings_release_next_date": 1803988800,
+      "symbol": "NYSE:SGHC",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 10.53,
+          "prior_day_high": 10.62,
+          "prior_day_low": 10.36,
+          "ema20": 10.87,
+          "ema50": 11.34,
+          "sma200": 12.34,
+          "rsi14": 41.6,
+          "atr14": 0.41,
+          "atr_pct": 3.9,
+          "perf_1m_pct": -2.8,
+          "perf_3m_pct": -23.6,
+          "high_52w": 15.86,
+          "pct_below_52w_high": 33.6,
+          "high_20d": 11.77,
+          "low_20d": 10.24,
+          "resistance_above": [
+            11.46,
+            11.76,
+            14.23
+          ],
+          "support_below": [
+            10.85,
+            10.38,
+            10.24
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 11.32,
+          "premarket_low": 10.51,
+          "premarket_last": 11.1,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "CDE",
+      "description": "Coeur Mining, Inc.",
+      "close": 12.9,
+      "premarket_close": 13.5,
+      "premarket_change": 4.651162790697672,
+      "premarket_volume": 274170,
+      "premarket_high": 13.53,
+      "premarket_low": 12.9,
+      "float_shares_outstanding": 1014745678.0999999,
+      "relative_volume_10d_calc": 1.2348608562398418,
+      "average_volume_30d_calc": 36678403.233333334,
+      "market_cap_basic": 13182554803.999998,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1803470400,
+      "symbol": "NYSE:CDE",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 12.9,
+          "prior_day_high": 13.5,
+          "prior_day_low": 12.49,
+          "ema20": 13.09,
+          "ema50": 14.62,
+          "sma200": 17.88,
+          "rsi14": 45.8,
+          "atr14": 0.89,
+          "atr_pct": 6.9,
+          "perf_1m_pct": -3.2,
+          "perf_3m_pct": -39.8,
+          "high_52w": 27.77,
+          "pct_below_52w_high": 53.5,
+          "high_20d": 16.78,
+          "low_20d": 10.39,
+          "resistance_above": [
+            14.43,
+            16.78,
+            17.5
+          ],
+          "support_below": [
+            13.12,
+            12.71,
+            10.39
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 13.53,
+          "premarket_low": 12.9,
+          "premarket_last": 13.48,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "EQX",
+      "description": "Equinox Gold Corp.",
+      "close": 9.71,
+      "premarket_close": 10.1,
+      "premarket_change": 4.016477857878463,
+      "premarket_volume": 264844,
+      "premarket_high": 10.19,
+      "premarket_low": 9.65,
+      "float_shares_outstanding": 1160993212.17,
+      "relative_volume_10d_calc": 0.842361621952664,
+      "average_volume_30d_calc": 12745371.9,
+      "market_cap_basic": 11609187794.27569,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1803556800,
+      "symbol": "AMEX:EQX",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 9.71,
+          "prior_day_high": 9.9,
+          "prior_day_low": 9.53,
+          "ema20": 9.8,
+          "ema50": 10.4,
+          "sma200": 12.18,
+          "rsi14": 47.0,
+          "atr14": 0.56,
+          "atr_pct": 5.7,
+          "perf_1m_pct": -3.7,
+          "perf_3m_pct": -23.1,
+          "high_52w": 18.96,
+          "pct_below_52w_high": 48.8,
+          "high_20d": 12.2,
+          "low_20d": 8.21,
+          "resistance_above": [
+            10.48,
+            11.42,
+            11.58
+          ],
+          "support_below": [
+            9.81,
+            9.49,
+            8.21
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 10.19,
+          "premarket_low": 9.65,
+          "premarket_last": 10.1,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "USAS",
+      "description": "Americas Gold and Silver Corporation",
+      "close": 2.23,
+      "premarket_close": 2.385,
+      "premarket_change": 6.9506726457399015,
+      "premarket_volume": 199782,
+      "premarket_high": 2.42,
+      "premarket_low": 2.25,
+      "float_shares_outstanding": 278760666.338,
+      "relative_volume_10d_calc": 0.8387152644936268,
+      "average_volume_30d_calc": 5889667.9,
+      "market_cap_basic": 762368267.6132075,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1805371200,
+      "symbol": "AMEX:USAS",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 2.23,
+          "prior_day_high": 2.33,
+          "prior_day_low": 2.18,
+          "ema20": 2.44,
+          "ema50": 3.14,
+          "sma200": 5.12,
+          "rsi14": 37.6,
+          "atr14": 0.22,
+          "atr_pct": 9.8,
+          "perf_1m_pct": -22.6,
+          "perf_3m_pct": -58.9,
+          "high_52w": 10.5,
+          "pct_below_52w_high": 78.8,
+          "high_20d": 3.33,
+          "low_20d": 1.73,
+          "resistance_above": [
+            3.21,
+            3.33,
+            5.32
+          ],
+          "support_below": [
+            1.73
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 2.42,
+          "premarket_low": 2.25,
+          "premarket_last": 2.38,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "RMBS",
+      "description": "Rambus, Inc.",
+      "close": 78.31,
+      "premarket_close": 86.105,
+      "premarket_change": 9.954028859660326,
+      "premarket_volume": 123116,
+      "premarket_high": 89.9468,
+      "premarket_low": 77.77,
+      "float_shares_outstanding": 106089190.50400001,
+      "relative_volume_10d_calc": 0.737582128232474,
+      "average_volume_30d_calc": 1719447.8,
+      "market_cap_basic": 8386686356,
+      "sector": "Electronic Technology",
+      "earnings_release_next_date": 1802088000,
+      "symbol": "NASDAQ:RMBS",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 78.31,
+          "prior_day_high": 79.45,
+          "prior_day_low": 76.84,
+          "ema20": 78.17,
+          "ema50": 84.98,
+          "sma200": 104.52,
+          "rsi14": 48.2,
+          "atr14": 6.09,
+          "atr_pct": 7.8,
+          "perf_1m_pct": -6.8,
+          "perf_3m_pct": -7.6,
+          "high_52w": 174.1,
+          "pct_below_52w_high": 55.0,
+          "high_20d": 87.83,
+          "low_20d": 62.26,
+          "resistance_above": [
+            87.83,
+            89.41,
+            93.87
+          ],
+          "support_below": [
+            83.5,
+            80.0,
+            68.19
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 89.95,
+          "premarket_low": 77.77,
+          "premarket_last": 86.47,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "ARDX",
+      "description": "Ardelyx, Inc.",
+      "close": 3.35,
+      "premarket_close": 3.5,
+      "premarket_change": 4.477611940298504,
+      "premarket_volume": 100439,
+      "premarket_high": 3.54,
+      "premarket_low": 3.27,
+      "float_shares_outstanding": 241543561.581,
+      "relative_volume_10d_calc": 0.854472905968939,
+      "average_volume_30d_calc": 4775713.066666666,
+      "market_cap_basic": 842097996,
+      "sector": "Health Technology",
+      "earnings_release_next_date": 1803556800,
+      "symbol": "NASDAQ:ARDX",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-02",
+          "close": 3.35,
+          "prior_day_high": 3.4,
+          "prior_day_low": 3.25,
+          "ema20": 3.14,
+          "ema50": 3.28,
+          "sma200": 4.86,
+          "rsi14": 60.4,
+          "atr14": 0.15,
+          "atr_pct": 4.5,
+          "perf_1m_pct": 10.6,
+          "perf_3m_pct": -11.8,
+          "high_52w": 8.4,
+          "pct_below_52w_high": 60.1,
+          "high_20d": 3.41,
+          "low_20d": 2.8,
+          "resistance_above": [
+            3.63,
+            3.91
+          ],
+          "support_below": [
+            3.33,
+            3.05,
+            2.95
+          ],
+          "squeeze_sessions_last10": 9,
+          "squeeze_fired": true
+        },
+        "intraday": {
+          "date": "2026-12-03",
+          "premarket_high": 3.54,
+          "premarket_low": 3.28,
+          "premarket_last": 3.5,
+          "bars_5m": 0
+        },
+        "news": null
       }
     }
   ]
