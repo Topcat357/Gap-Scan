@@ -1,102 +1,102 @@
-# Coiling for a breakout - 2026-12-03 16:53 ET
-Checked 262 candidates on daily bars; 37 passed. Settings: min_avg_vol=1000000, range_bars=15, range_max_pct=8.0, range_min_pct=2.0, atr_recent=5, atr_prior=20, atr_ratio_max=0.85, near_high_pct=10.0, price_min=5, price_max=100
+# Coiling for a breakout - 2026-12-04 16:53 ET
+Checked 279 candidates on daily bars; 26 passed. Settings: min_avg_vol=1000000, range_bars=15, range_max_pct=8.0, range_min_pct=2.0, atr_recent=5, atr_prior=20, atr_ratio_max=0.85, near_high_pct=10.0, price_min=5, price_max=100
 
-**BALL** (NYSE:BALL) - Ball Corporation | $66.45 | Process Industries | Mkt cap 17.3B
-- 15-day range $63.07-$67.53 (6.71% wide) | ATR contraction 0.41 | 4.5% below 52-wk high $69.58
-- RSI 57 | Next earnings: 2027-02-04
+**BALL** (NYSE:BALL) - Ball Corporation | $66.95 | Process Industries | Mkt cap 17.4B
+- 15-day range $63.07-$67.93 (7.26% wide) | ATR contraction 0.5 | 3.78% below 52-wk high $69.58
+- RSI 59 | Next earnings: 2027-02-04
 
-**MAS** (NYSE:MAS) - Masco Corporation | $87.01 | Producer Manufacturing | Mkt cap 16.8B
-- 15-day range $82.14-$87.75 (6.45% wide) | ATR contraction 0.55 | 0.97% below 52-wk high $87.86
-- RSI 64 | Next earnings: 2027-02-09
+**GSAT** (NASDAQ:GSAT) - Globalstar, Inc. | $86.18 | Communications | Mkt cap 11.2B
+- 15-day range $84.86-$87.32 (2.85% wide) | ATR contraction 0.56 | 1.31% below 52-wk high $87.32
+- RSI 55 | Next earnings: 2027-03-03
 
-**GSAT** (NASDAQ:GSAT) - Globalstar, Inc. | $86.49 | Communications | Mkt cap 11.2B
-- 15-day range $84.86-$87.32 (2.84% wide) | ATR contraction 0.57 | 0.95% below 52-wk high $87.32
-- RSI 58 | Next earnings: 2027-03-03
+**MAS** (NYSE:MAS) - Masco Corporation | $87.93 | Producer Manufacturing | Mkt cap 17.0B
+- 15-day range $82.14-$88.50 (7.24% wide) | ATR contraction 0.61 | 0.65% below 52-wk high $88.50
+- RSI 67 | Next earnings: 2027-02-09
 
-**CNP** (NYSE:CNP) - CenterPoint Energy, Inc (Holding Co) | $41.79 | Utilities | Mkt cap 27.7B
-- 15-day range $38.97-$41.83 (6.86% wide) | ATR contraction 0.59 | 7.67% below 52-wk high $45.26
-- RSI 62 | Next earnings: 2027-02-25
+**FTV** (NYSE:FTV) - Fortive Corporation | $68.43 | Electronic Technology | Mkt cap 20.4B
+- 15-day range $63.89-$68.88 (7.29% wide) | ATR contraction 0.62 | 0.74% below 52-wk high $68.94
+- RSI 66 | Next earnings: 2027-02-04
 
-**LNT** (NASDAQ:LNT) - Alliant Energy Corporation | $73.86 | Utilities | Mkt cap 19.2B
-- 15-day range $70.71-$74.24 (4.78% wide) | ATR contraction 0.6 | 6.28% below 52-wk high $78.81
+**ACCO** (NYSE:ACCO) - Acco Brands Corporation | $5.40 | Producer Manufacturing | Mkt cap 498.6M
+- 15-day range $5.26-$5.66 (7.41% wide) | ATR contraction 0.64 | 7.69% below 52-wk high $5.85
+- RSI 55 | Next earnings: 2027-02-25
+
+**ELS** (NYSE:ELS) - Equity Lifestyle Properties, Inc. | $63.68 | Finance | Mkt cap 12.4B
+- 15-day range $60.21-$64.43 (6.62% wide) | ATR contraction 0.65 | 7.71% below 52-wk high $69.00
+- RSI 61 | Next earnings: 2027-02-01
+
+**CNP** (NYSE:CNP) - CenterPoint Energy, Inc (Holding Co) | $41.88 | Utilities | Mkt cap 27.8B
+- 15-day range $38.97-$42.21 (7.74% wide) | ATR contraction 0.65 | 7.47% below 52-wk high $45.26
+- RSI 63 | Next earnings: 2027-02-25
+
+**ARCC** (NASDAQ:ARCC) - Ares Capital Corporation | $19.09 | Finance | Mkt cap 13.8B
+- 15-day range $18.40-$19.26 (4.5% wide) | ATR contraction 0.68 | 9.7% below 52-wk high $21.14
+- RSI 53 | Next earnings: 2027-02-10
+
+**MDLZ** (NASDAQ:MDLZ) - Mondelez International, Inc. | $66.53 | Consumer Non-Durables | Mkt cap 84.2B
+- 15-day range $64.83-$68.92 (6.15% wide) | ATR contraction 0.71 | 3.47% below 52-wk high $68.92
+- RSI 54 | Next earnings: 2027-01-28
+
+**LNT** (NASDAQ:LNT) - Alliant Energy Corporation | $73.59 | Utilities | Mkt cap 19.1B
+- 15-day range $70.71-$74.66 (5.37% wide) | ATR contraction 0.73 | 6.62% below 52-wk high $78.81
+- RSI 60 | Next earnings: 2027-02-18
+
+**CURB** (NYSE:CURB) - Curbline Properties Corp. | $29.34 | Finance | Mkt cap 3.6B
+- 15-day range $28.33-$29.56 (4.19% wide) | ATR contraction 0.76 | 8.74% below 52-wk high $32.15
+- RSI 56 | Next earnings: 2027-02-16
+
+**SPNT** (NYSE:SPNT) - SiriusPoint Ltd. | $26.95 | Finance | Mkt cap 3.1B
+- 15-day range $25.17-$27.17 (7.42% wide) | ATR contraction 0.76 | 2.18% below 52-wk high $27.55
+- RSI 59 | Next earnings: 2027-02-25
+
+**HST** (NASDAQ:HST) - Host Hotels & Resorts, Inc. | $25.80 | Finance | Mkt cap 17.7B
+- 15-day range $24.04-$25.93 (7.34% wide) | ATR contraction 0.77 | 1.49% below 52-wk high $26.19
+- RSI 60 | Next earnings: 2027-02-24
+
+**FE** (NYSE:FE) - FirstEnergy Corp. | $47.35 | Utilities | Mkt cap 27.4B
+- 15-day range $46.44-$48.01 (3.32% wide) | ATR contraction 0.78 | 9.53% below 52-wk high $52.34
+- RSI 56 | Next earnings: 2027-02-11
+
+**GEHC** (NASDAQ:GEHC) - GE HealthCare Technologies Inc. | $84.09 | Health Technology | Mkt cap 38.0B
+- 15-day range $80.29-$85.32 (5.98% wide) | ATR contraction 0.78 | 6.33% below 52-wk high $89.77
+- RSI 61 | Next earnings: 2027-02-10
+
+**CL** (NYSE:CL) - Colgate-Palmolive Company | $99.08 | Consumer Non-Durables | Mkt cap 78.8B
+- 15-day range $94.98-$101.81 (6.89% wide) | ATR contraction 0.78 | 2.68% below 52-wk high $101.81
+- RSI 56 | Next earnings: 2027-01-22
+
+**SO** (NYSE:SO) - Southern Company (The) | $95.82 | Utilities | Mkt cap 111.6B
+- 15-day range $92.04-$97.01 (5.19% wide) | ATR contraction 0.79 | 3.78% below 52-wk high $99.58
 - RSI 62 | Next earnings: 2027-02-18
 
-**ELS** (NYSE:ELS) - Equity Lifestyle Properties, Inc. | $63.37 | Finance | Mkt cap 12.3B
-- 15-day range $60.21-$63.91 (5.84% wide) | ATR contraction 0.61 | 8.16% below 52-wk high $69.00
-- RSI 59 | Next earnings: 2027-02-01
+**EPR** (NYSE:EPR) - EPR Properties | $61.44 | Finance | Mkt cap 4.7B
+- 15-day range $58.05-$61.72 (5.97% wide) | ATR contraction 0.79 | 5.43% below 52-wk high $64.97
+- RSI 61 | Next earnings: 2027-03-03
 
-**ACCO** (NYSE:ACCO) - Acco Brands Corporation | $5.43 | Producer Manufacturing | Mkt cap 501.4M
-- 15-day range $5.26-$5.66 (7.37% wide) | ATR contraction 0.61 | 7.18% below 52-wk high $5.85
-- RSI 56 | Next earnings: 2027-02-25
+**NI** (NYSE:NI) - NiSource Inc | $44.69 | Utilities | Mkt cap 21.4B
+- 15-day range $44.05-$46.34 (5.12% wide) | ATR contraction 0.81 | 9.19% below 52-wk high $49.21
+- RSI 52 | Next earnings: 2027-02-17
 
-**MDLZ** (NASDAQ:MDLZ) - Mondelez International, Inc. | $66.46 | Consumer Non-Durables | Mkt cap 84.1B
-- 15-day range $64.83-$68.92 (6.15% wide) | ATR contraction 0.62 | 3.57% below 52-wk high $68.92
-- RSI 53 | Next earnings: 2027-01-28
+**EXC** (NASDAQ:EXC) - Exelon Corporation | $45.96 | Utilities | Mkt cap 47.6B
+- 15-day range $45.09-$46.90 (3.94% wide) | ATR contraction 0.83 | 9.26% below 52-wk high $50.65
+- RSI 54 | Next earnings: 2027-02-24
 
-**CSX** (NASDAQ:CSX) - CSX Corporation | $52.68 | Transportation | Mkt cap 97.1B
-- 15-day range $48.99-$52.98 (7.57% wide) | ATR contraction 0.62 | 1.72% below 52-wk high $53.60
-- RSI 61 | Next earnings: 2027-01-27
+**EVRG** (NASDAQ:EVRG) - Evergy, Inc. | $88.15 | Utilities | Mkt cap 20.7B
+- 15-day range $85.77-$89.70 (4.46% wide) | ATR contraction 0.84 | 1.73% below 52-wk high $89.70
+- RSI 61 | Next earnings: 2027-02-19
 
-**FTV** (NYSE:FTV) - Fortive Corporation | $68.00 | Electronic Technology | Mkt cap 20.2B
-- 15-day range $63.89-$68.72 (7.11% wide) | ATR contraction 0.63 | 1.36% below 52-wk high $68.94
-- RSI 64 | Next earnings: 2027-02-04
+**AIG** (NYSE:AIG) - American International Group, Inc. New | $80.25 | Finance | Mkt cap 41.6B
+- 15-day range $79.16-$83.90 (5.91% wide) | ATR contraction 0.84 | 8.07% below 52-wk high $87.29
+- RSI 48 | Next earnings: 2027-02-16
 
-**NI** (NYSE:NI) - NiSource Inc | $44.81 | Utilities | Mkt cap 21.5B
-- 15-day range $44.05-$46.34 (5.11% wide) | ATR contraction 0.65 | 8.94% below 52-wk high $49.21
-- RSI 53 | Next earnings: 2027-02-17
+**D** (NYSE:D) - Dominion Energy, Inc. | $69.17 | Utilities | Mkt cap 60.8B
+- 15-day range $66.00-$70.34 (6.27% wide) | ATR contraction 0.84 | 5.23% below 52-wk high $72.99
+- RSI 62 | Next earnings: 2027-02-05
 
-**CURB** (NYSE:CURB) - Curbline Properties Corp. | $29.00 | Finance | Mkt cap 3.5B
-- 15-day range $28.33-$29.56 (4.24% wide) | ATR contraction 0.66 | 9.8% below 52-wk high $32.15
-- RSI 52 | Next earnings: 2027-02-16
+**AMH** (NYSE:AMH) - American Homes 4 Rent | $33.52 | Finance | Mkt cap 12.0B
+- 15-day range $31.46-$33.61 (6.41% wide) | ATR contraction 0.84 | 4.42% below 52-wk high $35.07
+- RSI 62 | Next earnings: 2027-02-25
 
-**SO** (NYSE:SO) - Southern Company (The) | $96.15 | Utilities | Mkt cap 111.9B
-- 15-day range $92.04-$96.25 (4.38% wide) | ATR contraction 0.66 | 3.44% below 52-wk high $99.58
-- RSI 64 | Next earnings: 2027-02-18
-
-**ARCC** (NASDAQ:ARCC) - Ares Capital Corporation | $19.13 | Finance | Mkt cap 13.8B
-- 15-day range $18.40-$19.45 (5.49% wide) | ATR contraction 0.66 | 9.51% below 52-wk high $21.14
-- RSI 54 | Next earnings: 2027-02-10
-
-**GEHC** (NASDAQ:GEHC) - GE HealthCare Technologies Inc. | $82.72 | Health Technology | Mkt cap 37.4B
-- 15-day range $80.29-$84.97 (5.66% wide) | ATR contraction 0.66 | 7.85% below 52-wk high $89.77
-- RSI 58 | Next earnings: 2027-02-10
-
-**XEL** (NASDAQ:XEL) - Xcel Energy Inc. | $82.41 | Utilities | Mkt cap 52.9B
-- 15-day range $79.06-$82.61 (4.3% wide) | ATR contraction 0.69 | 2.16% below 52-wk high $84.23
-- RSI 66 | Next earnings: 2027-01-28
-
-**EPR** (NYSE:EPR) - EPR Properties | $60.70 | Finance | Mkt cap 4.7B
-- 15-day range $58.05-$61.29 (5.34% wide) | ATR contraction 0.7 | 6.57% below 52-wk high $64.97
-- RSI 58 | Next earnings: 2027-03-03
-
-**APLE** (NYSE:APLE) - Apple Hospitality REIT, Inc. | $20.10 | Finance | Mkt cap 4.7B
-- 15-day range $18.90-$20.24 (6.69% wide) | ATR contraction 0.7 | 0.74% below 52-wk high $20.25
-- RSI 66 | Next earnings: 2027-02-23
-
-**SGRY** (NASDAQ:SGRY) - Surgery Partners, Inc. | $26.45 | Health Services | Mkt cap 3.5B
-- 15-day range $26.28-$27.07 (2.97% wide) | ATR contraction 0.71 | 2.85% below 52-wk high $27.23
+**SGRY** (NASDAQ:SGRY) - Surgery Partners, Inc. | $26.46 | Health Services | Mkt cap 3.5B
+- 15-day range $26.00-$27.07 (4.04% wide) | ATR contraction 0.85 | 2.81% below 52-wk high $27.23
 - RSI 72 | Next earnings: 2027-03-01
-
-**D** (NYSE:D) - Dominion Energy, Inc. | $69.83 | Utilities | Mkt cap 61.4B
-- 15-day range $66.00-$70.34 (6.22% wide) | ATR contraction 0.71 | 4.33% below 52-wk high $72.99
-- RSI 68 | Next earnings: 2027-02-05
-
-**FE** (NYSE:FE) - FirstEnergy Corp. | $47.19 | Utilities | Mkt cap 27.3B
-- 15-day range $46.44-$48.01 (3.33% wide) | ATR contraction 0.73 | 9.84% below 52-wk high $52.34
-- RSI 54 | Next earnings: 2027-02-11
-
-**WTRG** (NYSE:WTRG) - Essential Utilities, Inc. | $46.89 | Utilities | Mkt cap 13.4B
-- 15-day range $44.00-$46.98 (6.36% wide) | ATR contraction 0.73 | 0.19% below 52-wk high $46.98
-- RSI 65 | Next earnings: 2027-02-24
-
-**CL** (NYSE:CL) - Colgate-Palmolive Company | $98.46 | Consumer Non-Durables | Mkt cap 78.3B
-- 15-day range $94.98-$101.81 (6.94% wide) | ATR contraction 0.73 | 3.29% below 52-wk high $101.81
-- RSI 54 | Next earnings: 2027-01-22
-
-**EXC** (NASDAQ:EXC) - Exelon Corporation | $46.26 | Utilities | Mkt cap 47.9B
-- 15-day range $45.09-$46.90 (3.91% wide) | ATR contraction 0.75 | 8.67% below 52-wk high $50.65
-- RSI 58 | Next earnings: 2027-02-24
-
-**EVRG** (NASDAQ:EVRG) - Evergy, Inc. | $88.26 | Utilities | Mkt cap 20.7B
-- 15-day range $85.77-$89.70 (4.45% wide) | ATR contraction 0.75 | 1.61% below 52-wk high $89.70
-- RSI 62 | Next earnings: 2027-02-19
