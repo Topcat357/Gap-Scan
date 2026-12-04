@@ -1,0 +1,4 @@
+symbol,name,description,close,premarket_close,premarket_change,premarket_volume,premarket_high,premarket_low,float_shares_outstanding,relative_volume_10d_calc,average_volume_30d_calc,market_cap_basic,sector,earnings_release_next_date
+NASDAQ:TTD,TTD,"The Trade Desk, Inc.",14.78,16.15,9.26928281461434,693363,16.45,14.57,418529300.64,0.9081769994863376,20247754.1,6989286202,Technology Services,1802865600
+NYSE:S,S,"SentinelOne, Inc.",26.58,29.44,10.759969902182103,637984,30.39,29.06,325009785.04,2.479133318843663,10977432.2,9251145936.000002,Technology Services,1805198400
+NASDAQ:ALVO,ALVO,Alvotech,3.53,4.07,15.297450424929194,488221,4.15,3.7,158790228.6,1.7511098203347308,1159170.0666666667,1260563011,Health Technology,1804712400
