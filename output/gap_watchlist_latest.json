@@ -1,260 +1,227 @@
 {
-  "date": "2026-12-08",
-  "run_at": "2026-12-08 08:33",
+  "date": "2026-12-09",
+  "run_at": "2026-12-09 08:34",
   "profile": "standard",
   "data": "live (logged-in session)",
-  "enrich": "enriched 5/5 daily, 5/5 intraday, with news for top 5; 51s",
-  "total_matches": 5,
+  "enrich": "enriched 7/8 daily, 8/8 intraday, with news for top 5; 53s",
+  "total_matches": 8,
   "rows": [
     {
-      "name": "SAIL",
-      "description": "SailPoint, Inc.",
-      "close": 23.57,
-      "premarket_close": 24.82,
-      "premarket_change": 5.303351718285957,
-      "premarket_volume": 435865,
-      "premarket_high": 26.45,
-      "premarket_low": 23.15,
-      "float_shares_outstanding": 75338065.64760001,
-      "relative_volume_10d_calc": 2.0000472591614145,
-      "average_volume_30d_calc": 5048949.8,
-      "market_cap_basic": 13456386734.999998,
-      "sector": "Technology Services",
-      "earnings_release_next_date": 1806494400,
-      "symbol": "NASDAQ:SAIL",
+      "name": "MSTR",
+      "description": "Strategy Inc",
+      "close": 64.4,
+      "premarket_close": 67.75,
+      "premarket_change": 5.201863354037258,
+      "premarket_volume": 1262909,
+      "premarket_high": 68.28,
+      "premarket_low": 65.05,
+      "float_shares_outstanding": 401610563.64,
+      "relative_volume_10d_calc": 0.8724369217298653,
+      "average_volume_30d_calc": 26636096.833333332,
+      "market_cap_basic": 27199621137,
+      "sector": "Finance",
+      "earnings_release_next_date": 1802260800,
+      "symbol": "NASDAQ:MSTR",
       "enrich": {
         "daily": {
-          "as_of": "2026-12-07",
-          "close": 23.57,
-          "prior_day_high": 27.35,
-          "prior_day_low": 23.33,
-          "ema20": 22.88,
-          "ema50": 21.37,
-          "sma200": 16.76,
-          "rsi14": 54.5,
-          "atr14": 1.73,
-          "atr_pct": 7.3,
-          "perf_1m_pct": 28.2,
-          "perf_3m_pct": 32.5,
-          "high_52w": 27.86,
-          "pct_below_52w_high": 15.4,
-          "high_20d": 27.86,
-          "low_20d": 19.02,
+          "as_of": "2026-12-08",
+          "close": 64.4,
+          "prior_day_high": 66.06,
+          "prior_day_low": 60.95,
+          "ema20": 87.68,
+          "ema50": 108.73,
+          "sma200": 128.81,
+          "rsi14": 25.5,
+          "atr14": 7.95,
+          "atr_pct": 12.3,
+          "perf_1m_pct": -50.1,
+          "perf_3m_pct": -51.5,
+          "high_52w": 198.4,
+          "pct_below_52w_high": 67.5,
+          "high_20d": 126.4,
+          "low_20d": 60.95,
           "resistance_above": [
-            27.86
+            87.41,
+            146.07,
+            155.69
           ],
           "support_below": [
-            22.26,
-            19.75,
-            18.32
+            60.95
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-08",
-          "premarket_high": 26.45,
-          "premarket_low": 23.31,
-          "premarket_last": 24.9,
+          "date": "2026-12-09",
+          "premarket_high": 68.28,
+          "premarket_low": 65.05,
+          "premarket_last": 67.75,
           "bars_5m": 0
         },
         "news": {
           "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "BKV",
-      "description": "BKV Corporation",
-      "close": 11.44,
-      "premarket_close": 13.05,
-      "premarket_change": 14.073426573426584,
-      "premarket_volume": 198954,
-      "premarket_high": 14.21,
-      "premarket_low": 12.57,
-      "float_shares_outstanding": 31658633.720179997,
-      "relative_volume_10d_calc": 12.732114083774878,
-      "average_volume_30d_calc": 1843636.2666666666,
-      "market_cap_basic": 1235425081,
-      "sector": "Energy Minerals",
-      "earnings_release_next_date": 1804075200,
-      "symbol": "NYSE:BKV",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-07",
-          "close": 11.44,
-          "prior_day_high": 15.59,
-          "prior_day_low": 11.43,
-          "ema20": 17.89,
-          "ema50": 19.79,
-          "sma200": 25.2,
-          "rsi14": 16.8,
-          "atr14": 1.16,
-          "atr_pct": 10.1,
-          "perf_1m_pct": -36.8,
-          "perf_3m_pct": -57.2,
-          "high_52w": 32.81,
-          "pct_below_52w_high": 65.1,
-          "high_20d": 19.57,
-          "low_20d": 11.43,
-          "resistance_above": [
-            19.25,
-            19.57,
-            21.69
-          ],
-          "support_below": [
-            11.43
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-08",
-          "premarket_high": 14.21,
-          "premarket_low": 12.57,
-          "premarket_last": 13.05,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 1,
-          "tone": "negative",
-          "positive": 0,
+          "count": 3,
+          "tone": "neutral",
+          "positive": 1,
           "negative": 1,
-          "neutral": 0,
+          "neutral": 1,
           "top": [
             {
-              "published_utc": "2026-12-07T23:35:36Z",
-              "title": "Why BKV Stock Swooned by Almost 36% Today",
+              "published_utc": "2026-12-09T10:45:02Z",
+              "title": "Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
+              "publisher": "The Motley Fool",
+              "sentiment": "positive",
+              "reason": "Strategy continued buying Bitcoin, adding 500 coins between Nov. 30 and Dec. 6 to reach 853,000 coins, signaling confidence amid the sell-off.",
+              "url": "https://www.fool.com/investing/2026/12/09/be-greedy-when-others-are-fearful-the-crypto-fear-greed-index-is-now-flashing-extreme-fear/?source=iedfolrf0000001"
+            },
+            {
+              "published_utc": "2026-12-09T01:19:55Z",
+              "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+              "publisher": "The Motley Fool",
+              "sentiment": "neutral",
+              "reason": "The article sees a contrarian buying opportunity because index removal was a one-time forced selling event and the company has ample reserves to wait out a downturn. However, it also calls the stock r",
+              "url": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?source=iedfolrf0000001"
+            },
+            {
+              "published_utc": "2026-12-08T12:50:01Z",
+              "title": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.",
               "publisher": "The Motley Fool",
               "sentiment": "negative",
-              "reason": "Shares fell nearly 36% in a single day due to concerns over heavy debt financing and significant shareholder dilution from a $475 million equity raise relative to its market cap, despite the acquired ",
-              "url": "https://www.fool.com/investing/2026/12/07/why-bkv-stock-swooned-by-almost-36-today/?source=iedfolrf0000001"
+              "reason": "Strategy, which owns about 4% of all Bitcoin, fell 14.7% on Dec. 3. Its share price is tied to Bitcoin's drop, so the article's outlook is negative.",
+              "url": "https://www.fool.com/investing/2026/12/08/jensen-huang-s-return-to-nvidia-sparked-the-crypto-market-here-s-why-bitcoin-is-crashing/?source=iedfolrf0000001"
             }
           ]
         }
       }
     },
     {
-      "name": "GLXY",
-      "description": "Galaxy Digital Inc.",
-      "close": 9.91,
-      "premarket_close": 10.35,
-      "premarket_change": 4.43995963673057,
-      "premarket_volume": 118622,
-      "premarket_high": 10.5786,
-      "premarket_low": 10.19,
-      "float_shares_outstanding": 186007563.04000002,
-      "relative_volume_10d_calc": 0.7552983185908287,
-      "average_volume_30d_calc": 9945872.133333333,
-      "market_cap_basic": 3822652880,
-      "sector": "Finance",
-      "earnings_release_next_date": 1802174400,
-      "symbol": "NASDAQ:GLXY",
+      "name": "CHWY",
+      "description": "Chewy, Inc.",
+      "close": 20.57,
+      "premarket_close": 24.15,
+      "premarket_change": 17.403986387943597,
+      "premarket_volume": 1117061,
+      "premarket_high": 24.35,
+      "premarket_low": 19.5,
+      "float_shares_outstanding": 221826485.468,
+      "relative_volume_10d_calc": 1.7416755633204304,
+      "average_volume_30d_calc": 7217468.766666667,
+      "market_cap_basic": 8267643396.999999,
+      "sector": "Retail Trade",
+      "earnings_release_next_date": 1806408000,
+      "symbol": "NYSE:CHWY",
       "enrich": {
         "daily": {
-          "as_of": "2026-12-07",
-          "close": 9.91,
-          "prior_day_high": 10.5,
-          "prior_day_low": 9.79,
-          "ema20": 12.63,
-          "ema50": 15.56,
-          "sma200": 22.64,
-          "rsi14": 33.6,
-          "atr14": 1.46,
-          "atr_pct": 14.8,
-          "perf_1m_pct": -23.7,
-          "perf_3m_pct": -63.4,
-          "high_52w": 36.1,
-          "pct_below_52w_high": 72.5,
-          "high_20d": 16.35,
-          "low_20d": 9.79,
-          "resistance_above": [
-            13.6,
-            14.26,
-            16.35
-          ],
-          "support_below": [
-            9.79
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-08",
-          "premarket_high": 10.58,
-          "premarket_low": 10.23,
-          "premarket_last": 10.35,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "UEC",
-      "description": "Uranium Energy Corp.",
-      "close": 5.91,
-      "premarket_close": 6.15,
-      "premarket_change": 4.0609137055837605,
-      "premarket_volume": 115409,
-      "premarket_high": 6.1764,
-      "premarket_low": 5.9,
-      "float_shares_outstanding": 487400909.31,
-      "relative_volume_10d_calc": 1.0716375228739818,
-      "average_volume_30d_calc": 10606011.666666666,
-      "market_cap_basic": 2928905240,
-      "sector": "Non-Energy Minerals",
-      "earnings_release_next_date": 1796913000,
-      "symbol": "AMEX:UEC",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-07",
-          "close": 5.91,
-          "prior_day_high": 6.0,
-          "prior_day_low": 5.83,
-          "ema20": 6.36,
-          "ema50": 7.41,
-          "sma200": 11.18,
-          "rsi14": 39.6,
-          "atr14": 0.44,
-          "atr_pct": 7.5,
+          "as_of": "2026-12-08",
+          "close": 20.57,
+          "prior_day_high": 20.91,
+          "prior_day_low": 20.18,
+          "ema20": 20.56,
+          "ema50": 20.86,
+          "sma200": 22.33,
+          "rsi14": 49.1,
+          "atr14": 0.84,
+          "atr_pct": 4.1,
           "perf_1m_pct": -8.8,
-          "perf_3m_pct": -50.3,
-          "high_52w": 20.34,
-          "pct_below_52w_high": 70.9,
-          "high_20d": 7.74,
-          "low_20d": 5.16,
-          "resistance_above": [
-            6.59,
-            8.35,
-            9.94
-          ],
+          "perf_3m_pct": -0.9,
+          "high_52w": 37.34,
+          "pct_below_52w_high": 44.9,
+          "high_20d": 23.37,
+          "low_20d": 19.16,
+          "resistance_above": [],
           "support_below": [
-            6.12,
-            5.16
+            20.33,
+            19.16,
+            17.58
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-08",
-          "premarket_high": 6.18,
-          "premarket_low": 5.9,
-          "premarket_last": 6.12,
+          "date": "2026-12-09",
+          "premarket_high": 24.35,
+          "premarket_low": 19.5,
+          "premarket_last": 24.15,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 2,
+          "tone": "positive",
+          "positive": 1,
+          "negative": 0,
+          "neutral": 1,
+          "top": [
+            {
+              "published_utc": "2026-12-08T15:33:46Z",
+              "title": "Chewy vs. Coupang: Which Stock Is a Better Buy for 2027?",
+              "publisher": "The Motley Fool",
+              "sentiment": "positive",
+              "reason": "Chewy is profitable with GAAP net income of about $273.7 million, grows revenue at a mid-single-digit pace, has a loyal Autoship base generating nearly 85% of sales, and trades at a lower valuation (f",
+              "url": "https://www.fool.com/coverage/better-buy/2026/12/08/chewy-vs-coupang-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001"
+            },
+            {
+              "published_utc": "2026-12-08T12:30:02Z",
+              "title": "Breakfast News: SpaceX, Unhitched and Unlocked",
+              "publisher": "The Motley Fool",
+              "sentiment": "neutral",
+              "reason": "Organic net sales growth of 5.7% last quarter shows momentum, but expected EPS of $0.2 on $3.3 billion revenue is a test of whether that growth continues.",
+              "url": "https://www.fool.com/investing/breakfast-news/2026/12/08/breakfast-news/?source=iedfolrf0000001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "ASST",
+      "description": "Strive, Inc.",
+      "close": 9.78,
+      "premarket_close": 10.5248,
+      "premarket_change": 7.615541922290404,
+      "premarket_volume": 555310,
+      "premarket_high": 10.6,
+      "premarket_low": 9.9,
+      "float_shares_outstanding": 116017052.28327,
+      "relative_volume_10d_calc": 1.014572556828097,
+      "average_volume_30d_calc": 8767131.4,
+      "market_cap_basic": 1260540516.9999998,
+      "sector": "Finance",
+      "earnings_release_next_date": 1805976000,
+      "symbol": "NASDAQ:ASST",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-08",
+          "close": 9.78,
+          "prior_day_high": 10.26,
+          "prior_day_low": 9.47,
+          "ema20": 15.49,
+          "ema50": 19.36,
+          "sma200": 17.01,
+          "rsi14": 24.7,
+          "atr14": 1.82,
+          "atr_pct": 18.6,
+          "perf_1m_pct": -54.4,
+          "perf_3m_pct": -63.4,
+          "high_52w": 32.08,
+          "pct_below_52w_high": 69.5,
+          "high_20d": 23.41,
+          "low_20d": 9.47,
+          "resistance_above": [
+            16.23,
+            23.41,
+            23.79
+          ],
+          "support_below": [
+            9.47
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-09",
+          "premarket_high": 10.6,
+          "premarket_low": 9.9,
+          "premarket_last": 10.52,
           "bars_5m": 0
         },
         "news": {
@@ -269,57 +236,56 @@
       }
     },
     {
-      "name": "OCUL",
-      "description": "Ocular Therapeutix, Inc.",
-      "close": 5.76,
-      "premarket_close": 6.23,
-      "premarket_change": 8.159722222222234,
-      "premarket_volume": 104963,
-      "premarket_high": 6.44,
-      "premarket_low": 5.76,
-      "float_shares_outstanding": 201136885.74899998,
-      "relative_volume_10d_calc": 0.8192557421497024,
-      "average_volume_30d_calc": 2872364.433333333,
-      "market_cap_basic": 1267331623,
-      "sector": "Health Technology",
-      "earnings_release_next_date": 1804507200,
-      "symbol": "NASDAQ:OCUL",
+      "name": "PURR",
+      "description": "Hyperliquid Strategies Inc",
+      "close": 7.12,
+      "premarket_close": 7.69,
+      "premarket_change": 8.005617977528095,
+      "premarket_volume": 339384,
+      "premarket_high": 7.7,
+      "premarket_low": 7.146,
+      "float_shares_outstanding": 251762154.3478,
+      "relative_volume_10d_calc": 0.7742972073399023,
+      "average_volume_30d_calc": 15611805.166666666,
+      "market_cap_basic": 1972302111.9999998,
+      "sector": "Finance",
+      "earnings_release_next_date": 1802865600,
+      "symbol": "NASDAQ:PURR",
       "enrich": {
         "daily": {
-          "as_of": "2026-12-07",
-          "close": 5.76,
-          "prior_day_high": 5.84,
-          "prior_day_low": 5.62,
-          "ema20": 6.18,
-          "ema50": 6.9,
-          "sma200": 8.72,
-          "rsi14": 40.4,
-          "atr14": 0.42,
-          "atr_pct": 7.3,
-          "perf_1m_pct": -10.4,
-          "perf_3m_pct": -49.3,
-          "high_52w": 16.44,
-          "pct_below_52w_high": 65.0,
-          "high_20d": 6.87,
-          "low_20d": 5.54,
+          "as_of": "2026-12-08",
+          "close": 7.12,
+          "prior_day_high": 7.33,
+          "prior_day_low": 6.85,
+          "ema20": 8.04,
+          "ema50": 8.94,
+          "sma200": 8.18,
+          "rsi14": 38.1,
+          "atr14": 0.72,
+          "atr_pct": 10.1,
+          "perf_1m_pct": -19.2,
+          "perf_3m_pct": -40.8,
+          "high_52w": 14.76,
+          "pct_below_52w_high": 51.8,
+          "high_20d": 9.22,
+          "low_20d": 6.85,
           "resistance_above": [
-            6.36,
-            7.24,
-            7.53
+            8.78,
+            9.0,
+            9.85
           ],
           "support_below": [
-            6.05,
-            6.0,
-            5.54
+            6.9,
+            6.85
           ],
-          "squeeze_sessions_last10": 0,
+          "squeeze_sessions_last10": 1,
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-08",
-          "premarket_high": 6.44,
-          "premarket_low": 5.9,
-          "premarket_last": 6.25,
+          "date": "2026-12-09",
+          "premarket_high": 7.7,
+          "premarket_low": 7.15,
+          "premarket_last": 7.69,
           "bars_5m": 0
         },
         "news": {
@@ -331,6 +297,209 @@
           "neutral": 0,
           "top": []
         }
+      }
+    },
+    {
+      "name": "CRCL",
+      "description": "Circle Internet Group, Inc.",
+      "close": 46.42,
+      "premarket_close": 48.41,
+      "premarket_change": 4.286945282205934,
+      "premarket_volume": 314077,
+      "premarket_high": 48.55,
+      "premarket_low": 46.75,
+      "float_shares_outstanding": 194632334.7206,
+      "relative_volume_10d_calc": 0.6048444828661114,
+      "average_volume_30d_calc": 10629584.566666666,
+      "market_cap_basic": 11909194903.999998,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1804075200,
+      "symbol": "NYSE:CRCL",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-08",
+          "close": 46.42,
+          "prior_day_high": 47.44,
+          "prior_day_low": 45.16,
+          "ema20": 53.3,
+          "ema50": 64.51,
+          "sma200": 85.1,
+          "rsi14": 31.6,
+          "atr14": 4.26,
+          "atr_pct": 9.2,
+          "perf_1m_pct": -31.6,
+          "perf_3m_pct": -50.1,
+          "high_52w": 140.0,
+          "pct_below_52w_high": 66.8,
+          "high_20d": 68.9,
+          "low_20d": 43.11,
+          "resistance_above": [
+            51.35,
+            77.59,
+            87.6
+          ],
+          "support_below": [
+            43.11
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-09",
+          "premarket_high": 48.55,
+          "premarket_low": 46.75,
+          "premarket_last": 48.42,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 0,
+          "tone": "none",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "top": []
+        }
+      }
+    },
+    {
+      "name": "COIN",
+      "description": "Coinbase Global, Inc.",
+      "close": 98.67,
+      "premarket_close": 102.84,
+      "premarket_change": 4.226208574034663,
+      "premarket_volume": 295734,
+      "premarket_high": 103.65,
+      "premarket_low": 99.2,
+      "float_shares_outstanding": 216678254.13,
+      "relative_volume_10d_calc": 0.7281525100983267,
+      "average_volume_30d_calc": 10060377.366666667,
+      "market_cap_basic": 26124263879.999996,
+      "sector": "Finance",
+      "earnings_release_next_date": 1802952000,
+      "symbol": "NASDAQ:COIN",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-08",
+          "close": 98.67,
+          "prior_day_high": 99.72,
+          "prior_day_low": 94.82,
+          "ema20": 112.05,
+          "ema50": 134.38,
+          "sma200": 169.19,
+          "rsi14": 34.7,
+          "atr14": 8.27,
+          "atr_pct": 8.4,
+          "perf_1m_pct": -26.8,
+          "perf_3m_pct": -43.5,
+          "high_52w": 284.74,
+          "pct_below_52w_high": 65.3,
+          "high_20d": 138.86,
+          "low_20d": 90.32,
+          "resistance_above": [
+            113.62,
+            153.33,
+            163.6
+          ],
+          "support_below": [
+            94.88,
+            90.32
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-09",
+          "premarket_high": 103.65,
+          "premarket_low": 99.22,
+          "premarket_last": 102.94,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "DNTH",
+      "description": "Dianthus Therapeutics, Inc.",
+      "close": 81.09,
+      "premarket_close": 96,
+      "premarket_change": 18.38697743248242,
+      "premarket_volume": 166297,
+      "premarket_high": 112.25,
+      "premarket_low": 82.14,
+      "float_shares_outstanding": 46820518.6626,
+      "relative_volume_10d_calc": 0.8614755747351994,
+      "average_volume_30d_calc": 1024465.2666666667,
+      "market_cap_basic": 4566397432,
+      "sector": "Health Technology",
+      "earnings_release_next_date": 1805198400,
+      "symbol": "NASDAQ:DNTH",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-08",
+          "close": 81.09,
+          "prior_day_high": 84.51,
+          "prior_day_low": 80.08,
+          "ema20": 89.18,
+          "ema50": 89.33,
+          "sma200": 90.17,
+          "rsi14": 38.8,
+          "atr14": 5.53,
+          "atr_pct": 6.8,
+          "perf_1m_pct": -5.7,
+          "perf_3m_pct": -24.2,
+          "high_52w": 117.88,
+          "pct_below_52w_high": 31.2,
+          "high_20d": 105.0,
+          "low_20d": 80.08,
+          "resistance_above": [
+            105.0,
+            109.79
+          ],
+          "support_below": [
+            84.72,
+            83.84,
+            82.53
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-09",
+          "premarket_high": 112.0,
+          "premarket_low": 82.15,
+          "premarket_last": 95.94,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "NAVN",
+      "description": "Navan, Inc.",
+      "close": 28.75,
+      "premarket_close": 32.69,
+      "premarket_change": 13.704347826086948,
+      "premarket_volume": 117961,
+      "premarket_high": 33,
+      "premarket_low": 31.33,
+      "float_shares_outstanding": 126059306.2872,
+      "relative_volume_10d_calc": 2.090358793513017,
+      "average_volume_30d_calc": 2542881.2,
+      "market_cap_basic": 7493270375.000001,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1805976000,
+      "symbol": "NASDAQ:NAVN",
+      "enrich": {
+        "daily": null,
+        "intraday": {
+          "date": "2026-12-09",
+          "premarket_high": 32.61,
+          "premarket_low": 31.33,
+          "premarket_last": 32.61,
+          "bars_5m": 0
+        },
+        "news": null
       }
     }
   ]
