@@ -1,38 +1,38 @@
-# Breaking out now - 2026-12-08 08:37 ET
-Checked 138 candidates on daily bars; 9 passed. Settings: vol_mult=1.5, lookback=20, min_avg_vol=1000000, price_min=5, price_max=100, mcap_min=1000000000
+# Breaking out now - 2026-12-09 08:37 ET
+Checked 108 candidates on daily bars; 9 passed. Settings: vol_mult=1.5, lookback=20, min_avg_vol=1000000, price_min=5, price_max=100, mcap_min=1000000000
 
-**RBLX** (NYSE:RBLX) - Roblox Corporation | $64.50 | Technology Services | Mkt cap 46.2B
-- New 20-day high $67.25 vs prior $59.91 (closed above); close in top 49% of day's range | Volume 2.69x 20-day avg
-- RSI 72 | Next earnings: 2027-02-11
+**CRTO** (NASDAQ:CRTO) - Criteo S.A. | $24.30 | Commercial Services | Mkt cap 1.2B
+- New 20-day high $24.74 vs prior $22.41 (closed above); close in top 18% of day's range | Volume 3.42x 20-day avg
+- RSI 77 | Next earnings: 2027-02-10
 
-**S** (NYSE:S) - SentinelOne, Inc. | $32.22 | Technology Services | Mkt cap 11.2B
-- New 20-day high $33.57 vs prior $32.30 (did NOT close above); close in top 80% of day's range | Volume 2.51x 20-day avg
-- RSI 76 | Next earnings: 2027-03-16
+**EXTR** (NASDAQ:EXTR) - Extreme Networks, Inc. | $30.59 | Electronic Technology | Mkt cap 4.0B
+- New 20-day high $31.24 vs prior $29.46 (closed above); close in top 19% of day's range | Volume 2.6x 20-day avg
+- RSI 69 | Next earnings: 2027-02-03
 
-**MGNI** (NASDAQ:MGNI) - Magnite, Inc. | $30.25 | Technology Services | Mkt cap 4.3B
-- New 20-day high $30.85 vs prior $29.78 (closed above); close in top 46% of day's range | Volume 2.51x 20-day avg
-- RSI 68 | Next earnings: 2027-02-24
+**MPLX** (NYSE:MPLX) - MPLX LP | $59.09 | Industrial Services | Mkt cap 59.9B
+- New 20-day high $59.98 vs prior $58.20 (closed above); close in top 30% of day's range | Volume 2.22x 20-day avg
+- RSI 63 | Next earnings: 2027-02-02
 
-**ATEN** (NYSE:ATEN) - A10 Networks, Inc. | $36.66 | Technology Services | Mkt cap 2.6B
-- New 20-day high $38.30 vs prior $36.50 (closed above); close in top 76% of day's range | Volume 2.28x 20-day avg
-- RSI 74 | Next earnings: 2027-02-09
+**ATEN** (NYSE:ATEN) - A10 Networks, Inc. | $40.22 | Technology Services | Mkt cap 2.9B
+- New 20-day high $40.85 vs prior $38.30 (closed above); close in top 14% of day's range | Volume 2.02x 20-day avg
+- RSI 80 | Next earnings: 2027-02-09
 
-**CALY** (NYSE:CALY) - Callaway Golf Company | $18.03 | Consumer Durables | Mkt cap 3.2B
-- New 20-day high $18.49 vs prior $18.24 (did NOT close above); close in top 87% of day's range | Volume 2.09x 20-day avg
-- RSI 65 | Next earnings: 2027-02-11
+**CMCSA** (NASDAQ:CMCSA) - Comcast Corporation | $27.31 | Consumer Services | Mkt cap 97.0B
+- New 20-day high $27.43 vs prior $26.19 (closed above); close in top 9% of day's range | Volume 2.0x 20-day avg
+- RSI 69 | Next earnings: 2027-01-28
 
-**TDS** (NYSE:TDS) - Telephone and Data Systems, Inc. | $34.67 | Communications | Mkt cap 3.7B
-- New 20-day high $36.86 vs prior $35.35 (did NOT close above); close in top 97% of day's range | Volume 1.98x 20-day avg
-- RSI 60 | Next earnings: 2027-02-18
+**RBLX** (NYSE:RBLX) - Roblox Corporation | $68.43 | Technology Services | Mkt cap 49.0B
+- New 20-day high $69.47 vs prior $67.25 (closed above); close in top 20% of day's range | Volume 1.8x 20-day avg
+- RSI 76 | Next earnings: 2027-02-11
 
-**CRTO** (NASDAQ:CRTO) - Criteo S.A. | $22.36 | Commercial Services | Mkt cap 1.1B
-- New 20-day high $22.41 vs prior $21.50 (closed above); close in top 2% of day's range | Volume 1.97x 20-day avg
-- RSI 72 | Next earnings: 2027-02-10
+**RPD** (NASDAQ:RPD) - Rapid7, Inc. | $19.35 | Technology Services | Mkt cap 1.3B
+- New 20-day high $20.33 vs prior $19.11 (closed above); close in top 35% of day's range | Volume 1.71x 20-day avg
+- RSI 68 | Next earnings: 2027-02-10
 
-**RARE** (NASDAQ:RARE) - Ultragenyx Pharmaceutical Inc. | $19.27 | Health Technology | Mkt cap 2.0B
-- New 20-day high $19.49 vs prior $19.05 (closed above); close in top 12% of day's range | Volume 1.59x 20-day avg
-- RSI 66 | Next earnings: 2027-02-18
+**DHT** (NYSE:DHT) - DHT Holdings, Inc. | $23.06 | Transportation | Mkt cap 3.7B
+- New 20-day high $23.08 vs prior $22.93 (closed above); close in top 2% of day's range | Volume 1.66x 20-day avg
+- RSI 57 | Next earnings: 2027-02-10
 
-**CNP** (NYSE:CNP) - CenterPoint Energy, Inc (Holding Co) | $41.83 | Utilities | Mkt cap 27.7B
-- New 20-day high $42.44 vs prior $42.25 (did NOT close above); close in top 85% of day's range | Volume 1.5x 20-day avg
-- RSI 62 | Next earnings: 2027-02-25
+**BHVN** (NYSE:BHVN) - Biohaven Ltd. | $14.31 | Health Technology | Mkt cap 2.2B
+- New 20-day high $16.01 vs prior $15.82 (did NOT close above); close in top 91% of day's range | Volume 1.55x 20-day avg
+- RSI 50 | Next earnings: 2027-03-08
