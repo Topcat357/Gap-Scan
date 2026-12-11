@@ -1,30 +1,228 @@
 {
-  "date": "2026-12-10",
-  "run_at": "2026-12-10 08:34",
+  "date": "2026-12-11",
+  "run_at": "2026-12-11 08:34",
   "profile": "standard",
   "data": "live (logged-in session)",
-  "enrich": "enriched 0/1 daily, 0/1 intraday, with news for top 1; 1s",
-  "total_matches": 1,
+  "enrich": "enriched 3/4 daily, 4/4 intraday, with news for top 4; 39s",
+  "total_matches": 4,
   "rows": [
     {
-      "name": "LAES",
-      "description": "SEALSQ Corp",
-      "close": 3.06,
-      "premarket_close": 3.66,
-      "premarket_change": 19.607843137254903,
-      "premarket_volume": 5715703,
-      "premarket_high": 3.86,
-      "premarket_low": 3.53,
-      "float_shares_outstanding": 217002102.7988,
-      "relative_volume_10d_calc": 0.6591691446769766,
-      "average_volume_30d_calc": 26728213.966666665,
-      "market_cap_basic": 710102994,
-      "sector": "Electronic Technology",
-      "earnings_release_next_date": 1805976000,
-      "symbol": "NASDAQ:LAES",
+      "name": "AAL",
+      "description": "American Airlines Group, Inc.",
+      "close": 11.82,
+      "premarket_close": 12.4016,
+      "premarket_change": 4.92047377326565,
+      "premarket_volume": 1981045,
+      "premarket_high": 12.6,
+      "premarket_low": 11.87,
+      "float_shares_outstanding": 652587951.334,
+      "relative_volume_10d_calc": 1.0476593605652813,
+      "average_volume_30d_calc": 61910625.03333333,
+      "market_cap_basic": 7832149382.999999,
+      "sector": "Transportation",
+      "earnings_release_next_date": 1801137600,
+      "symbol": "NASDAQ:AAL",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-10",
+          "close": 11.82,
+          "prior_day_high": 12.36,
+          "prior_day_low": 11.81,
+          "ema20": 12.43,
+          "ema50": 12.78,
+          "sma200": 13.33,
+          "rsi14": 41.1,
+          "atr14": 0.55,
+          "atr_pct": 4.6,
+          "perf_1m_pct": -16.2,
+          "perf_3m_pct": -9.1,
+          "high_52w": 18.79,
+          "pct_below_52w_high": 37.1,
+          "high_20d": 13.96,
+          "low_20d": 11.22,
+          "resistance_above": [
+            12.73,
+            12.93,
+            14.06
+          ],
+          "support_below": [
+            11.85,
+            11.63,
+            11.22
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-11",
+          "premarket_high": 12.6,
+          "premarket_low": 11.87,
+          "premarket_last": 12.4,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 0,
+          "tone": "none",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "top": []
+        }
+      }
+    },
+    {
+      "name": "CIFR",
+      "description": "Cipher Digital Inc.",
+      "close": 7.38,
+      "premarket_close": 7.7,
+      "premarket_change": 4.336043360433608,
+      "premarket_volume": 692762,
+      "premarket_high": 7.77,
+      "premarket_low": 7.32,
+      "float_shares_outstanding": 378808506.44,
+      "relative_volume_10d_calc": 1.2748249389941713,
+      "average_volume_30d_calc": 53369241.63333333,
+      "market_cap_basic": 3367974581,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1803988800,
+      "symbol": "NASDAQ:CIFR",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-10",
+          "close": 7.38,
+          "prior_day_high": 8.07,
+          "prior_day_low": 7.24,
+          "ema20": 6.95,
+          "ema50": 8.87,
+          "sma200": 16.37,
+          "rsi14": 51.0,
+          "atr14": 0.89,
+          "atr_pct": 12.0,
+          "perf_1m_pct": 13.0,
+          "perf_3m_pct": -56.2,
+          "high_52w": 30.14,
+          "pct_below_52w_high": 75.5,
+          "high_20d": 8.07,
+          "low_20d": 4.89,
+          "resistance_above": [
+            8.9,
+            19.75
+          ],
+          "support_below": [
+            7.46,
+            5.07,
+            4.89
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-11",
+          "premarket_high": 7.77,
+          "premarket_low": 7.32,
+          "premarket_last": 7.7,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 0,
+          "tone": "none",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "top": []
+        }
+      }
+    },
+    {
+      "name": "JBLU",
+      "description": "JetBlue Airways Corporation",
+      "close": 3.2,
+      "premarket_close": 3.3984,
+      "premarket_change": 6.1999999999999975,
+      "premarket_volume": 474375,
+      "premarket_high": 3.45,
+      "premarket_low": 3.24,
+      "float_shares_outstanding": 325484967.6,
+      "relative_volume_10d_calc": 0.6697770620316288,
+      "average_volume_30d_calc": 22887286.766666666,
+      "market_cap_basic": 1207525896.9999998,
+      "sector": "Transportation",
+      "earnings_release_next_date": 1801137600,
+      "symbol": "NASDAQ:JBLU",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-10",
+          "close": 3.2,
+          "prior_day_high": 3.31,
+          "prior_day_low": 3.16,
+          "ema20": 3.59,
+          "ema50": 3.71,
+          "sma200": 4.65,
+          "rsi14": 38.2,
+          "atr14": 0.25,
+          "atr_pct": 7.9,
+          "perf_1m_pct": -20.0,
+          "perf_3m_pct": -27.3,
+          "high_52w": 6.62,
+          "pct_below_52w_high": 51.7,
+          "high_20d": 4.08,
+          "low_20d": 3.15,
+          "resistance_above": [
+            4.08,
+            4.75
+          ],
+          "support_below": [
+            3.27,
+            2.16
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-11",
+          "premarket_high": 3.45,
+          "premarket_low": 3.26,
+          "premarket_last": 3.4,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 0,
+          "tone": "none",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "top": []
+        }
+      }
+    },
+    {
+      "name": "VNDA",
+      "description": "Vanda Pharmaceuticals Inc.",
+      "close": 5.615,
+      "premarket_close": 5.86,
+      "premarket_change": 4.363312555654499,
+      "premarket_volume": 253046,
+      "premarket_high": 5.92,
+      "premarket_low": 5.63,
+      "float_shares_outstanding": 57205545.594,
+      "relative_volume_10d_calc": 19.188500924955964,
+      "average_volume_30d_calc": 2251341.966666667,
+      "market_cap_basic": 339537287,
+      "sector": "Health Technology",
+      "earnings_release_next_date": 1802260800,
+      "symbol": "NASDAQ:VNDA",
       "enrich": {
         "daily": null,
-        "intraday": null,
+        "intraday": {
+          "date": "2026-12-11",
+          "premarket_high": 5.92,
+          "premarket_low": 5.66,
+          "premarket_last": 5.86,
+          "bars_5m": 0
+        },
         "news": {
           "hours": 48,
           "count": 0,
