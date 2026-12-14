@@ -1,0 +1,4 @@
+symbol,name,description,close,premarket_close,premarket_change,premarket_volume,premarket_high,premarket_low,float_shares_outstanding,relative_volume_10d_calc,average_volume_30d_calc,market_cap_basic,sector,earnings_release_next_date
+NASDAQ:PURR,PURR,Hyperliquid Strategies Inc,7,7.29,4.142857142857143,153062,7.29,7.14,251762154.3478,1.730102268784831,14347644.566666666,1939061106.7961166,Finance,1802865600
+NASDAQ:ORKA,ORKA,"Oruka Therapeutics, Inc.",94.07,108.9,15.76485595832892,136526,112.01,93,60218898.5584,2.32840788404064,1129545.1333333333,6380049222.264041,Health Technology,1804766400
+NASDAQ:CRMD,CRMD,CorMedix Inc.,5.31,6,12.994350282485884,126371,6.4,5.4,72941864.9824,1.0233479288660414,2183206.7,422344789.77115375,Health Technology,1806408000

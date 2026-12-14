@@ -1,27 +1,21 @@
-# Premarket Gappers - 2026-12-11 08:34 ET (standard)
-Data: live (logged-in session). 4 matches, top 4 by premarket volume.
+# Premarket Gappers - 2026-12-14 08:34 ET (standard)
+Data: live (logged-in session). 3 matches, top 3 by premarket volume.
 No news check here - the brief grades catalysts.
 
-**AAL** (NASDAQ:AAL) - American Airlines Group, Inc.
-- Gap 4.9% | PM $12.40 (prev close $11.82)
-- PM vol 2.0M | PM high $12.60 / low $11.87
-- Float 652.6M | Mkt cap 7.8B | Avg vol 61.9M
-- Sector: Transportation | Next earnings: 2027-01-28
+**PURR** (NASDAQ:PURR) - Hyperliquid Strategies Inc
+- Gap 4.1% | PM $7.29 (prev close $7.00)
+- PM vol 153.1K | PM high $7.29 / low $7.14
+- Float 251.8M | Mkt cap 1.9B | Avg vol 14.3M
+- Sector: Finance | Next earnings: 2027-02-17
 
-**CIFR** (NASDAQ:CIFR) - Cipher Digital Inc.
-- Gap 4.3% | PM $7.70 (prev close $7.38)
-- PM vol 692.8K | PM high $7.77 / low $7.32
-- Float 378.8M | Mkt cap 3.4B | Avg vol 53.4M
-- Sector: Technology Services | Next earnings: 2027-03-02
+**ORKA** (NASDAQ:ORKA) - Oruka Therapeutics, Inc.
+- Gap 15.8% | PM $108.90 (prev close $94.07)
+- PM vol 136.5K | PM high $112.01 / low $93.00
+- Float 60.2M | Mkt cap 6.4B | Avg vol 1.1M
+- Sector: Health Technology | Next earnings: 2027-03-11
 
-**JBLU** (NASDAQ:JBLU) - JetBlue Airways Corporation
-- Gap 6.2% | PM $3.40 (prev close $3.20)
-- PM vol 474.4K | PM high $3.45 / low $3.24
-- Float 325.5M | Mkt cap 1.2B | Avg vol 22.9M
-- Sector: Transportation | Next earnings: 2027-01-28
-
-**VNDA** (NASDAQ:VNDA) - Vanda Pharmaceuticals Inc.
-- Gap 4.4% | PM $5.86 (prev close $5.62)
-- PM vol 253.0K | PM high $5.92 / low $5.63
-- Float 57.2M | Mkt cap 339.5M | Avg vol 2.3M
-- Sector: Health Technology | Next earnings: 2027-02-10
+**CRMD** (NASDAQ:CRMD) - CorMedix Inc.
+- Gap 13.0% | PM $6.00 (prev close $5.31)
+- PM vol 126.4K | PM high $6.40 / low $5.40
+- Float 72.9M | Mkt cap 422.3M | Avg vol 2.2M
+- Sector: Health Technology | Next earnings: 2027-03-30
