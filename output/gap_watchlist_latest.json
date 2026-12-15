@@ -1,201 +1,63 @@
 {
-  "date": "2026-12-14",
-  "run_at": "2026-12-14 08:34",
+  "date": "2026-12-15",
+  "run_at": "2026-12-15 08:34",
   "profile": "standard",
   "data": "live (logged-in session)",
-  "enrich": "enriched 3/3 daily, 3/3 intraday, with news for top 3; 26s",
-  "total_matches": 3,
+  "enrich": "enriched 0/1 daily, 0/1 intraday, with news for top 1; 2s",
+  "total_matches": 1,
   "rows": [
     {
-      "name": "PURR",
-      "description": "Hyperliquid Strategies Inc",
-      "close": 7,
-      "premarket_close": 7.29,
-      "premarket_change": 4.142857142857143,
-      "premarket_volume": 153062,
-      "premarket_high": 7.29,
-      "premarket_low": 7.14,
-      "float_shares_outstanding": 251762154.3478,
-      "relative_volume_10d_calc": 1.730102268784831,
-      "average_volume_30d_calc": 14347644.566666666,
-      "market_cap_basic": 1939061106.7961166,
-      "sector": "Finance",
-      "earnings_release_next_date": 1802865600,
-      "symbol": "NASDAQ:PURR",
+      "name": "ORCL",
+      "description": "Oracle Corporation",
+      "close": 98.6,
+      "premarket_close": 104.7,
+      "premarket_change": 6.186612576064918,
+      "premarket_volume": 3791042,
+      "premarket_high": 105.24,
+      "premarket_low": 99.53,
+      "float_shares_outstanding": 1913088989.15,
+      "relative_volume_10d_calc": 2.0562118157035205,
+      "average_volume_30d_calc": 38408800.7,
+      "market_cap_basic": 306639098000,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1805112000,
+      "symbol": "NYSE:ORCL",
       "enrich": {
-        "daily": {
-          "as_of": "2026-12-11",
-          "close": 7.0,
-          "prior_day_high": 7.24,
-          "prior_day_low": 6.92,
-          "ema20": 7.86,
-          "ema50": 8.76,
-          "sma200": 8.23,
-          "rsi14": 39.6,
-          "atr14": 0.71,
-          "atr_pct": 10.1,
-          "perf_1m_pct": -23.5,
-          "perf_3m_pct": -40.9,
-          "high_52w": 14.76,
-          "pct_below_52w_high": 52.6,
-          "high_20d": 9.07,
-          "low_20d": 6.85,
-          "resistance_above": [
-            8.78,
-            9.0,
-            9.85
-          ],
-          "support_below": [
-            6.9,
-            6.85
-          ],
-          "squeeze_sessions_last10": 1,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-14",
-          "premarket_high": 7.29,
-          "premarket_low": 7.14,
-          "premarket_last": 7.29,
-          "bars_5m": 0
-        },
+        "daily": null,
+        "intraday": null,
         "news": {
           "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "ORKA",
-      "description": "Oruka Therapeutics, Inc.",
-      "close": 94.07,
-      "premarket_close": 108.9,
-      "premarket_change": 15.76485595832892,
-      "premarket_volume": 136526,
-      "premarket_high": 112.01,
-      "premarket_low": 93,
-      "float_shares_outstanding": 60218898.5584,
-      "relative_volume_10d_calc": 2.32840788404064,
-      "average_volume_30d_calc": 1129545.1333333333,
-      "market_cap_basic": 6380049222.264041,
-      "sector": "Health Technology",
-      "earnings_release_next_date": 1804766400,
-      "symbol": "NASDAQ:ORKA",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-11",
-          "close": 94.07,
-          "prior_day_high": 95.71,
-          "prior_day_low": 93.1,
-          "ema20": 99.56,
-          "ema50": 96.67,
-          "sma200": 79.05,
-          "rsi14": 42.1,
-          "atr14": 5.38,
-          "atr_pct": 5.7,
-          "perf_1m_pct": -12.2,
-          "perf_3m_pct": -1.9,
-          "high_52w": 115.52,
-          "pct_below_52w_high": 18.6,
-          "high_20d": 111.88,
-          "low_20d": 93.06,
-          "resistance_above": [
-            111.88,
-            113.24
-          ],
-          "support_below": [
-            94.05,
-            93.3,
-            81.11
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-14",
-          "premarket_high": 112.0,
-          "premarket_low": 93.0,
-          "premarket_last": 108.05,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "CRMD",
-      "description": "CorMedix Inc.",
-      "close": 5.31,
-      "premarket_close": 6,
-      "premarket_change": 12.994350282485884,
-      "premarket_volume": 126371,
-      "premarket_high": 6.4,
-      "premarket_low": 5.4,
-      "float_shares_outstanding": 72941864.9824,
-      "relative_volume_10d_calc": 1.0233479288660414,
-      "average_volume_30d_calc": 2183206.7,
-      "market_cap_basic": 422344789.77115375,
-      "sector": "Health Technology",
-      "earnings_release_next_date": 1806408000,
-      "symbol": "NASDAQ:CRMD",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-11",
-          "close": 5.31,
-          "prior_day_high": 5.47,
-          "prior_day_low": 5.26,
-          "ema20": 5.53,
-          "ema50": 6.09,
-          "sma200": 7.37,
-          "rsi14": 43.1,
-          "atr14": 0.36,
-          "atr_pct": 6.8,
-          "perf_1m_pct": 0.2,
-          "perf_3m_pct": -32.7,
-          "high_52w": 13.02,
-          "pct_below_52w_high": 59.2,
-          "high_20d": 5.85,
-          "low_20d": 4.47,
-          "resistance_above": [
-            7.7,
-            7.96,
-            8.12
-          ],
-          "support_below": [
-            5.17,
-            5.1,
-            4.47
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": {
-          "date": "2026-12-14",
-          "premarket_high": 6.4,
-          "premarket_low": 5.4,
-          "premarket_last": 6.0,
-          "bars_5m": 0
-        },
-        "news": {
-          "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
+          "count": 25,
+          "tone": "positive",
+          "positive": 6,
+          "negative": 4,
+          "neutral": 15,
+          "top": [
+            {
+              "published_utc": "2026-12-15T12:30:02Z",
+              "title": "Breakfast News: Why AI Giants Still Need Oracle",
+              "publisher": "The Motley Fool",
+              "sentiment": "positive",
+              "reason": "Blowout quarterly results, record cloud infrastructure growth of 146%, $638 billion in RPO, strong AI demand, and a funding plan that covers operations through fiscal 2030 support a positive view, eve",
+              "url": "https://www.fool.com/investing/breakfast-news/2026/12/15/breakfast-news/?source=iedfolrf0000001"
+            },
+            {
+              "published_utc": "2026-12-15T11:00:00Z",
+              "title": "Aviatrix Cloud Native Security Fabric 10.2 Puts Post-Quantum Encryption on Every Cloud Connection, With Crypto Agility Built In",
+              "publisher": "GlobeNewswire Inc.",
+              "sentiment": "neutral",
+              "reason": "Oracle is listed only as one of the supported cloud platforms. The article contains no assessment of Oracle, so the mention is neutral.",
+              "url": "https://www.globenewswire.com/news-release/2026/12/15/3421380/0/en/aviatrix-cloud-native-security-fabric-10-2-puts-post-quantum-encryption-on-every-cloud-connection-with-crypto-agility-built-in.html"
+            },
+            {
+              "published_utc": "2026-12-15T10:45:02Z",
+              "title": "5 Things Oracle Revealed on Its Q2 Earnings Call",
+              "publisher": "The Motley Fool",
+              "sentiment": "positive",
+              "reason": "Revenue growth was strong (cloud infrastructure up 146%, total cloud up 80%), demand was described as the highest ever, GPU utilization hit 98%, and $42 billion in new contracts were signed. Concerns ",
+              "url": "https://www.fool.com/investing/2026/12/15/5-things-oracle-revealed-on-its-q2-earnings-call/?source=iedfolrf0000001"
+            }
+          ]
         }
       }
     }

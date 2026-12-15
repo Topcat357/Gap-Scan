@@ -1,0 +1,2 @@
+symbol,name,description,close,premarket_close,premarket_change,premarket_volume,premarket_high,premarket_low,float_shares_outstanding,relative_volume_10d_calc,average_volume_30d_calc,market_cap_basic,sector,earnings_release_next_date
+NYSE:ORCL,ORCL,Oracle Corporation,98.6,104.7,6.186612576064918,3791042,105.24,99.53,1913088989.15,2.0562118157035205,38408800.7,306639098000,Technology Services,1805112000
