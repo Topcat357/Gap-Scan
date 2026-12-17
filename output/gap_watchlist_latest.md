@@ -1,135 +1,153 @@
-# Premarket Gappers - 2026-12-16 08:34 ET (standard)
-Data: live (logged-in session). 22 matches, top 22 by premarket volume.
+# Premarket Gappers - 2026-12-17 08:34 ET (standard)
+Data: live (logged-in session). 41 matches, top 25 by premarket volume.
 No news check here - the brief grades catalysts.
 
-**SNDK** (NASDAQ:SNDK) - Sandisk Corporation
-- Gap 4.1% | PM $85.60 (prev close $82.25)
-- PM vol 3.3M | PM high $86.19 / low $84.36
-- Float 1.1B | Mkt cap 93.6B | Avg vol 118.3M
-- Sector: Electronic Technology | Next earnings: 2027-02-04
-
 **IREN** (NASDAQ:IREN) - IREN Limited
-- Gap 5.0% | PM $12.43 (prev close $11.84)
-- PM vol 1.8M | PM high $12.48 / low $12.05
-- Float 372.3M | Mkt cap 5.0B | Avg vol 84.0M
+- Gap 7.1% | PM $13.16 (prev close $12.29)
+- PM vol 6.0M | PM high $13.38 / low $12.77
+- Float 372.3M | Mkt cap 5.2B | Avg vol 84.8M
 - Sector: Technology Services | Next earnings: 2027-02-17
 
-**INTC** (NASDAQ:INTC) - Intel Corporation
-- Gap 4.5% | PM $53.61 (prev close $51.32)
-- PM vol 1.1M | PM high $53.74 / low $52.36
-- Float 4.6B | Mkt cap 272.8B | Avg vol 120.3M
-- Sector: Electronic Technology | Next earnings: 2027-01-28
-
 **CRWV** (NASDAQ:CRWV) - CoreWeave, Inc.
-- Gap 5.4% | PM $43.46 (prev close $41.24)
-- PM vol 1.0M | PM high $43.75 / low $42.10
-- Float 360.0M | Mkt cap 23.2B | Avg vol 65.3M
+- Gap 4.4% | PM $49.21 (prev close $47.16)
+- PM vol 1.8M | PM high $50.45 / low $48.50
+- Float 360.0M | Mkt cap 26.6B | Avg vol 66.4M
 - Sector: Technology Services | Next earnings: 2027-03-04
 
-**CRTO** (NASDAQ:CRTO) - Criteo S.A.
-- Gap 5.8% | PM $26.50 (prev close $25.04)
-- PM vol 1.0M | PM high $27.18 / low $25.35
-- Float 54.6M | Mkt cap 1.2B | Avg vol 1.2M
-- Sector: Commercial Services | Next earnings: 2027-02-10
+**BMNR** (NYSE:BMNR) - BitMine Immersion Technologies, Inc.
+- Gap 7.4% | PM $11.45 (prev close $10.66)
+- PM vol 1.4M | PM high $11.57 / low $11.19
+- Float 623.3M | Mkt cap 6.7B | Avg vol 38.0M
+- Sector: Finance | Next earnings: 2027-02-03
 
-**TMC** (NASDAQ:TMC) - TMC the metals company Inc.
-- Gap 9.6% | PM $2.06 (prev close $1.88)
-- PM vol 585.2K | PM high $2.14 / low $2.01
-- Float 229.0M | Mkt cap 829.6M | Avg vol 6.0M
-- Sector: Non-Energy Minerals | Next earnings: 2027-04-01
+**USAR** (NASDAQ:USAR) - USA Rare Earth, Inc.
+- Gap 5.2% | PM $4.69 (prev close $4.46)
+- PM vol 1.4M | PM high $4.85 / low $4.55
+- Float 249.8M | Mkt cap 1.7B | Avg vol 21.2M
+- Sector: Producer Manufacturing | Next earnings: 2027-04-05
 
-**WULF** (NASDAQ:WULF) - TeraWulf Inc.
-- Gap 5.1% | PM $9.68 (prev close $9.21)
-- PM vol 558.0K | PM high $9.75 / low $9.28
-- Float 350.6M | Mkt cap 4.6B | Avg vol 52.2M
-- Sector: Technology Services | Next earnings: 2027-02-26
-
-**XENE** (NASDAQ:XENE) - Xenon Pharmaceuticals Inc.
-- Gap 23.3% | PM $52.20 (prev close $42.33)
-- PM vol 529.5K | PM high $53.21 / low $46.10
-- Float 93.1M | Mkt cap 4.2B | Avg vol 1.3M
-- Sector: Health Technology | Next earnings: 2027-03-04
-
-**ABSI** (NASDAQ:ABSI) - Absci Corporation
-- Gap 5.0% | PM $7.20 (prev close $6.86)
-- PM vol 442.1K | PM high $7.34 / low $7.11
-- Float 149.1M | Mkt cap 1.2B | Avg vol 7.4M
-- Sector: Health Technology | Next earnings: 2027-03-23
+**MSTR** (NASDAQ:MSTR) - Strategy Inc
+- Gap 5.9% | PM $56.80 (prev close $53.63)
+- PM vol 1.1M | PM high $57.84 / low $56.00
+- Float 401.6M | Mkt cap 22.7B | Avg vol 30.4M
+- Sector: Finance | Next earnings: 2027-02-10
 
 **APLD** (NASDAQ:APLD) - Applied Digital Corporation
-- Gap 5.0% | PM $10.89 (prev close $10.37)
-- PM vol 317.2K | PM high $10.95 / low $10.58
-- Float 272.7M | Mkt cap 3.1B | Avg vol 29.3M
+- Gap 6.5% | PM $11.72 (prev close $11.00)
+- PM vol 1.1M | PM high $11.99 / low $11.42
+- Float 272.7M | Mkt cap 3.3B | Avg vol 29.3M
 - Sector: Technology Services | Next earnings: 2027-01-12
 
-**AAOI** (NASDAQ:AAOI) - Applied Optoelectronics, Inc.
-- Gap 4.8% | PM $33.24 (prev close $31.72)
-- PM vol 301.3K | PM high $33.48 / low $32.32
-- Float 88.6M | Mkt cap 3.0B | Avg vol 12.9M
-- Sector: Electronic Technology | Next earnings: 2027-02-25
-
-**EOSE** (NASDAQ:EOSE) - Eos Energy Enterprises, Inc.
-- Gap 4.5% | PM $1.28 (prev close $1.23)
-- PM vol 215.0K | PM high $1.28 / low $1.25
-- Float 358.8M | Mkt cap 448.8M | Avg vol 21.2M
-- Sector: Producer Manufacturing | Next earnings: 2027-02-19
-
-**NUAI** (NASDAQ:NUAI) - New Era Energy & Digital, Inc.
-- Gap 6.3% | PM $5.04 (prev close $4.74)
-- PM vol 200.0K | PM high $5.05 / low $4.81
-- Float 112.6M | Mkt cap 666.3M | Avg vol 13.4M
-- Sector: Industrial Services | Next earnings: 2027-03-03
-
-**KEEL** (NASDAQ:KEEL) - Keel Infrastructure Corp.
-- Gap 4.5% | PM $1.40 (prev close $1.34)
-- PM vol 187.9K | PM high $1.40 / low $1.34
-- Float 615.2M | Mkt cap 828.0M | Avg vol 28.7M
-- Sector: Technology Services | Next earnings: 2027-03-24
-
-**TE** (NYSE:TE) - T1 Energy Inc.
-- Gap 4.9% | PM $1.05 (prev close $1.00)
-- PM vol 182.9K | PM high $1.06 / low $1.02
-- Float 255.2M | Mkt cap 300.6M | Avg vol 24.7M
-- Sector: Producer Manufacturing | Next earnings: 2027-03-04
-
-**LAR** (NYSE:LAR) - Lithium Argentina AG
-- Gap 4.0% | PM $3.35 (prev close $3.22)
-- PM vol 175.6K | PM high $3.35 / low $3.22
-- Float 153.6M | Mkt cap 528.7M | Avg vol 2.5M
-- Sector: Non-Energy Minerals | Next earnings: 2027-03-31
-
-**ALKS** (NASDAQ:ALKS) - Alkermes plc
-- Gap 13.8% | PM $60.75 (prev close $53.39)
-- PM vol 163.6K | PM high $61.84 / low $54.11
-- Float 163.0M | Mkt cap 9.0B | Avg vol 1.8M
-- Sector: Health Technology | Next earnings: 2027-02-17
-
-**CRDO** (NASDAQ:CRDO) - Credo Technology Group Holding Ltd
-- Gap 6.2% | PM $89.50 (prev close $84.31)
-- PM vol 161.0K | PM high $89.99 / low $87.20
-- Float 170.4M | Mkt cap 15.9B | Avg vol 8.8M
-- Sector: Electronic Technology | Next earnings: 2027-03-09
+**ONDS** (NASDAQ:ONDS) - Ondas Inc
+- Gap 5.1% | PM $3.92 (prev close $3.73)
+- PM vol 1.1M | PM high $3.96 / low $3.79
+- Float 547.8M | Mkt cap 2.2B | Avg vol 41.2M
+- Sector: Electronic Technology | Next earnings: 2027-03-17
 
 **FCEL** (NASDAQ:FCEL) - FuelCell Energy, Inc.
-- Gap 4.2% | PM $7.85 (prev close $7.53)
-- PM vol 151.1K | PM high $7.92 / low $7.65
-- Float 73.7M | Mkt cap 602.1M | Avg vol 5.8M
-- Sector: Electronic Technology | Next earnings: 2026-12-17 (EARNINGS SOON)
+- Gap 4.1% | PM $8.35 (prev close $8.02)
+- PM vol 890.7K | PM high $8.87 / low $7.24
+- Float 73.7M | Mkt cap 641.2M | Avg vol 5.8M
+- Sector: Electronic Technology | Next earnings: 2027-03-08
 
-**AXTI** (NASDAQ:AXTI) - AXT Inc
-- Gap 5.5% | PM $33.44 (prev close $31.68)
-- PM vol 150.2K | PM high $33.48 / low $32.36
-- Float 63.0M | Mkt cap 2.1B | Avg vol 10.0M
-- Sector: Electronic Technology | Next earnings: 2027-02-18
+**GLXY** (NASDAQ:GLXY) - Galaxy Digital Inc.
+- Gap 6.1% | PM $9.57 (prev close $9.02)
+- PM vol 799.9K | PM high $9.80 / low $9.30
+- Float 186.0M | Mkt cap 3.5B | Avg vol 10.0M
+- Sector: Finance | Next earnings: 2027-02-09
 
-**KDK** (NASDAQ:KDK) - Kodiak AI, Inc.
-- Gap 5.0% | PM $1.61 (prev close $1.53)
-- PM vol 139.7K | PM high $1.62 / low $1.55
-- Float 124.5M | Mkt cap 312.2M | Avg vol 7.0M
-- Sector: Producer Manufacturing | Next earnings: 2027-03-09
+**MARA** (NASDAQ:MARA) - MARA Holdings, Inc.
+- Gap 4.6% | PM $4.55 (prev close $4.35)
+- PM vol 777.2K | PM high $4.61 / low $4.48
+- Float 379.2M | Mkt cap 1.7B | Avg vol 40.2M
+- Sector: Technology Services | Next earnings: 2027-03-03
+
+**NBIS** (NASDAQ:NBIS) - Nebius Group N.V.
+- Gap 4.3% | PM $97.40 (prev close $93.40)
+- PM vol 663.5K | PM high $98.58 / low $96.60
+- Float 242.3M | Mkt cap 27.4B | Avg vol 30.9M
+- Sector: Technology Services | Next earnings: 2027-02-16
+
+**RXRX** (NASDAQ:RXRX) - Recursion Pharmaceuticals, Inc.
+- Gap 6.0% | PM $2.85 (prev close $2.69)
+- PM vol 639.7K | PM high $2.87 / low $2.74
+- Float 560.1M | Mkt cap 1.7B | Avg vol 22.4M
+- Sector: Health Technology | Next earnings: 2027-03-03
+
+**WULF** (NASDAQ:WULF) - TeraWulf Inc.
+- Gap 4.4% | PM $10.50 (prev close $10.06)
+- PM vol 620.8K | PM high $10.70 / low $10.45
+- Float 350.6M | Mkt cap 5.0B | Avg vol 52.4M
+- Sector: Technology Services | Next earnings: 2027-02-26
+
+**AAOI** (NASDAQ:AAOI) - Applied Optoelectronics, Inc.
+- Gap 4.4% | PM $34.70 (prev close $33.25)
+- PM vol 512.3K | PM high $35.13 / low $34.29
+- Float 88.6M | Mkt cap 3.1B | Avg vol 12.8M
+- Sector: Electronic Technology | Next earnings: 2027-02-25
+
+**ASTS** (NASDAQ:ASTS) - AST SpaceMobile, Inc.
+- Gap 4.6% | PM $24.07 (prev close $23.02)
+- PM vol 487.6K | PM high $24.43 / low $23.86
+- Float 188.1M | Mkt cap 9.0B | Avg vol 18.0M
+- Sector: Communications | Next earnings: 2027-03-26
+
+**ASST** (NASDAQ:ASST) - Strive, Inc.
+- Gap 7.6% | PM $8.77 (prev close $8.15)
+- PM vol 467.8K | PM high $8.95 / low $8.58
+- Float 118.2M | Mkt cap 1.1B | Avg vol 9.9M
+- Sector: Finance | Next earnings: 2027-03-25
 
 **NVTS** (NASDAQ:NVTS) - Navitas Semiconductor Corporation
-- Gap 4.6% | PM $6.99 (prev close $6.68)
-- PM vol 129.7K | PM high $7.01 / low $6.80
-- Float 233.0M | Mkt cap 1.8B | Avg vol 13.1M
+- Gap 6.4% | PM $7.36 (prev close $6.92)
+- PM vol 434.7K | PM high $7.44 / low $7.13
+- Float 233.0M | Mkt cap 1.9B | Avg vol 12.8M
 - Sector: Electronic Technology | Next earnings: 2027-03-03
+
+**CRCL** (NYSE:CRCL) - Circle Internet Group, Inc.
+- Gap 4.8% | PM $42.67 (prev close $40.71)
+- PM vol 395.5K | PM high $43.21 / low $40.98
+- Float 194.6M | Mkt cap 10.4B | Avg vol 10.8M
+- Sector: Technology Services | Next earnings: 2027-03-03
+
+**HOOD** (NASDAQ:HOOD) - Robinhood Markets, Inc.
+- Gap 4.7% | PM $67.63 (prev close $64.60)
+- PM vol 393.2K | PM high $68.25 / low $66.72
+- Float 763.6M | Mkt cap 58.2B | Avg vol 19.7M
+- Sector: Finance | Next earnings: 2027-02-16
+
+**EOSE** (NASDAQ:EOSE) - Eos Energy Enterprises, Inc.
+- Gap 4.8% | PM $1.30 (prev close $1.24)
+- PM vol 389.8K | PM high $1.30 / low $1.27
+- Float 358.8M | Mkt cap 454.3M | Avg vol 21.3M
+- Sector: Producer Manufacturing | Next earnings: 2027-02-19
+
+**SLS** (NASDAQ:SLS) - SELLAS Life Sciences Group, Inc.
+- Gap 4.5% | PM $11.20 (prev close $10.72)
+- PM vol 374.4K | PM high $11.88 / low $10.92
+- Float 201.6M | Mkt cap 2.2B | Avg vol 15.0M
+- Sector: Health Technology | Next earnings: 2027-03-25
+
+**CLSK** (NASDAQ:CLSK) - CleanSpark, Inc.
+- Gap 4.3% | PM $4.65 (prev close $4.46)
+- PM vol 350.0K | PM high $4.71 / low $4.58
+- Float 248.8M | Mkt cap 1.2B | Avg vol 21.6M
+- Sector: Technology Services | Next earnings: 2027-02-11
+
+**TEM** (NASDAQ:TEM) - Tempus AI, Inc.
+- Gap 7.9% | PM $63.00 (prev close $58.37)
+- PM vol 324.7K | PM high $65.33 / low $59.70
+- Float 118.3M | Mkt cap 11.5B | Avg vol 5.5M
+- Sector: Technology Services | Next earnings: 2027-03-02
+
+**KEEL** (NASDAQ:KEEL) - Keel Infrastructure Corp.
+- Gap 5.7% | PM $1.46 (prev close $1.38)
+- PM vol 297.5K | PM high $1.47 / low $1.43
+- Float 615.2M | Mkt cap 852.7M | Avg vol 28.9M
+- Sector: Technology Services | Next earnings: 2027-03-24
+
+**CRML** (NASDAQ:CRML) - Critical Metals Corp.
+- Gap 5.1% | PM $2.28 (prev close $2.17)
+- PM vol 295.9K | PM high $2.33 / low $2.23
+- Float 135.4M | Mkt cap 522.6M | Avg vol 8.4M
+- Sector: Non-Energy Minerals | Next earnings: 2027-03-03
