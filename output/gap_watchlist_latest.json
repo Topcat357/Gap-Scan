@@ -1,62 +1,150 @@
 {
-  "date": "2026-12-22",
-  "run_at": "2026-12-22 08:34",
+  "date": "2026-12-23",
+  "run_at": "2026-12-23 08:34",
   "profile": "standard",
   "data": "live (logged-in session)",
-  "enrich": "enriched 4/4 daily, 4/4 intraday, with news for top 4; 39s",
-  "total_matches": 4,
+  "enrich": "enriched 8/8 daily, 8/8 intraday, with news for top 5; 53s",
+  "total_matches": 8,
   "rows": [
     {
-      "name": "UAMY",
-      "description": "United States Antimony Corporation",
-      "close": 2.18,
-      "premarket_close": 2.4,
-      "premarket_change": 10.091743119266043,
-      "premarket_volume": 664822,
-      "premarket_high": 2.53,
-      "premarket_low": 2.14,
-      "float_shares_outstanding": 135252651.144,
-      "relative_volume_10d_calc": 0.8730295715494775,
-      "average_volume_30d_calc": 6095598.766666667,
-      "market_cap_basic": 325538182.99999994,
-      "sector": "Non-Energy Minerals",
-      "earnings_release_next_date": 1805976000,
-      "symbol": "NYSE:UAMY",
+      "name": "USAR",
+      "description": "USA Rare Earth, Inc.",
+      "close": 5.58,
+      "premarket_close": 5.97,
+      "premarket_change": 6.989247311827951,
+      "premarket_volume": 4964375,
+      "premarket_high": 6.1,
+      "premarket_low": 5.73,
+      "float_shares_outstanding": 215356693.4964,
+      "relative_volume_10d_calc": 2.3016619372111182,
+      "average_volume_30d_calc": 23644017.266666666,
+      "market_cap_basic": 2094285272,
+      "sector": "Producer Manufacturing",
+      "earnings_release_next_date": 1806926400,
+      "symbol": "NASDAQ:USAR",
       "enrich": {
         "daily": {
           "as_of": "2026-12-21",
-          "close": 2.18,
-          "prior_day_high": 2.38,
-          "prior_day_low": 2.16,
-          "ema20": 2.24,
-          "ema50": 2.78,
-          "sma200": 6.15,
-          "rsi14": 44.8,
-          "atr14": 0.23,
-          "atr_pct": 10.6,
-          "perf_1m_pct": -8.4,
-          "perf_3m_pct": -54.6,
-          "high_52w": 12.64,
-          "pct_below_52w_high": 82.8,
-          "high_20d": 2.84,
-          "low_20d": 1.77,
+          "close": 5.2,
+          "prior_day_high": 5.52,
+          "prior_day_low": 5.07,
+          "ema20": 6.23,
+          "ema50": 8.27,
+          "sma200": 16.47,
+          "rsi14": 36.9,
+          "atr14": 0.72,
+          "atr_pct": 13.8,
+          "perf_1m_pct": -24.3,
+          "perf_3m_pct": -69.4,
+          "high_52w": 32.8,
+          "pct_below_52w_high": 84.1,
+          "high_20d": 8.43,
+          "low_20d": 4.37,
           "resistance_above": [
-            2.84,
-            3.36,
-            3.48
+            8.43,
+            9.14,
+            10.89
           ],
           "support_below": [
-            1.99,
-            1.77
+            4.37
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-22",
-          "premarket_high": 2.53,
-          "premarket_low": 2.14,
-          "premarket_last": 2.4,
+          "date": "2026-12-23",
+          "premarket_high": 6.1,
+          "premarket_low": 5.73,
+          "premarket_last": 5.99,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 3,
+          "tone": "positive",
+          "positive": 1,
+          "negative": 0,
+          "neutral": 2,
+          "top": [
+            {
+              "published_utc": "2026-12-23T12:42:01Z",
+              "title": "Is USA Rare Earth at $5.50 a Bargain or a Trap?",
+              "publisher": "The Motley Fool",
+              "sentiment": "neutral",
+              "reason": "The author sees a valuation drawdown, strategic positioning in domestic rare-earth supply, and a possible sales ramp from the Serra Verde acquisition as upside, but flags unresolved operational and re",
+              "url": "https://www.fool.com/investing/2026/12/23/is-usa-rare-earth-at-usd5-50-a-bargain-or-a-trap/?source=iedfolrf0000001"
+            },
+            {
+              "published_utc": "2026-12-21T22:30:02Z",
+              "title": "The Pentagon's Ban on Chinese Rare-Earth Magnets Starts Jan. 1. Here's the Stock With the Most to Gain -- and It's Down About 80%.",
+              "publisher": "The Motley Fool",
+              "sentiment": "neutral",
+              "reason": "The Pentagon ban and U.S. reshoring push could strongly benefit the company as a domestic, China-free rare-earth magnet supplier, and it has built out mining, midstream, and magnet capacity. However, ",
+              "url": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/?source=iedfolrf0000001"
+            },
+            {
+              "published_utc": "2026-12-21T15:07:00Z",
+              "title": "UUUU Secures Monazite Supply: Can It Strengthen Its Rare Earth Business?",
+              "publisher": "Zacks Investment Research",
+              "sentiment": "positive",
+              "reason": "The company made its first magnet sales, acquired the producing Serra Verde mine, has a second 600-ton line targeted for 2027, and is investing about $650 million in heavy rare earth assets, though re",
+              "url": "https://www.zacks.com/stock/news/3048415/uuuu-secures-monazite-supply-can-it-strengthen-its-rare-earth-business?cid=CS-ZC-FT-analyst_blog|quick_take-3048415"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "NUAI",
+      "description": "New Era Energy & Digital, Inc.",
+      "close": 5.11,
+      "premarket_close": 5.97,
+      "premarket_change": 16.82974559686887,
+      "premarket_volume": 3860633,
+      "premarket_high": 6.44,
+      "premarket_low": 5.19,
+      "float_shares_outstanding": 129182349.75377999,
+      "relative_volume_10d_calc": 0.6040375667644924,
+      "average_volume_30d_calc": 12508996.6,
+      "market_cap_basic": 718310027,
+      "sector": "Industrial Services",
+      "earnings_release_next_date": 1804075200,
+      "symbol": "NASDAQ:NUAI",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-21",
+          "close": 5.0,
+          "prior_day_high": 5.7,
+          "prior_day_low": 4.86,
+          "ema20": 4.7,
+          "ema50": 4.43,
+          "sma200": 4.76,
+          "rsi14": 54.9,
+          "atr14": 0.63,
+          "atr_pct": 12.6,
+          "perf_1m_pct": 16.8,
+          "perf_3m_pct": -28.3,
+          "high_52w": 9.44,
+          "pct_below_52w_high": 47.1,
+          "high_20d": 5.99,
+          "low_20d": 3.71,
+          "resistance_above": [
+            5.99,
+            7.33
+          ],
+          "support_below": [
+            3.71,
+            2.58,
+            1.57
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-23",
+          "premarket_high": 6.44,
+          "premarket_low": 5.23,
+          "premarket_last": 5.95,
           "bars_5m": 0
         },
         "news": {
@@ -71,18 +159,91 @@
       }
     },
     {
+      "name": "CRML",
+      "description": "Critical Metals Corp.",
+      "close": 2.52,
+      "premarket_close": 2.88,
+      "premarket_change": 14.28571428571428,
+      "premarket_volume": 3296259,
+      "premarket_high": 2.97,
+      "premarket_low": 2.62,
+      "float_shares_outstanding": 145339527.29955998,
+      "relative_volume_10d_calc": 3.8449790761737845,
+      "average_volume_30d_calc": 9511515.233333332,
+      "market_cap_basic": 606882871,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1804075200,
+      "symbol": "NASDAQ:CRML",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-21",
+          "close": 2.36,
+          "prior_day_high": 2.82,
+          "prior_day_low": 2.34,
+          "ema20": 2.89,
+          "ema50": 4.21,
+          "sma200": 7.72,
+          "rsi14": 34.0,
+          "atr14": 0.37,
+          "atr_pct": 15.8,
+          "perf_1m_pct": -32.2,
+          "perf_3m_pct": -72.4,
+          "high_52w": 21.86,
+          "pct_below_52w_high": 89.2,
+          "high_20d": 3.85,
+          "low_20d": 2.04,
+          "resistance_above": [
+            3.85,
+            7.3,
+            8.29
+          ],
+          "support_below": [
+            2.65,
+            2.04
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-23",
+          "premarket_high": 2.97,
+          "premarket_low": 2.62,
+          "premarket_last": 2.88,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 1,
+          "tone": "negative",
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "top": [
+            {
+              "published_utc": "2026-12-22T00:31:33Z",
+              "title": "Why Critical Metals Stock Slumped on Monday",
+              "publisher": "The Motley Fool",
+              "sentiment": "negative",
+              "reason": "The stock fell nearly 6% on the day due to investor concerns over share dilution from issuing about 8 million new shares, the $13 million interest-free loan, and the non-binding nature of the Velta sa",
+              "url": "https://www.fool.com/investing/2026/12/21/why-critical-metals-stock-slumped-on-monday/?source=iedfolrf0000001"
+            }
+          ]
+        }
+      }
+    },
+    {
       "name": "MP",
       "description": "MP Materials Corp.",
-      "close": 35.83,
-      "premarket_close": 37.64,
-      "premarket_change": 5.051632710019543,
-      "premarket_volume": 416271,
-      "premarket_high": 37.89,
-      "premarket_low": 36,
+      "close": 40.83,
+      "premarket_close": 43.15,
+      "premarket_change": 5.68209649767328,
+      "premarket_volume": 1368461,
+      "premarket_high": 43.73,
+      "premarket_low": 41.6,
       "float_shares_outstanding": 144958089.396,
-      "relative_volume_10d_calc": 1.027604524866087,
-      "average_volume_30d_calc": 6937408.666666667,
-      "market_cap_basic": 6387341865,
+      "relative_volume_10d_calc": 4.677334285126747,
+      "average_volume_30d_calc": 7839681,
+      "market_cap_basic": 7278681740,
       "sector": "Non-Energy Minerals",
       "earnings_release_next_date": 1803556800,
       "symbol": "NYSE:MP",
@@ -105,9 +266,8 @@
           "high_20d": 41.97,
           "low_20d": 31.63,
           "resistance_above": [
-            39.79,
-            41.97,
-            42.54
+            48.65,
+            50.78
           ],
           "support_below": [
             37.11,
@@ -118,20 +278,28 @@
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-22",
-          "premarket_high": 37.89,
-          "premarket_low": 36.0,
-          "premarket_last": 37.7,
+          "date": "2026-12-23",
+          "premarket_high": 43.73,
+          "premarket_low": 41.6,
+          "premarket_last": 43.03,
           "bars_5m": 0
         },
         "news": {
           "hours": 48,
-          "count": 2,
+          "count": 3,
           "tone": "positive",
           "positive": 1,
           "negative": 0,
-          "neutral": 1,
+          "neutral": 2,
           "top": [
+            {
+              "published_utc": "2026-12-22T16:00:00Z",
+              "title": "MP Materials' Magnet Push: Can GM Qualification Drive Profits?",
+              "publisher": "Zacks Investment Research",
+              "sentiment": "neutral",
+              "reason": "The GM qualification and planned Apple production are meaningful commercialization steps, but revenue and EBITDA declined, estimates were revised downward, profitability is not expected until 2028, an",
+              "url": "https://www.zacks.com/stock/news/3049226/mp-materials-magnet-push-can-gm-qualification-drive-profits?cid=CS-ZC-FT-analyst_blog|quick_take-3049226"
+            },
             {
               "published_utc": "2026-12-21T15:07:00Z",
               "title": "UUUU Secures Monazite Supply: Can It Strengthen Its Rare Earth Business?",
@@ -153,53 +321,56 @@
       }
     },
     {
-      "name": "AMRZ",
-      "description": "Amrize Ltd",
-      "close": 43.34,
-      "premarket_close": 45.66,
-      "premarket_change": 5.353022611905844,
-      "premarket_volume": 329515,
-      "premarket_high": 46,
-      "premarket_low": 45.03,
-      "float_shares_outstanding": 459159405.48848,
-      "relative_volume_10d_calc": 0.6334688971721016,
-      "average_volume_30d_calc": 4202878.933333334,
-      "market_cap_basic": 23595548351,
-      "sector": "Non-Energy Minerals",
-      "earnings_release_next_date": 1803384000,
-      "symbol": "NYSE:AMRZ",
+      "name": "EOSE",
+      "description": "Eos Energy Enterprises, Inc.",
+      "close": 1.31,
+      "premarket_close": 1.3798,
+      "premarket_change": 5.328244274809149,
+      "premarket_volume": 441055,
+      "premarket_high": 1.39,
+      "premarket_low": 1.32,
+      "float_shares_outstanding": 358684277.832,
+      "relative_volume_10d_calc": 1.2735644705225995,
+      "average_volume_30d_calc": 19580057.366666667,
+      "market_cap_basic": 479936837,
+      "sector": "Producer Manufacturing",
+      "earnings_release_next_date": 1803038400,
+      "symbol": "NASDAQ:EOSE",
       "enrich": {
         "daily": {
           "as_of": "2026-12-21",
-          "close": 43.34,
-          "prior_day_high": 43.75,
-          "prior_day_low": 43.04,
-          "ema20": 42.53,
-          "ema50": 41.95,
-          "sma200": 47.72,
-          "rsi14": 55.7,
-          "atr14": 1.3,
-          "atr_pct": 3.0,
-          "perf_1m_pct": 8.3,
-          "perf_3m_pct": 11.1,
-          "high_52w": 65.94,
-          "pct_below_52w_high": 34.3,
-          "high_20d": 44.59,
-          "low_20d": 39.79,
-          "resistance_above": [],
+          "close": 1.39,
+          "prior_day_high": 1.6,
+          "prior_day_low": 1.38,
+          "ema20": 1.46,
+          "ema50": 1.85,
+          "sma200": 4.39,
+          "rsi14": 44.9,
+          "atr14": 0.19,
+          "atr_pct": 13.7,
+          "perf_1m_pct": 2.2,
+          "perf_3m_pct": -65.8,
+          "high_52w": 18.74,
+          "pct_below_52w_high": 92.6,
+          "high_20d": 1.97,
+          "low_20d": 1.11,
+          "resistance_above": [
+            1.97,
+            2.06,
+            2.33
+          ],
           "support_below": [
-            42.19,
-            41.83,
-            39.04
+            1.16,
+            1.11
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-22",
-          "premarket_high": 46.0,
-          "premarket_low": 45.03,
-          "premarket_last": 45.66,
+          "date": "2026-12-23",
+          "premarket_high": 1.39,
+          "premarket_low": 1.32,
+          "premarket_last": 1.38,
           "bars_5m": 0
         },
         "news": {
@@ -214,67 +385,174 @@
       }
     },
     {
-      "name": "PEPG",
-      "description": "PepGen Inc.",
-      "close": 4.38,
-      "premarket_close": 5.1,
-      "premarket_change": 16.438356164383556,
-      "premarket_volume": 243711,
-      "premarket_high": 5.25,
-      "premarket_low": 4.94,
-      "float_shares_outstanding": 61771645.793376006,
-      "relative_volume_10d_calc": 1.101899239426847,
-      "average_volume_30d_calc": 6900021,
-      "market_cap_basic": 303364431,
-      "sector": "Health Technology",
-      "earnings_release_next_date": 1804680000,
-      "symbol": "NASDAQ:PEPG",
+      "name": "ALM",
+      "description": "Almonty Industries Inc.",
+      "close": 8.35,
+      "premarket_close": 8.85,
+      "premarket_change": 5.9880239520958085,
+      "premarket_volume": 188681,
+      "premarket_high": 8.9635,
+      "premarket_low": 8.49,
+      "float_shares_outstanding": 212910349.572,
+      "relative_volume_10d_calc": 1.1044269613763251,
+      "average_volume_30d_calc": 6886685.5,
+      "market_cap_basic": 2379489936,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1806580800,
+      "symbol": "NASDAQ:ALM",
       "enrich": {
         "daily": {
           "as_of": "2026-12-21",
-          "close": 4.38,
-          "prior_day_high": 4.53,
-          "prior_day_low": 4.18,
-          "ema20": 4.4,
-          "ema50": 3.85,
-          "sma200": 2.74,
-          "rsi14": 52.5,
-          "atr14": 0.42,
-          "atr_pct": 9.6,
-          "perf_1m_pct": 11.5,
-          "perf_3m_pct": 47.0,
-          "high_52w": 7.8,
-          "pct_below_52w_high": 43.8,
-          "high_20d": 5.29,
-          "low_20d": 3.68,
+          "close": 8.3,
+          "prior_day_high": 8.6,
+          "prior_day_low": 8.1,
+          "ema20": 7.74,
+          "ema50": 8.82,
+          "sma200": 14.73,
+          "rsi14": 54.8,
+          "atr14": 0.63,
+          "atr_pct": 7.5,
+          "perf_1m_pct": 9.8,
+          "perf_3m_pct": -42.2,
+          "high_52w": 24.41,
+          "pct_below_52w_high": 66.0,
+          "high_20d": 8.72,
+          "low_20d": 6.31,
           "resistance_above": [
-            5.29,
-            6.45
+            9.78,
+            13.77,
+            14.07
           ],
           "support_below": [
-            4.1,
-            3.68,
-            3.62
+            8.43,
+            7.7,
+            7.41
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
         "intraday": {
-          "date": "2026-12-22",
-          "premarket_high": 5.25,
-          "premarket_low": 4.94,
-          "premarket_last": 5.09,
+          "date": "2026-12-23",
+          "premarket_high": 8.96,
+          "premarket_low": 8.5,
+          "premarket_last": 8.85,
           "bars_5m": 0
         },
-        "news": {
-          "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
+        "news": null
+      }
+    },
+    {
+      "name": "NB",
+      "description": "NioCorp Developments Ltd.",
+      "close": 2.54,
+      "premarket_close": 2.8,
+      "premarket_change": 10.236220472440936,
+      "premarket_volume": 177481,
+      "premarket_high": 2.85,
+      "premarket_low": 2.57,
+      "float_shares_outstanding": 142892125.93120003,
+      "relative_volume_10d_calc": 2.7864034628707985,
+      "average_volume_30d_calc": 2390513.933333333,
+      "market_cap_basic": 372040851,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1801828800,
+      "symbol": "NASDAQ:NB",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-21",
+          "close": 2.17,
+          "prior_day_high": 2.38,
+          "prior_day_low": 2.15,
+          "ema20": 2.35,
+          "ema50": 2.72,
+          "sma200": 4.28,
+          "rsi14": 39.7,
+          "atr14": 0.2,
+          "atr_pct": 9.2,
+          "perf_1m_pct": -11.4,
+          "perf_3m_pct": -41.8,
+          "high_52w": 8.18,
+          "pct_below_52w_high": 73.5,
+          "high_20d": 2.96,
+          "low_20d": 2.03,
+          "resistance_above": [
+            2.96,
+            3.29,
+            3.55
+          ],
+          "support_below": [
+            2.59,
+            2.18,
+            2.05
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-23",
+          "premarket_high": 2.85,
+          "premarket_low": 2.59,
+          "premarket_last": 2.8,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "EVGO",
+      "description": "EVgo Inc.",
+      "close": 1.24,
+      "premarket_close": 1.3,
+      "premarket_change": 4.8387096774193585,
+      "premarket_volume": 138710,
+      "premarket_high": 1.3,
+      "premarket_low": 1.25,
+      "float_shares_outstanding": 134162567.616,
+      "relative_volume_10d_calc": 0.5324813900819841,
+      "average_volume_30d_calc": 3623015.8333333335,
+      "market_cap_basic": 390514836,
+      "sector": "Retail Trade",
+      "earnings_release_next_date": 1804593600,
+      "symbol": "NASDAQ:EVGO",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-21",
+          "close": 1.27,
+          "prior_day_high": 1.32,
+          "prior_day_low": 1.21,
+          "ema20": 1.34,
+          "ema50": 1.41,
+          "sma200": 1.68,
+          "rsi14": 43.3,
+          "atr14": 0.1,
+          "atr_pct": 7.7,
+          "perf_1m_pct": -19.3,
+          "perf_3m_pct": -13.3,
+          "high_52w": 3.35,
+          "pct_below_52w_high": 61.9,
+          "high_20d": 1.63,
+          "low_20d": 1.09,
+          "resistance_above": [
+            1.4,
+            1.63,
+            1.95
+          ],
+          "support_below": [
+            1.25,
+            1.09,
+            1.02
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-23",
+          "premarket_high": 1.3,
+          "premarket_low": 1.25,
+          "premarket_last": 1.3,
+          "bars_5m": 0
+        },
+        "news": null
       }
     }
   ]
