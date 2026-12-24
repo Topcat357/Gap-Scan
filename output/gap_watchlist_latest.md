@@ -1,51 +1,39 @@
-# Premarket Gappers - 2026-12-23 08:34 ET (standard)
-Data: live (logged-in session). 8 matches, top 8 by premarket volume.
+# Premarket Gappers - 2026-12-24 08:34 ET (standard)
+Data: live (logged-in session). 6 matches, top 6 by premarket volume.
 No news check here - the brief grades catalysts.
 
-**USAR** (NASDAQ:USAR) - USA Rare Earth, Inc.
-- Gap 7.0% | PM $5.97 (prev close $5.58)
-- PM vol 5.0M | PM high $6.10 / low $5.73
-- Float 215.4M | Mkt cap 2.1B | Avg vol 23.6M
-- Sector: Producer Manufacturing | Next earnings: 2027-04-05
+**XIFR** (NYSE:XIFR) - XPLR Infrastructure, LP
+- Gap 95.8% | PM $10.79 (prev close $5.51)
+- PM vol 3.4M | PM high $10.84 / low $5.57
+- Float 91.2M | Mkt cap 1.1B | Avg vol 2.4M
+- Sector: Utilities | Next earnings: 2027-01-26
 
-**NUAI** (NASDAQ:NUAI) - New Era Energy & Digital, Inc.
-- Gap 16.8% | PM $5.97 (prev close $5.11)
-- PM vol 3.9M | PM high $6.44 / low $5.19
-- Float 129.2M | Mkt cap 718.3M | Avg vol 12.5M
-- Sector: Industrial Services | Next earnings: 2027-03-03
+**ONDS** (NASDAQ:ONDS) - Ondas Inc
+- Gap 4.7% | PM $4.92 (prev close $4.70)
+- PM vol 1.2M | PM high $4.93 / low $4.69
+- Float 548.8M | Mkt cap 2.8B | Avg vol 41.1M
+- Sector: Electronic Technology | Next earnings: 2027-03-17
 
-**CRML** (NASDAQ:CRML) - Critical Metals Corp.
-- Gap 14.3% | PM $2.88 (prev close $2.52)
-- PM vol 3.3M | PM high $2.97 / low $2.62
-- Float 145.3M | Mkt cap 606.9M | Avg vol 9.5M
-- Sector: Non-Energy Minerals | Next earnings: 2027-03-03
+**MSTR** (NASDAQ:MSTR) - Strategy Inc
+- Gap 4.4% | PM $64.10 (prev close $61.41)
+- PM vol 724.5K | PM high $64.15 / low $63.05
+- Float 401.7M | Mkt cap 25.9B | Avg vol 33.3M
+- Sector: Finance | Next earnings: 2027-02-10
 
-**MP** (NYSE:MP) - MP Materials Corp.
-- Gap 5.7% | PM $43.15 (prev close $40.83)
-- PM vol 1.4M | PM high $43.73 / low $41.60
-- Float 145.0M | Mkt cap 7.3B | Avg vol 7.8M
-- Sector: Non-Energy Minerals | Next earnings: 2027-02-25
+**ASST** (NASDAQ:ASST) - Strive, Inc.
+- Gap 5.1% | PM $11.90 (prev close $11.32)
+- PM vol 413.2K | PM high $11.90 / low $11.49
+- Float 119.4M | Mkt cap 1.5B | Avg vol 10.9M
+- Sector: Finance | Next earnings: 2027-03-25
 
-**EOSE** (NASDAQ:EOSE) - Eos Energy Enterprises, Inc.
-- Gap 5.3% | PM $1.38 (prev close $1.31)
-- PM vol 441.1K | PM high $1.39 / low $1.32
-- Float 358.7M | Mkt cap 479.9M | Avg vol 19.6M
-- Sector: Producer Manufacturing | Next earnings: 2027-02-19
+**HOOD** (NASDAQ:HOOD) - Robinhood Markets, Inc.
+- Gap 4.3% | PM $79.04 (prev close $75.76)
+- PM vol 361.6K | PM high $79.10 / low $77.00
+- Float 766.1M | Mkt cap 68.2B | Avg vol 19.3M
+- Sector: Finance | Next earnings: 2027-02-16
 
-**ALM** (NASDAQ:ALM) - Almonty Industries Inc.
-- Gap 6.0% | PM $8.85 (prev close $8.35)
-- PM vol 188.7K | PM high $8.96 / low $8.49
-- Float 212.9M | Mkt cap 2.4B | Avg vol 6.9M
-- Sector: Non-Energy Minerals | Next earnings: 2027-04-01
-
-**NB** (NASDAQ:NB) - NioCorp Developments Ltd.
-- Gap 10.2% | PM $2.80 (prev close $2.54)
-- PM vol 177.5K | PM high $2.85 / low $2.57
-- Float 142.9M | Mkt cap 372.0M | Avg vol 2.4M
-- Sector: Non-Energy Minerals | Next earnings: 2027-02-05
-
-**EVGO** (NASDAQ:EVGO) - EVgo Inc.
-- Gap 4.8% | PM $1.30 (prev close $1.24)
-- PM vol 138.7K | PM high $1.30 / low $1.25
-- Float 134.2M | Mkt cap 390.5M | Avg vol 3.6M
-- Sector: Retail Trade | Next earnings: 2027-03-09
+**XNDU** (NASDAQ:XNDU) - Xanadu Quantum Technologies Limited
+- Gap 4.1% | PM $3.27 (prev close $3.14)
+- PM vol 158.1K | PM high $3.33 / low $3.17
+- Float 161.8M | Mkt cap 990.2M | Avg vol 8.7M
+- Sector: Electronic Technology | Next earnings: 2027-04-15
