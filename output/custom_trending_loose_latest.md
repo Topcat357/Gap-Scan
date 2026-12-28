@@ -1,27 +1,22 @@
-# Trending after the open (loosened) - 2026-12-23 10:36 ET
-Data: live (logged-in session). 5 matches, top 5 by relative_volume_intraday|5.
+# Trending after the open (loosened) - 2026-12-28 10:36 ET
+Data: live (logged-in session). 4 matches, top 4 by relative_volume_intraday|5.
 
-**BXDC** (NYSE:BXDC) - Blackstone Digital Infrastructure Trust Inc.
-- $15.50 | day 3.4% | from open 3.1% | VWAP $15.35
-- Intraday RVOL 8.8 | RSI 50 | Float 82.3M | Mkt cap 1.5B
-- Sector: Finance | Next earnings: 2027-03-03
+**KSS** (NYSE:KSS) - Kohl's Corporation
+- $23.32 | day 6.1% | from open 5.7% | VWAP $23.00
+- Intraday RVOL 1.9 | RSI 50 | Float 108.1M | Mkt cap 2.4B
+- Sector: Retail Trade | Next earnings: 2027-03-02
 
-**LBRT** (NYSE:LBRT) - Liberty Energy Inc.
-- $12.89 | day 2.9% | from open 4.6% | VWAP $12.81
-- Intraday RVOL 2.1 | RSI 51 | Float 159.6M | Mkt cap 2.0B
-- Sector: Industrial Services | Next earnings: 2027-01-28
+**AEO** (NYSE:AEO) - American Eagle Outfitters, Inc.
+- $19.63 | day 3.0% | from open 2.5% | VWAP $19.52
+- Intraday RVOL 1.8 | RSI 47 | Float 156.1M | Mkt cap 3.2B
+- Sector: Retail Trade | Next earnings: 2027-03-03
 
-**BTU** (NYSE:BTU) - Peabody Energy Corporation
-- $16.82 | day 2.1% | from open 2.7% | VWAP $16.78
-- Intraday RVOL 1.7 | RSI 52 | Float 120.8M | Mkt cap 2.0B
-- Sector: Energy Minerals | Next earnings: 2027-02-04
+**ENPH** (NASDAQ:ENPH) - Enphase Energy, Inc.
+- $22.00 | day 1.1% | from open 3.6% | VWAP $21.71
+- Intraday RVOL 1.7 | RSI 48 | Float 129.7M | Mkt cap 2.9B
+- Sector: Producer Manufacturing | Next earnings: 2027-02-09
 
-**CRMD** (NASDAQ:CRMD) - CorMedix Inc.
-- $6.19 | day 4.6% | from open 3.9% | VWAP $6.09
-- Intraday RVOL 1.7 | RSI 59 | Float 72.5M | Mkt cap 470.9M
-- Sector: Health Technology | Next earnings: 2027-03-30
-
-**TNDM** (NASDAQ:TNDM) - Tandem Diabetes Care, Inc.
-- $17.12 | day 2.7% | from open 2.3% | VWAP $17.07
-- Intraday RVOL 1.6 | RSI 52 | Float 67.5M | Mkt cap 1.2B
-- Sector: Health Technology | Next earnings: 2027-02-24
+**ASO** (NASDAQ:ASO) - Academy Sports and Outdoors, Inc.
+- $59.45 | day 4.5% | from open 3.5% | VWAP $58.87
+- Intraday RVOL 1.5 | RSI 45 | Float 59.8M | Mkt cap 3.5B
+- Sector: Retail Trade | Next earnings: 2027-03-25
