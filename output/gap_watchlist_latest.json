@@ -1,321 +1,65 @@
 {
-  "date": "2026-12-24",
-  "run_at": "2026-12-24 08:34",
+  "date": "2026-12-28",
+  "run_at": "2026-12-28 08:34",
   "profile": "standard",
   "data": "live (logged-in session)",
-  "enrich": "enriched 6/6 daily, 6/6 intraday, with news for top 5; 53s",
-  "total_matches": 6,
+  "enrich": "enriched 8/8 daily, 8/8 intraday, with news for top 5; 52s",
+  "total_matches": 8,
   "rows": [
     {
-      "name": "XIFR",
-      "description": "XPLR Infrastructure, LP",
-      "close": 5.51,
-      "premarket_close": 10.79,
-      "premarket_change": 95.82577132486388,
-      "premarket_volume": 3446061,
-      "premarket_high": 10.84,
-      "premarket_low": 5.57,
-      "float_shares_outstanding": 91164625.784,
-      "relative_volume_10d_calc": 4.798852126534088,
-      "average_volume_30d_calc": 2360559.3666666667,
-      "market_cap_basic": 1063731041.9999999,
-      "sector": "Utilities",
-      "earnings_release_next_date": 1800964800,
-      "symbol": "NYSE:XIFR",
+      "name": "USAR",
+      "description": "USA Rare Earth, Inc.",
+      "close": 6.095,
+      "premarket_close": 6.679,
+      "premarket_change": 9.581624282198533,
+      "premarket_volume": 6226663,
+      "premarket_high": 6.95,
+      "premarket_low": 6.35,
+      "float_shares_outstanding": 247117423.67459,
+      "relative_volume_10d_calc": 1.1637205863325404,
+      "average_volume_30d_calc": 29446345.533333335,
+      "market_cap_basic": 2624936432,
+      "sector": "Producer Manufacturing",
+      "earnings_release_next_date": 1806926400,
+      "symbol": "NASDAQ:USAR",
       "enrich": {
         "daily": {
-          "as_of": "2026-12-23",
-          "close": 5.51,
-          "prior_day_high": 5.56,
-          "prior_day_low": 5.43,
-          "ema20": 5.91,
-          "ema50": 7.17,
-          "sma200": 10.28,
-          "rsi14": 29.0,
-          "atr14": 0.25,
-          "atr_pct": 4.6,
-          "perf_1m_pct": -14.7,
-          "perf_3m_pct": -47.4,
-          "high_52w": 13.25,
-          "pct_below_52w_high": 58.4,
-          "high_20d": 6.93,
-          "low_20d": 5.05,
-          "resistance_above": [],
-          "support_below": [
-            10.13,
-            9.66,
-            9.43
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": null,
-        "news": {
-          "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "ONDS",
-      "description": "Ondas Inc",
-      "close": 4.7,
-      "premarket_close": 4.9193,
-      "premarket_change": 4.665957446808502,
-      "premarket_volume": 1172146,
-      "premarket_high": 4.93,
-      "premarket_low": 4.69,
-      "float_shares_outstanding": 548818549.3859999,
-      "relative_volume_10d_calc": 0.8502214721684189,
-      "average_volume_30d_calc": 41117438.233333334,
-      "market_cap_basic": 2779779373,
-      "sector": "Electronic Technology",
-      "earnings_release_next_date": 1805284800,
-      "symbol": "NASDAQ:ONDS",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-23",
-          "close": 4.7,
-          "prior_day_high": 4.94,
-          "prior_day_low": 4.66,
-          "ema20": 4.41,
-          "ema50": 5.03,
-          "sma200": 7.9,
-          "rsi14": 53.0,
-          "atr14": 0.39,
-          "atr_pct": 8.3,
-          "perf_1m_pct": 16.6,
-          "perf_3m_pct": -38.2,
-          "high_52w": 15.28,
-          "pct_below_52w_high": 69.2,
-          "high_20d": 5.4,
-          "low_20d": 3.48,
+          "as_of": "2026-12-24",
+          "close": 6.09,
+          "prior_day_high": 6.18,
+          "prior_day_low": 5.24,
+          "ema20": 6.13,
+          "ema50": 8.0,
+          "sma200": 16.26,
+          "rsi14": 46.0,
+          "atr14": 0.78,
+          "atr_pct": 12.9,
+          "perf_1m_pct": -8.8,
+          "perf_3m_pct": -59.8,
+          "high_52w": 32.8,
+          "pct_below_52w_high": 81.4,
+          "high_20d": 8.43,
+          "low_20d": 4.37,
           "resistance_above": [
-            6.12,
-            7.08,
-            7.91
+            8.43,
+            9.14,
+            10.89
           ],
           "support_below": [
-            4.38,
-            3.87,
-            3.48
+            6.2,
+            6.01,
+            4.37
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
-        "intraday": null,
-        "news": {
-          "hours": 48,
-          "count": 0,
-          "tone": "none",
-          "positive": 0,
-          "negative": 0,
-          "neutral": 0,
-          "top": []
-        }
-      }
-    },
-    {
-      "name": "MSTR",
-      "description": "Strategy Inc",
-      "close": 61.41,
-      "premarket_close": 64.1,
-      "premarket_change": 4.380394072626605,
-      "premarket_volume": 724453,
-      "premarket_high": 64.15,
-      "premarket_low": 63.05,
-      "float_shares_outstanding": 401733391.41,
-      "relative_volume_10d_calc": 0.8225151407304212,
-      "average_volume_30d_calc": 33340875.133333333,
-      "market_cap_basic": 25936780905,
-      "sector": "Finance",
-      "earnings_release_next_date": 1802260800,
-      "symbol": "NASDAQ:MSTR",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-23",
-          "close": 61.41,
-          "prior_day_high": 61.71,
-          "prior_day_low": 58.44,
-          "ema20": 69.12,
-          "ema50": 91.41,
-          "sma200": 124.67,
-          "rsi14": 35.0,
-          "atr14": 5.93,
-          "atr_pct": 9.7,
-          "perf_1m_pct": -27.2,
-          "perf_3m_pct": -62.0,
-          "high_52w": 197.0,
-          "pct_below_52w_high": 68.8,
-          "high_20d": 87.41,
-          "low_20d": 51.65,
-          "resistance_above": [
-            71.1,
-            87.41,
-            146.07
-          ],
-          "support_below": [
-            51.65
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
+        "intraday": {
+          "date": "2026-12-28",
+          "premarket_high": 6.95,
+          "premarket_low": 6.35,
+          "premarket_last": 6.69,
+          "bars_5m": 0
         },
-        "intraday": null,
-        "news": {
-          "hours": 48,
-          "count": 3,
-          "tone": "negative",
-          "positive": 0,
-          "negative": 1,
-          "neutral": 2,
-          "top": [
-            {
-              "published_utc": "2026-12-23T13:00:05Z",
-              "title": "Strategy Inc (MSTR) is Attracting Investor Attention: Here is What You Should Know",
-              "publisher": "Zacks Investment Research",
-              "sentiment": "neutral",
-              "reason": "The Zacks Rank #3 (Hold) signals expected in-line performance with the broader market. Mixed estimate revisions (current-quarter EPS estimate down 12.2%, current-year estimate up 8.3%), a revenue miss",
-              "url": "https://www.zacks.com/stock/news/3049584/strategy-inc-mstr-is-attracting-investor-attention-here-is-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks_v1-3049584"
-            },
-            {
-              "published_utc": "2026-12-23T02:30:02Z",
-              "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].",
-              "publisher": "The Motley Fool",
-              "sentiment": "neutral",
-              "reason": "Strategy is mentioned only through executive chairman Michael Saylor, whose public stance against a mandatory upgrade the author largely supports. The article does not assess the company's business or",
-              "url": "https://www.fool.com/investing/2026/12/22/strategy-s-michael-saylor-opposes-a-mandatory-post-quantum-upgrade-for-bitcoin-here-s-why-he-s-right-wrong/?source=iedfolrf0000001"
-            },
-            {
-              "published_utc": "2026-12-22T13:43:00Z",
-              "title": "Strategy Sees BTC Yield Decline: Can It Reverse the Trend?",
-              "publisher": "Zacks Investment Research",
-              "sentiment": "negative",
-              "reason": "BTC Yield fell to negative 11.9% in Q3 2026 and negative 3.7% year to date, as capital was directed to USD reserves, preferred repurchases, and dividends instead of Bitcoin purchases. Shares dropped 3",
-              "url": "https://www.zacks.com/stock/news/3048877/strategy-sees-btc-yield-decline-can-it-reverse-the-trend?cid=CS-ZC-FT-analyst_blog|quick_take-3048877"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "name": "ASST",
-      "description": "Strive, Inc.",
-      "close": 11.32,
-      "premarket_close": 11.8963,
-      "premarket_change": 5.090989399293284,
-      "premarket_volume": 413154,
-      "premarket_high": 11.8963,
-      "premarket_low": 11.49,
-      "float_shares_outstanding": 119377018.05749999,
-      "relative_volume_10d_calc": 0.9729767543174268,
-      "average_volume_30d_calc": 10902096.466666667,
-      "market_cap_basic": 1477045187,
-      "sector": "Finance",
-      "earnings_release_next_date": 1805976000,
-      "symbol": "NASDAQ:ASST",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-23",
-          "close": 11.32,
-          "prior_day_high": 11.36,
-          "prior_day_low": 10.4,
-          "ema20": 11.53,
-          "ema50": 15.83,
-          "sma200": 17.06,
-          "rsi14": 42.9,
-          "atr14": 1.31,
-          "atr_pct": 11.6,
-          "perf_1m_pct": -26.8,
-          "perf_3m_pct": -62.2,
-          "high_52w": 32.08,
-          "pct_below_52w_high": 64.7,
-          "high_20d": 16.23,
-          "low_20d": 7.58,
-          "resistance_above": [
-            16.23,
-            23.41,
-            23.79
-          ],
-          "support_below": [
-            7.58
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": null,
-        "news": {
-          "hours": 48,
-          "count": 1,
-          "tone": "positive",
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "top": [
-            {
-              "published_utc": "2026-12-22T13:43:00Z",
-              "title": "Strategy Sees BTC Yield Decline: Can It Reverse the Trend?",
-              "publisher": "Zacks Investment Research",
-              "sentiment": "positive",
-              "reason": "Reported BTC Yield of 18.5% in Q3 2026 and 63.2% for the first nine months, with Bitcoin holdings reaching 44,350 BTC, indicating growth in Bitcoin per assumed share. The article notes financing oblig",
-              "url": "https://www.zacks.com/stock/news/3048877/strategy-sees-btc-yield-decline-can-it-reverse-the-trend?cid=CS-ZC-FT-analyst_blog|quick_take-3048877"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "name": "HOOD",
-      "description": "Robinhood Markets, Inc.",
-      "close": 75.76,
-      "premarket_close": 79.0356,
-      "premarket_change": 4.323653643083417,
-      "premarket_volume": 361618,
-      "premarket_high": 79.1,
-      "premarket_low": 77,
-      "float_shares_outstanding": 766074846.825,
-      "relative_volume_10d_calc": 0.6236230947367313,
-      "average_volume_30d_calc": 19294007.4,
-      "market_cap_basic": 68221217953,
-      "sector": "Finance",
-      "earnings_release_next_date": 1802779200,
-      "symbol": "NASDAQ:HOOD",
-      "enrich": {
-        "daily": {
-          "as_of": "2026-12-23",
-          "close": 75.76,
-          "prior_day_high": 76.36,
-          "prior_day_low": 74.15,
-          "ema20": 72.14,
-          "ema50": 79.17,
-          "sma200": 90.12,
-          "rsi14": 53.8,
-          "atr14": 4.03,
-          "atr_pct": 5.3,
-          "perf_1m_pct": 12.5,
-          "perf_3m_pct": -37.3,
-          "high_52w": 126.74,
-          "pct_below_52w_high": 40.2,
-          "high_20d": 76.36,
-          "low_20d": 61.26,
-          "resistance_above": [
-            86.15,
-            88.79,
-            111.99
-          ],
-          "support_below": [
-            75.51,
-            66.6,
-            62.9
-          ],
-          "squeeze_sessions_last10": 0,
-          "squeeze_fired": false
-        },
-        "intraday": null,
         "news": {
           "hours": 48,
           "count": 1,
@@ -325,64 +69,482 @@
           "neutral": 1,
           "top": [
             {
-              "published_utc": "2026-12-24T12:15:02Z",
-              "title": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You.",
+              "published_utc": "2026-12-26T19:08:39Z",
+              "title": "Why USA Rare Earth Stock Surged 19.7% This Week",
               "publisher": "The Motley Fool",
               "sentiment": "neutral",
-              "reason": "Robinhood is tokenizing real stocks and built Robinhood Chain on Ethereum, which could boost volume. However, the author questions its future because Nasdaq and NYSE launched extended trading sessions",
-              "url": "https://www.fool.com/investing/2026/12/24/should-you-buy-ether-ethereum-down-70-answer-surprise-you/?source=iedfolrf0000001"
+              "reason": "The stock rallied 19.7% on defense magnet rule expectations and has a strategic domestic supply chain plan with about $1.2 billion in pro forma cash. However, it is pre-revenue, continues to burn cash",
+              "url": "https://www.fool.com/coverage/market-movers/2026/12/26/why-usa-rare-earth-stock-surged-19-7-this-week/?source=iedfolrf0000001"
             }
           ]
         }
       }
     },
     {
-      "name": "XNDU",
-      "description": "Xanadu Quantum Technologies Limited",
-      "close": 3.14,
-      "premarket_close": 3.2699,
-      "premarket_change": 4.136942675159226,
-      "premarket_volume": 158096,
-      "premarket_high": 3.33,
-      "premarket_low": 3.1695,
-      "float_shares_outstanding": 161845175.844,
-      "relative_volume_10d_calc": 0.4680532519976241,
-      "average_volume_30d_calc": 8736186.966666667,
-      "market_cap_basic": 990164119,
-      "sector": "Electronic Technology",
-      "earnings_release_next_date": 1807790400,
-      "symbol": "NASDAQ:XNDU",
+      "name": "CRML",
+      "description": "Critical Metals Corp.",
+      "close": 2.94,
+      "premarket_close": 3.3891,
+      "premarket_change": 15.275510204081636,
+      "premarket_volume": 2831424,
+      "premarket_high": 3.43,
+      "premarket_low": 3.2,
+      "float_shares_outstanding": 145339527.29955998,
+      "relative_volume_10d_calc": 1.7003758682934218,
+      "average_volume_30d_calc": 12911187.833333334,
+      "market_cap_basic": 708030036,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1804075200,
+      "symbol": "NASDAQ:CRML",
       "enrich": {
         "daily": {
-          "as_of": "2026-12-23",
-          "close": 3.14,
-          "prior_day_high": 3.35,
-          "prior_day_low": 3.1,
-          "ema20": 2.92,
-          "ema50": 3.36,
-          "sma200": null,
-          "rsi14": 54.9,
-          "atr14": 0.33,
-          "atr_pct": 10.4,
-          "perf_1m_pct": 56.2,
-          "perf_3m_pct": -38.4,
-          "high_52w": 42.44,
-          "pct_below_52w_high": 92.6,
-          "high_20d": 3.95,
-          "low_20d": 1.83,
+          "as_of": "2026-12-24",
+          "close": 2.94,
+          "prior_day_high": 3.0,
+          "prior_day_low": 2.55,
+          "ema20": 2.86,
+          "ema50": 4.05,
+          "sma200": 7.62,
+          "rsi14": 46.1,
+          "atr14": 0.43,
+          "atr_pct": 14.8,
+          "perf_1m_pct": -8.7,
+          "perf_3m_pct": -62.5,
+          "high_52w": 21.86,
+          "pct_below_52w_high": 86.6,
+          "high_20d": 3.85,
+          "low_20d": 2.04,
           "resistance_above": [
-            3.95,
-            5.32
+            3.85,
+            7.3,
+            8.29
           ],
           "support_below": [
-            2.5,
-            2.34,
-            2.27
+            2.65,
+            2.04
           ],
           "squeeze_sessions_last10": 0,
           "squeeze_fired": false
         },
-        "intraday": null,
+        "intraday": {
+          "date": "2026-12-28",
+          "premarket_high": 3.41,
+          "premarket_low": 3.2,
+          "premarket_last": 3.39,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 0,
+          "tone": "none",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "top": []
+        }
+      }
+    },
+    {
+      "name": "MP",
+      "description": "MP Materials Corp.",
+      "close": 41.56,
+      "premarket_close": 43.83,
+      "premarket_change": 5.4619826756496535,
+      "premarket_volume": 1208267,
+      "premarket_high": 44.15,
+      "premarket_low": 41.56,
+      "float_shares_outstanding": 144958089.396,
+      "relative_volume_10d_calc": 1.6108933909656837,
+      "average_volume_30d_calc": 9917924.766666668,
+      "market_cap_basic": 7408817280,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1803556800,
+      "symbol": "NYSE:MP",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-24",
+          "close": 41.56,
+          "prior_day_high": 41.9,
+          "prior_day_low": 36.8,
+          "ema20": 37.25,
+          "ema50": 38.83,
+          "sma200": 50.52,
+          "rsi14": 60.6,
+          "atr14": 3.24,
+          "atr_pct": 7.8,
+          "perf_1m_pct": 15.7,
+          "perf_3m_pct": -14.9,
+          "high_52w": 76.8,
+          "pct_below_52w_high": 45.9,
+          "high_20d": 45.39,
+          "low_20d": 31.63,
+          "resistance_above": [
+            48.65
+          ],
+          "support_below": [
+            37.11,
+            33.03,
+            31.9
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-28",
+          "premarket_high": 44.15,
+          "premarket_low": 41.56,
+          "premarket_last": 43.83,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 2,
+          "tone": "neutral",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 2,
+          "top": [
+            {
+              "published_utc": "2026-12-28T06:09:00Z",
+              "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
+              "publisher": "Zacks Investment Research",
+              "sentiment": "neutral",
+              "reason": "The article views MP's strategic importance and improving results (sales up 176%, NdPr production up 41%, GM approval of magnets) as positives, but offset by falling earnings estimates, a lofty valuat",
+              "url": "https://www.zacks.com/stock/news/3050953/zacks-investment-ideas-feature-highlights-mp-materials-delek-us-general-motors-and-apple?cid=CS-ZC-FT-press_releases-3050953"
+            },
+            {
+              "published_utc": "2026-12-26T15:52:31Z",
+              "title": "Why MP Materials Stock Soared Nearly 20% This Week",
+              "publisher": "The Motley Fool",
+              "sentiment": "neutral",
+              "reason": "The stock surged 18.4% on trade-tension headlines and has real progress, including 176% revenue growth, GM magnet qualification, and reduced losses. However, it is still unprofitable, gave back midwee",
+              "url": "https://www.fool.com/coverage/market-movers/2026/12/26/why-mp-materials-stock-soared-nearly-20-this-week/?source=iedfolrf0000001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "RCAT",
+      "description": "Red Cat Holdings, Inc.",
+      "close": 2.44,
+      "premarket_close": 2.5677,
+      "premarket_change": 5.233606557377046,
+      "premarket_volume": 672098,
+      "premarket_high": 2.78,
+      "premarket_low": 2.49,
+      "float_shares_outstanding": 140444811.486,
+      "relative_volume_10d_calc": 0.655575573556117,
+      "average_volume_30d_calc": 9008088.066666666,
+      "market_cap_basic": 373214979,
+      "sector": "Technology Services",
+      "earnings_release_next_date": 1805889600,
+      "symbol": "NASDAQ:RCAT",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-24",
+          "close": 2.44,
+          "prior_day_high": 2.48,
+          "prior_day_low": 2.22,
+          "ema20": 2.37,
+          "ema50": 3.33,
+          "sma200": 8.4,
+          "rsi14": 47.7,
+          "atr14": 0.29,
+          "atr_pct": 11.8,
+          "perf_1m_pct": 41.4,
+          "perf_3m_pct": -63.4,
+          "high_52w": 18.78,
+          "pct_below_52w_high": 87.0,
+          "high_20d": 2.92,
+          "low_20d": 1.75,
+          "resistance_above": [
+            2.67,
+            2.92,
+            4.53
+          ],
+          "support_below": [
+            2.04,
+            1.78,
+            1.56
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-28",
+          "premarket_high": 2.75,
+          "premarket_low": 2.49,
+          "premarket_last": 2.57,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 3,
+          "tone": "negative",
+          "positive": 0,
+          "negative": 2,
+          "neutral": 1,
+          "top": [
+            {
+              "published_utc": "2026-12-27T01:34:00Z",
+              "title": "ROSEN, A HIGHLY RECOGNIZED LAW FIRM, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action \u2013 GOOGL, GOOG, GOOGM, GOOGN",
+              "publisher": "GlobeNewswire Inc.",
+              "sentiment": "negative",
+              "reason": "The article reports a securities class action with a deadline for investors who purchased common stock from May 7, 2026. The pending lawsuit signals potential legal liability and investor losses, so t",
+              "url": "https://www.globenewswire.com/news-release/2026/12/27/3427505/673/en/rosen-a-highly-recognized-law-firm-encourages-alphabet-inc-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn.html"
+            },
+            {
+              "published_utc": "2026-12-26T16:59:00Z",
+              "title": "ROSEN, A HIGHLY RECOGNIZED LAW FIRM, Encourages Red Cat Holdings, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - RCAT",
+              "publisher": "GlobeNewswire Inc.",
+              "sentiment": "negative",
+              "reason": "The article reports a securities class action alleging that Red Cat made materially false and misleading statements about its military sales pipeline and concealed adverse facts, including delayed gov",
+              "url": "https://www.globenewswire.com/news-release/2026/12/26/3427490/673/en/rosen-a-highly-recognized-law-firm-encourages-red-cat-holdings-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-rcat.html"
+            },
+            {
+              "published_utc": "2026-12-26T16:31:00Z",
+              "title": "CVRX DEADLINE ALERT: ROSEN, TRUSTED INVESTOR COUNSEL, Encourages CVRx, Inc. Investors to Secure Counsel Before Important January 8 Deadline in Securities Class Action - CVRX",
+              "publisher": "GlobeNewswire Inc.",
+              "sentiment": "neutral",
+              "reason": "Red Cat appears only in a truncated headline and teaser for a similar class action notice. The excerpt gives no substantive details on the allegations, so no clear positive or negative signal can be d",
+              "url": "https://www.globenewswire.com/news-release/2026/12/26/3427488/673/en/cvrx-deadline-alert-rosen-trusted-investor-counsel-encourages-cvrx-inc-investors-to-secure-counsel-before-important-january-8-deadline-in-securities-class-action-cvrx.html"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "UAMY",
+      "description": "United States Antimony Corporation",
+      "close": 2.74,
+      "premarket_close": 2.97,
+      "premarket_change": 8.394160583941604,
+      "premarket_volume": 457780,
+      "premarket_high": 3.03,
+      "premarket_low": 2.85,
+      "float_shares_outstanding": 135252651.144,
+      "relative_volume_10d_calc": 1.1587361310825752,
+      "average_volume_30d_calc": 7513004.333333333,
+      "market_cap_basic": 409162660,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1805976000,
+      "symbol": "NYSE:UAMY",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-24",
+          "close": 2.74,
+          "prior_day_high": 2.77,
+          "prior_day_low": 2.49,
+          "ema20": 2.38,
+          "ema50": 2.78,
+          "sma200": 6.04,
+          "rsi14": 56.7,
+          "atr14": 0.29,
+          "atr_pct": 10.6,
+          "perf_1m_pct": 25.7,
+          "perf_3m_pct": -39.1,
+          "high_52w": 12.64,
+          "pct_below_52w_high": 78.3,
+          "high_20d": 3.13,
+          "low_20d": 1.77,
+          "resistance_above": [
+            3.36,
+            3.48,
+            4.43
+          ],
+          "support_below": [
+            2.85,
+            2.64,
+            2.53
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-28",
+          "premarket_high": 3.03,
+          "premarket_low": 2.85,
+          "premarket_last": 2.97,
+          "bars_5m": 0
+        },
+        "news": {
+          "hours": 48,
+          "count": 0,
+          "tone": "none",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "top": []
+        }
+      }
+    },
+    {
+      "name": "ALM",
+      "description": "Almonty Industries Inc.",
+      "close": 9.35,
+      "premarket_close": 9.76,
+      "premarket_change": 4.385026737967916,
+      "premarket_volume": 166345,
+      "premarket_high": 9.9,
+      "premarket_low": 9.71,
+      "float_shares_outstanding": 212906944.66799998,
+      "relative_volume_10d_calc": 0.5450296871479837,
+      "average_volume_30d_calc": 7425160.5,
+      "market_cap_basic": 2664458777,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1806580800,
+      "symbol": "NASDAQ:ALM",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-24",
+          "close": 9.35,
+          "prior_day_high": 9.49,
+          "prior_day_low": 8.57,
+          "ema20": 8.07,
+          "ema50": 8.84,
+          "sma200": 14.55,
+          "rsi14": 64.5,
+          "atr14": 0.7,
+          "atr_pct": 7.5,
+          "perf_1m_pct": 38.1,
+          "perf_3m_pct": -31.9,
+          "high_52w": 24.41,
+          "pct_below_52w_high": 61.7,
+          "high_20d": 9.72,
+          "low_20d": 6.76,
+          "resistance_above": [
+            9.78,
+            13.77
+          ],
+          "support_below": [
+            8.43,
+            7.7,
+            7.41
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-28",
+          "premarket_high": 9.98,
+          "premarket_low": 9.72,
+          "premarket_last": 9.76,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "ALOY",
+      "description": "REalloys Inc.",
+      "close": 4.62,
+      "premarket_close": 4.85,
+      "premarket_change": 4.978354978354968,
+      "premarket_volume": 120565,
+      "premarket_high": 5.1,
+      "premarket_low": 4.7099,
+      "float_shares_outstanding": 50884836.3468,
+      "relative_volume_10d_calc": 1.0880273255297483,
+      "average_volume_30d_calc": 2093908.5,
+      "market_cap_basic": 321860016,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1804075200,
+      "symbol": "NASDAQ:ALOY",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-24",
+          "close": 4.62,
+          "prior_day_high": 4.8,
+          "prior_day_low": 4.26,
+          "ema20": 4.13,
+          "ema50": 5.2,
+          "sma200": 9.34,
+          "rsi14": 53.9,
+          "atr14": 0.5,
+          "atr_pct": 10.8,
+          "perf_1m_pct": 15.2,
+          "perf_3m_pct": -48.1,
+          "high_52w": 26.9,
+          "pct_below_52w_high": 82.8,
+          "high_20d": 5.26,
+          "low_20d": 3.13,
+          "resistance_above": [
+            5.26,
+            7.01,
+            7.49
+          ],
+          "support_below": [
+            3.62,
+            3.13
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-28",
+          "premarket_high": 5.09,
+          "premarket_low": 4.71,
+          "premarket_last": 4.85,
+          "bars_5m": 0
+        },
+        "news": null
+      }
+    },
+    {
+      "name": "NB",
+      "description": "NioCorp Developments Ltd.",
+      "close": 2.47,
+      "premarket_close": 2.61,
+      "premarket_change": 5.668016194331971,
+      "premarket_volume": 119401,
+      "premarket_high": 2.64,
+      "premarket_low": 2.57,
+      "float_shares_outstanding": 142892125.93120003,
+      "relative_volume_10d_calc": 0.6694145240270349,
+      "average_volume_30d_calc": 2586893.1333333333,
+      "market_cap_basic": 361787767,
+      "sector": "Non-Energy Minerals",
+      "earnings_release_next_date": 1801828800,
+      "symbol": "NASDAQ:NB",
+      "enrich": {
+        "daily": {
+          "as_of": "2026-12-24",
+          "close": 2.47,
+          "prior_day_high": 2.48,
+          "prior_day_low": 2.32,
+          "ema20": 2.38,
+          "ema50": 2.7,
+          "sma200": 4.24,
+          "rsi14": 50.9,
+          "atr14": 0.22,
+          "atr_pct": 9.0,
+          "perf_1m_pct": 9.3,
+          "perf_3m_pct": -30.2,
+          "high_52w": 8.18,
+          "pct_below_52w_high": 69.8,
+          "high_20d": 2.96,
+          "low_20d": 2.03,
+          "resistance_above": [
+            2.96,
+            3.29,
+            3.55
+          ],
+          "support_below": [
+            2.59,
+            2.18,
+            2.05
+          ],
+          "squeeze_sessions_last10": 0,
+          "squeeze_fired": false
+        },
+        "intraday": {
+          "date": "2026-12-28",
+          "premarket_high": 2.64,
+          "premarket_low": 2.57,
+          "premarket_last": 2.61,
+          "bars_5m": 0
+        },
         "news": null
       }
     }
